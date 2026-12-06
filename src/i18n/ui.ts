@@ -76,7 +76,7 @@ export interface UiCopy {
 const EN: UiCopy = {
   seoTitle: 'FinderX — Supercharge Your Mac Finder Right-Click Menu',
   seoDescription:
-    'Native macOS Finder right-click enhancer: create new files (TXT, Markdown, HTML, JSON, Python, Shell), cut & paste, copy paths, open in Terminal or VS Code, and share files via local Wi-Fi QR code.',
+    'Native macOS Finder right-click enhancer: create new files (TXT, Markdown, Swift, HTML, JSON, Python, Shell), cut & move, copy paths, open in Terminal, and share files via local Wi-Fi QR code.',
   navGuides: 'Guides',
   navHow: 'How it works',
   navPricing: 'Pricing',
@@ -84,7 +84,7 @@ const EN: UiCopy = {
   heroPill: 'Native macOS • Universal (Apple Silicon & Intel)',
   heroTitle: 'FinderX — right-click productivity for Mac Finder',
   heroLead:
-    'Create new files in one click, cut & paste like Windows, copy paths in any format, open folders in Terminal or VS Code, and share files to your phone via local Wi-Fi QR code — built natively in Swift with App Sandbox.',
+    'Create new files in one click, cut & move like Windows, copy paths in any format, open folders in Terminal, and share files to your phone via local Wi-Fi QR code — built natively in Swift with App Sandbox.',
   ctaAppStoreSmall: 'Download on the',
   ctaExploreGuides: 'Browse 12 guides',
   ctaDownloadNow: 'Get FinderX on Mac App Store',
@@ -100,10 +100,10 @@ const EN: UiCopy = {
       checks: ['TXT & Markdown', 'Python, HTML & JSON', 'Custom Templates'],
     },
     {
-      badge: 'Step 2 • Developer Tools',
-      title: 'Open in Terminal or Editor',
-      desc: 'Launch the current Finder directory directly in Terminal, iTerm, VS Code, Sublime Text, Typora, or Xcode, or run custom shell commands from the context menu.',
-      checks: ['Terminal & iTerm', 'VS Code & Xcode', 'Custom Shell Scripts'],
+      badge: 'Step 2 • Developer Shortcuts',
+      title: 'Open in Terminal & Custom Commands',
+      desc: 'Launch macOS Terminal directly at the current Finder directory — no manual cd commands needed — or run custom shell commands from the context menu.',
+      checks: ['Open in Terminal', 'Exact Working Dir', 'Custom Shell Scripts'],
     },
     {
       badge: 'Step 3 • File Workflow',
@@ -170,7 +170,7 @@ const EN: UiCopy = {
   numbersDesc: 'Native Swift + Finder Sync extension built for speed, reliability, and everyday Mac workflows.',
   numbersItems: [
     { value: '8+', label: 'Built-in file templates (TXT, MD, RTF, HTML, JSON, PY, SH, .gitignore)' },
-    { value: '6', label: 'Developer apps supported (Terminal, iTerm, VS Code, Sublime, Typora, Xcode)' },
+    { value: '1-Click', label: 'Launch macOS Terminal directly at the current Finder folder (Free)' },
     { value: '31', label: 'Languages supported natively across the app and Finder menu' },
     { value: '7-Day', label: 'Full-featured Pro free trial before deciding on Lifetime unlock' },
   ],
@@ -193,8 +193,8 @@ const EN: UiCopy = {
       a: 'Create New File and Open in Terminal are free forever, and every new user gets a 7-day free trial of all Pro features. FinderX Pro is a one-time Lifetime purchase that permanently unlocks Cut & Paste, Quick Move/Copy/Alias, Advanced Path Copy, QR Web Share, and Custom Shell Commands.',
     },
     {
-      q: 'Which file types and developer apps are supported?',
-      a: 'Built-in templates include Text (.txt), Markdown (.md), RTF (.rtf), HTML (.html), JSON (.json), Python (.py), Shell Script (.sh), and .gitignore, plus custom templates. Supported apps include Terminal, iTerm, VS Code, Sublime Text, Typora, and Xcode.',
+      q: 'Which file types and developer shortcuts are supported?',
+      a: 'Built-in templates include Text (.txt), Markdown (.md), Swift (.swift), RTF (.rtf), HTML (.html), JSON (.json), Python (.py), Shell Script (.sh), and .gitignore, plus custom templates. You can also launch macOS Terminal directly in the current folder or run custom shell commands.',
     },
     {
       q: 'Is QR Code file sharing private and secure?',
@@ -215,7 +215,7 @@ const EN: UiCopy = {
 const ZH_CN: UiCopy = {
   seoTitle: 'FinderX — Mac 访达右键菜单增强工具',
   seoDescription:
-    '原生 macOS Finder 右键菜单增强工具：一键新建文件（TXT、Markdown、HTML、JSON、Python、Shell）、Windows 式剪切粘贴、多格式路径复制、终端/VS Code 打开及局域网二维码分享。',
+    '原生 macOS Finder 右键菜单增强工具：一键新建文件（TXT、Markdown、Swift、HTML、JSON、Python、Shell）、Windows 式剪切移动、多格式路径复制、一键打开 Terminal 终端及局域网二维码分享。',
   navGuides: '使用指南',
   navHow: '工作原理',
   navPricing: '价格说明',
@@ -223,7 +223,7 @@ const ZH_CN: UiCopy = {
   heroPill: '原生 macOS • 通用架构 (Apple Silicon & Intel)',
   heroTitle: 'FinderX — 让 Mac 访达右键更好用',
   heroLead:
-    '右键一键新建多种文件、像 Windows 一样剪切粘贴、多格式拷贝路径、在终端或 VS Code 中打开当前目录，并支持局域网扫码传文件到手机——原生 Swift 开发，开启 App Sandbox 沙盒保护。',
+    '右键一键新建多种文件、像 Windows 一样剪切移动、多格式拷贝路径、在当前目录一键打开 Terminal 终端，并支持局域网扫码传文件到手机——原生 Swift 开发，开启 App Sandbox 沙盒保护。',
   ctaAppStoreSmall: '前往下载',
   ctaExploreGuides: '浏览 12 篇指南',
   ctaDownloadNow: '在 Mac App Store 获取 FinderX',
@@ -240,9 +240,9 @@ const ZH_CN: UiCopy = {
     },
     {
       badge: '第 2 步 • 开发者工具',
-      title: '一键在终端或编辑器中打开',
-      desc: '直接在 Terminal、iTerm、VS Code、Sublime Text、Typora 或 Xcode 中打开当前目录，也可直接在右键菜单运行自定义 Shell 脚本。',
-      checks: ['Terminal & iTerm', 'VS Code & Xcode', '自定义 Shell 命令'],
+      title: '一键在当前目录打开 Terminal 终端',
+      desc: '直接在当前访达文件夹一键开启 macOS Terminal，告别繁琐的 cd 命令，也可在右键菜单运行自定义 Shell 脚本。',
+      checks: ['一键打开 Terminal', '精准定位当前目录', '自定义 Shell 命令'],
     },
     {
       badge: '第 3 步 • 文件流转',
@@ -309,7 +309,7 @@ const ZH_CN: UiCopy = {
   numbersDesc: '基于原生 Swift 与 Finder Sync 扩展打造，兼顾速度、稳定性与 macOS 原生体验。',
   numbersItems: [
     { value: '8+', label: '内置文件模板（TXT、MD、RTF、HTML、JSON、PY、SH、.gitignore）' },
-    { value: '6 款', label: '支持一键打开的开发工具（Terminal、iTerm、VS Code、Sublime、Typora、Xcode）' },
+    { value: '一键', label: '在当前访达目录直接开启 macOS Terminal 终端（永久免费）' },
     { value: '31 种', label: '内置界面与右键菜单多语言支持' },
     { value: '7 天', label: '完整 Pro 功能免费试用，满意后再一次性终身买断' },
   ],
@@ -332,8 +332,8 @@ const ZH_CN: UiCopy = {
       a: '「新建文件」和「在终端中打开」永久免费，新用户还享 7 天 Pro 全功能试用。FinderX Pro 为一次性买断制，解锁 Windows 式剪切粘贴、快速移动/复制/替身、多格式路径复制、局域网扫码分享及自定义 Shell 命令。',
     },
     {
-      q: '支持哪些新建文件格式和开发工具？',
-      a: '内置支持文本 (.txt)、Markdown (.md)、RTF (.rtf)、HTML (.html)、JSON (.json)、Python (.py)、Shell (.sh) 和 .gitignore，并支持自定义模板；支持一键在 Terminal、iTerm、VS Code、Sublime Text、Typora 和 Xcode 中打开目录。',
+      q: '支持哪些新建文件格式和开发者功能？',
+      a: '内置支持文本 (.txt)、Markdown (.md)、Swift (.swift)、RTF (.rtf)、HTML (.html)、JSON (.json)、Python (.py)、Shell (.sh) 和 .gitignore，并支持自定义模板；支持在当前目录一键开启 Terminal 终端或运行自定义 Shell 命令。',
     },
     {
       q: '二维码分享文件安全吗？会上传到云端吗？',
@@ -355,7 +355,7 @@ const ZH_TW: UiCopy = {
   ...ZH_CN,
   seoTitle: 'FinderX — Mac Finder 右鍵選單增強工具',
   seoDescription:
-    '原生 macOS Finder 右鍵選單增強工具：一鍵新增檔案（TXT、Markdown、HTML、JSON、Python、Shell）、Windows 式剪下貼上、多格式路徑複製、終端機/VS Code 開啟及區域網路 QR 碼分享。',
+    '原生 macOS Finder 右鍵選單增強工具：一鍵新增檔案（TXT、Markdown、Swift、HTML、JSON、Python、Shell）、Windows 式剪下移動、多格式路徑複製、一鍵開啟 Terminal 終端機及區域網路 QR 碼分享。',
   navGuides: '使用指南',
   navHow: '運作方式',
   navPricing: '價格方案',
@@ -363,7 +363,7 @@ const ZH_TW: UiCopy = {
   heroPill: '原生 macOS • 通用架構 (Apple Silicon & Intel)',
   heroTitle: 'FinderX — 讓 Mac Finder 右鍵更強大',
   heroLead:
-    '右鍵一鍵新增多種檔案、像 Windows 一樣剪下貼上、多格式複製路徑、在終端機或 VS Code 中開啟目前資料夾，並支援區域網路掃碼傳檔到手機——原生 Swift 開發，開啟 App Sandbox 沙盒保護。',
+    '右鍵一鍵新增多種檔案、像 Windows 一樣剪下移動、多格式複製路徑、在目前資料夾一鍵開啟 Terminal 終端機，並支援區域網路掃碼傳檔到手機——原生 Swift 開發，開啟 App Sandbox 沙盒保護。',
   ctaAppStoreSmall: '前往下載',
   ctaExploreGuides: '瀏覽 12 篇指南',
   ctaDownloadNow: '在 Mac App Store 取得 FinderX',
@@ -400,7 +400,7 @@ const JA: UiCopy = {
   ...EN,
   seoTitle: 'FinderX — Mac Finder の右クリックメニューを強化',
   seoDescription:
-    'macOS ネイティブの Finder 右クリック拡張ツール。新規ファイル作成、切り取り＆貼り付け、パスコピー、Terminal / VS Code で開く、ローカル Wi-Fi QR コード共有に対応。',
+    'macOS ネイティブの Finder 右クリック拡張ツール。新規ファイル作成、切り取り＆移動、パスコピー、Terminal で開く、ローカル Wi-Fi QR コード共有に対応。',
   navGuides: 'ガイド',
   navHow: '使い方',
   navPricing: '料金',
@@ -408,7 +408,7 @@ const JA: UiCopy = {
   heroPill: 'ネイティブ macOS • Apple Silicon & Intel 対応',
   heroTitle: 'FinderX — Mac Finder の右クリックを高速化',
   heroLead:
-    'Finder の右クリックから新規ファイル作成、Windows 風の切り取り＆貼り付け、複数形式のパスコピー、Terminal / VS Code 起動、ローカル Wi-Fi 経由の QR コード共有を 1 クリックで実行。',
+    'Finder の右クリックから新規ファイル作成、Windows 風の切り取り＆移動、複数形式のパスコピー、Terminal 起動、ローカル Wi-Fi 経由の QR コード共有を 1 クリックで実行。',
   ctaAppStoreSmall: 'Mac App Store で',
   ctaExploreGuides: '12 のガイドを見る',
   ctaDownloadNow: 'Mac App Store で入手',
@@ -450,7 +450,7 @@ const KO: UiCopy = {
   ...EN,
   seoTitle: 'FinderX — Mac Finder 우클릭 메뉴 강화 도구',
   seoDescription:
-    '네이티브 macOS Finder 우클릭 확장 도구: 새 파일 만들기, 잘라내기 및 붙여넣기, 경로 복사, Terminal / VS Code 열기, 로컬 Wi-Fi QR 코드 공유 지원.',
+    '네이티브 macOS Finder 우클릭 확장 도구: 새 파일 만들기, 잘라내기 및 이동, 경로 복사, Terminal 열기, 로컬 Wi-Fi QR 코드 공유 지원.',
   navGuides: '가이드',
   navHow: '작동 방식',
   navPricing: '가격',
@@ -458,7 +458,7 @@ const KO: UiCopy = {
   heroPill: '네이티브 macOS • Apple Silicon & Intel 지원',
   heroTitle: 'FinderX — Mac Finder 우클릭 생산성 도구',
   heroLead:
-    'Finder 우클릭 한 번으로 새 파일 생성, Windows 방식 잘라내기/붙여넣기, 다양한 형식의 경로 복사, Terminal / VS Code 실행, 로컬 Wi-Fi QR 코드 파일 공유까지 모두 해결하세요.',
+    'Finder 우클릭 한 번으로 새 파일 생성, Windows 방식 잘라내기/이동, 다양한 형식의 경로 복사, Terminal 실행, 로컬 Wi-Fi QR 코드 파일 공유까지 모두 해결하세요.',
   ctaAppStoreSmall: '다운로드',
   ctaExploreGuides: '12개 가이드 보기',
   ctaDownloadNow: 'Mac App Store에서 받기',
@@ -499,7 +499,7 @@ const ES: UiCopy = {
   ...EN,
   seoTitle: 'FinderX — Potencia el menú contextual de Finder en Mac',
   seoDescription:
-    'Extensión nativa para el clic derecho de Finder en macOS: crea archivos nuevos, corta y pega, copia rutas, abre Terminal o VS Code y comparte archivos por código QR en Wi-Fi local.',
+    'Extensión nativa para el clic derecho de Finder en macOS: crea archivos nuevos, corta y mueve, copia rutas, abre Terminal y comparte archivos por código QR en Wi-Fi local.',
   navGuides: 'Guías',
   navHow: 'Cómo funciona',
   navPricing: 'Precios',
@@ -526,7 +526,7 @@ const DE: UiCopy = {
   ...EN,
   seoTitle: 'FinderX — Rechtsklick-Erweiterung für Mac Finder',
   seoDescription:
-    'Native macOS Finder-Erweiterung: Neue Dateien erstellen, Ausschneiden & Einfügen, Pfade kopieren, Terminal oder VS Code öffnen und Dateien per lokalem WLAN-QR-Code teilen.',
+    'Native macOS Finder-Erweiterung: Neue Dateien erstellen, Ausschneiden & Verschieben, Pfade kopieren, Terminal öffnen und Dateien per lokalem WLAN-QR-Code teilen.',
   navGuides: 'Anleitungen',
   navHow: 'So funktioniert’s',
   navPricing: 'Preise',
@@ -553,7 +553,7 @@ const FR: UiCopy = {
   ...EN,
   seoTitle: 'FinderX — Boostez le menu clic droit du Finder sur Mac',
   seoDescription:
-    'Extension native pour le Finder macOS : créez de nouveaux fichiers, coupez/collez, copiez les chemins, ouvrez Terminal ou VS Code et partagez vos fichiers par QR code en Wi-Fi local.',
+    'Extension native pour le Finder macOS : créez de nouveaux fichiers, coupez/déplacez, copiez les chemins, ouvrez Terminal et partagez vos fichiers par QR code en Wi-Fi local.',
   navGuides: 'Guides',
   navHow: 'Fonctionnement',
   navPricing: 'Tarifs',
@@ -580,7 +580,7 @@ const PT_BR: UiCopy = {
   ...EN,
   seoTitle: 'FinderX — Turbine o menu de clique direito do Finder no Mac',
   seoDescription:
-    'Extensão nativa para o Finder no macOS: crie novos arquivos, recorte e cole, copie caminhos, abra no Terminal ou VS Code e compartilhe arquivos via QR Code no Wi-Fi local.',
+    'Extensão nativa para o Finder no macOS: crie novos arquivos, recorte e mova, copie caminhos, abra no Terminal e compartilhe arquivos via QR Code no Wi-Fi local.',
   navGuides: 'Guias',
   navHow: 'Como funciona',
   navPricing: 'Preços',

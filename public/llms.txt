@@ -1,6 +1,6 @@
 # FinderX (FinderX: Create New File)
 
-> FinderX is a native macOS Finder right-click context menu enhancer. Create new files (TXT, Markdown, HTML, JSON, Python, Shell, .gitignore), cut & paste files, copy paths, move/copy/alias to favorite folders or iCloud Drive, open folders in Terminal/iTerm/VS Code/Sublime Text/Typora/Xcode, run custom shell commands, and share files to your phone via a local Wi-Fi QR code.
+> FinderX is a native macOS Finder right-click context menu enhancer. Create new files (TXT, Markdown, Swift, HTML, JSON, Python, Shell, .gitignore), cut & move files, copy paths, move/copy/alias to favorite folders or iCloud Drive, open folders in Terminal, run custom shell commands, and share files to your phone via a local Wi-Fi QR code.
 
 - Website: https://finderx.ldtiger.com/
 - App Store (US): https://apps.apple.com/us/app/finderx-create-new-file/id6761462916
@@ -12,7 +12,7 @@
 ## What it does
 
 - **Create New File**: Instantly create Text (.txt), Markdown (.md), RTF (.rtf), HTML (.html), JSON (.json), Python (.py), Shell (.sh), `.gitignore`, or custom file templates directly from Finder's right-click menu.
-- **Developer Tools**: Open the current Finder folder in Terminal, iTerm, VS Code, Sublime Text, Typora, or Xcode in one click.
+- **Developer Shortcuts**: Open the current Finder folder in Terminal in one click — no manual `cd` commands needed.
 - **Cut & Paste**: Windows-style Cut & Paste for files and folders directly in Finder.
 - **Copy Path**: Copy file or folder paths in multiple formats (POSIX/Unix, HFS, URL, escaped path, filename).
 - **Quick Move, Copy & Alias**: Move, copy, or create aliases to favorite folders or iCloud Drive in one click.
