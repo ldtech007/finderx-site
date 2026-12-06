@@ -1,0 +1,26 @@
+# FinderX (FinderX: Create New File)
+
+> FinderX is a native macOS Finder right-click context menu enhancer. Create new files (TXT, Markdown, HTML, JSON, Python, Shell, .gitignore), cut & paste files, copy paths, move/copy/alias to favorite folders or iCloud Drive, open folders in Terminal/iTerm/VS Code/Sublime Text/Typora/Xcode, run custom shell commands, and share files to your phone via a local Wi-Fi QR code.
+
+- Website: https://finderx.ldtiger.com/
+- App Store (US): https://apps.apple.com/us/app/finderx-create-new-file/id6761462916
+- App Store (CN): https://apps.apple.com/cn/app/id6761462916
+- Developer: Liudahu Technology (Shenzhen) Co., Ltd.
+- Category: Utilities (macOS). Current version: 1.2.
+- System Requirements: macOS 13.0 (Ventura) or later, Universal Binary (Apple Silicon & Intel), App Sandbox enabled.
+
+## What it does
+
+- **Create New File**: Instantly create Text (.txt), Markdown (.md), RTF (.rtf), HTML (.html), JSON (.json), Python (.py), Shell (.sh), `.gitignore`, or custom file templates directly from Finder's right-click menu.
+- **Developer Tools**: Open the current Finder folder in Terminal, iTerm, VS Code, Sublime Text, Typora, or Xcode in one click.
+- **Cut & Paste**: Windows-style Cut & Paste for files and folders directly in Finder.
+- **Copy Path**: Copy file or folder paths in multiple formats (POSIX/Unix, HFS, URL, escaped path, filename).
+- **Quick Move, Copy & Alias**: Move, copy, or create aliases to favorite folders or iCloud Drive in one click.
+- **QR Code Web Share**: Start an instant local Wi-Fi HTTP server and display a QR code so phones can download the file directly. The server stops automatically as soon as the sharing window is closed.
+- **Custom Commands**: Run custom shell scripts directly from the Finder right-click menu.
+- **Customizable Menu & 31 Languages**: Reorder, group into submenus, or hide items in Settings; localized in 31 languages.
+
+## Pricing
+
+- **Free Download**: Includes Create New File and Open in Terminal for free, plus a **7-day free trial** of all Pro features.
+- **FinderX Pro (One-Time Lifetime Purchase)**: Unlocks Quick Move & Copy, Advanced Path Copy, Cut & Paste, QR Web Share, Create Alias, and Custom Commands permanently.
