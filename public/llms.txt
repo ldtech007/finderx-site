@@ -23,4 +23,4 @@
 ## Pricing
 
 - **Free Download**: Includes Create New File and Open in Terminal for free, plus a **7-day free trial** of all Pro features.
-- **FinderX Pro (One-Time Lifetime Purchase)**: Unlocks Quick Move & Copy, Advanced Path Copy, Cut & Paste, QR Web Share, Create Alias, and Custom Commands permanently.
+- **FinderX Pro (One-Time Lifetime Purchase)**: $0.99 — unlocks Quick Move & Copy, Advanced Path Copy, Cut & Paste, QR Web Share, Create Alias, and Custom Commands permanently.
