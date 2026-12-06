@@ -76,7 +76,7 @@ export interface UiCopy {
 const EN: UiCopy = {
   seoTitle: 'FinderX — Supercharge Your Mac Finder Right-Click Menu',
   seoDescription:
-    'Native macOS Finder right-click enhancer: create new files (TXT, Markdown, Swift, HTML, JSON, Python, Shell), cut & move, copy paths, open in Terminal, and share files via local Wi-Fi QR code.',
+    'Native macOS Finder right-click enhancer: create new files, cut & move, copy paths, open in Terminal, and share files via local Wi-Fi QR code.',
   navGuides: 'Guides',
   navHow: 'How it works',
   navPricing: 'Pricing',
@@ -499,7 +499,7 @@ const ES: UiCopy = {
   ...EN,
   seoTitle: 'FinderX — Potencia el menú contextual de Finder en Mac',
   seoDescription:
-    'Extensión nativa para el clic derecho de Finder en macOS: crea archivos nuevos, corta y mueve, copia rutas, abre Terminal y comparte archivos por código QR en Wi-Fi local.',
+    'Extensión nativa del clic derecho de Finder en macOS: crea archivos, corta y mueve, copia rutas, abre Terminal y comparte por código QR en Wi-Fi local.',
   navGuides: 'Guías',
   navHow: 'Cómo funciona',
   navPricing: 'Precios',
@@ -526,7 +526,7 @@ const DE: UiCopy = {
   ...EN,
   seoTitle: 'FinderX — Rechtsklick-Erweiterung für Mac Finder',
   seoDescription:
-    'Native macOS Finder-Erweiterung: Neue Dateien erstellen, Ausschneiden & Verschieben, Pfade kopieren, Terminal öffnen und Dateien per lokalem WLAN-QR-Code teilen.',
+    'Native macOS Finder-Erweiterung: neue Dateien erstellen, ausschneiden & verschieben, Pfade kopieren, Terminal öffnen, Dateien per WLAN-QR-Code teilen.',
   navGuides: 'Anleitungen',
   navHow: 'So funktioniert’s',
   navPricing: 'Preise',
@@ -553,7 +553,7 @@ const FR: UiCopy = {
   ...EN,
   seoTitle: 'FinderX — Boostez le menu clic droit du Finder sur Mac',
   seoDescription:
-    'Extension native pour le Finder macOS : créez de nouveaux fichiers, coupez/déplacez, copiez les chemins, ouvrez Terminal et partagez vos fichiers par QR code en Wi-Fi local.',
+    'Extension native du Finder macOS : créez des fichiers, coupez/déplacez, copiez les chemins, ouvrez Terminal et partagez par QR code en Wi-Fi local.',
   navGuides: 'Guides',
   navHow: 'Fonctionnement',
   navPricing: 'Tarifs',
