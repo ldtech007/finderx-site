@@ -38,7 +38,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'files',
     badge: 'New File • Free',
     shortTitle: 'Create New File in Finder',
-    title: 'How to Create a New File in Mac Finder Right-Click Menu',
+    title: 'Create a New File in the Finder Right-Click Menu',
     excerpt:
       'Add New Text File (.txt), Markdown (.md), RTF, HTML, JSON, Python, Shell Script, and .gitignore directly to your macOS Finder context menu.',
     readTime: '3 min read',
@@ -84,7 +84,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'files',
     badge: 'Templates • Free',
     shortTitle: 'Markdown & Code Templates',
-    title: 'Create Markdown, Python, HTML & JSON Files Instantly in Finder',
+    title: 'New Markdown, Python, HTML, JSON Files in Finder',
     excerpt:
       'Skip opening an editor just to create a blank .md, .py, .sh, .html, or .json file — generate ready-to-edit files right where you are browsing.',
     readTime: '3 min read',
@@ -126,7 +126,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'dev',
     badge: 'Developer • Free',
     shortTitle: 'Open in Terminal',
-    title: 'Open Current Finder Folder in Mac Terminal in One Click',
+    title: 'Open a Finder Folder in Terminal with One Click',
     excerpt:
       'Jump straight from any Finder folder to macOS Terminal at the exact working directory — say goodbye to dragging folders or typing cd commands.',
     readTime: '3 min read',
@@ -164,7 +164,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'files',
     badge: 'Templates • Custom',
     shortTitle: 'Custom File Templates',
-    title: 'Add Custom File Templates to Your Mac Finder Right-Click Menu',
+    title: 'Custom File Templates for Finder Right-Click Menu',
     excerpt:
       'Go beyond built-in formats by adding your own custom file templates (Swift, config files, README headers, or starter scripts) to FinderX.',
     readTime: '3 min read',
@@ -201,7 +201,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'dev',
     badge: 'Pro • Automation',
     shortTitle: 'Custom Shell Commands',
-    title: 'Run Custom Shell Scripts Directly from Mac Finder Context Menu',
+    title: 'Custom Shell Scripts in the Finder Context Menu',
     excerpt:
       'Turn repetitive terminal one-liners into one-click Finder context menu actions using FinderX Custom Commands.',
     readTime: '4 min read',
@@ -275,7 +275,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'workflow',
     badge: 'Pro • Quick Actions',
     shortTitle: 'Move, Copy & iCloud Alias',
-    title: 'One-Click Move to, Copy to, and Create Alias to Favorite Folders',
+    title: 'Move, Copy, and Alias Files to Favorite Folders',
     excerpt:
       'Send files to your favorite folders or iCloud Drive in one click, or create aliases without dragging across multiple Finder windows.',
     readTime: '3 min read',
@@ -312,7 +312,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'share',
     badge: 'Pro • Path Tools',
     shortTitle: 'Copy Path (POSIX / URL / HFS)',
-    title: 'Copy File Paths in POSIX, URL, HFS & Escaped Formats on Mac',
+    title: 'Copy File Paths: POSIX, URL, HFS, Escaped Formats',
     excerpt:
       'Copy exact file or folder paths in Unix/POSIX, File URL, HFS, escaped shell format, or plain filename directly from Finder.',
     readTime: '3 min read',
@@ -349,7 +349,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'share',
     badge: 'Pro • Local Wi-Fi',
     shortTitle: 'QR Code Share to Phone',
-    title: 'Share Files from Mac to iPhone or Android via Local Wi-Fi QR Code',
+    title: 'Share Files from Mac to iPhone via QR Code',
     excerpt:
       'Start an instant local HTTP file server on your Mac Wi-Fi and scan the QR code from any phone to download — zero cloud upload and auto-stops when closed.',
     readTime: '3 min read',
@@ -395,7 +395,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'setup',
     badge: 'Setup • macOS',
     shortTitle: 'Enable Finder Extension',
-    title: 'How to Enable FinderX in macOS System Settings & Fix Missing Menu',
+    title: 'Enable FinderX in macOS Settings, Fix Missing Menu',
     excerpt:
       'Step-by-step guide to enabling the FinderX Finder Sync extension in macOS Ventura, Sonoma, and Sequoia and refreshing Finder if the menu does not show.',
     readTime: '2 min read',
@@ -437,7 +437,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'setup',
     badge: 'Setup • Customization',
     shortTitle: 'Customize Context Menu',
-    title: 'How to Customize, Reorder & Group Your Finder Right-Click Menu',
+    title: 'Customize, Reorder & Group Finder Menus',
     excerpt:
       'Keep your Mac right-click menu fast and uncluttered by choosing top-level actions, grouping tools into submenus, and hiding unused items.',
     readTime: '3 min read',
@@ -474,7 +474,7 @@ const EN_GUIDES: GuideItem[] = [
     category: 'setup',
     badge: 'Compare • macOS',
     shortTitle: 'FinderX vs Alternatives',
-    title: 'FinderX vs Context Menu & Menuist: Native, Lightweight Finder Enhancer',
+    title: 'FinderX vs Context Menu & Menuist',
     excerpt:
       'Compare FinderX with other Mac Finder right-click tools — native Swift performance, App Sandbox security, local QR sharing, and one-time Lifetime pricing.',
     readTime: '4 min read',
