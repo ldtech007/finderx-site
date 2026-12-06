@@ -992,11 +992,3390 @@ const ZH_CN_GUIDES: GuideItem[] = [
   },
 ];
 
+const JA_GUIDES: GuideItem[] = [
+  {
+    slug: 'create-new-file-finder-mac',
+    category: 'files',
+    badge: '新規ファイル • 無料',
+    shortTitle: 'Finderで新規ファイル作成',
+    title: 'Finderの右クリックメニューで新規ファイルを作成',
+    excerpt:
+      'テキスト(.txt)、Markdown(.md)、RTF、HTML、JSON、Python、シェルスクリプト、.gitignoreを、macOSのFinderの右クリックメニューから直接作成できます。',
+    readTime: '約3分',
+    specPill: 'テンプレート8種以上',
+    specs: [
+      { label: '料金', value: 'ずっと無料' },
+      { label: '対応形式', value: 'TXT、MD、RTF、HTML、JSON、PY、SH、.gitignore' },
+      { label: 'カスタムテンプレート', value: '対応' },
+      { label: '対応OS', value: 'macOS 13.0 Ventura以降' },
+    ],
+    steps: [
+      {
+        title: 'Finderのフォルダ内で右クリック',
+        body: 'Finderで任意のフォルダ、デスクトップ、サイドバーの場所を開き、空白部分または既存の項目を右クリック（Controlキーを押しながらクリック）します。',
+      },
+      {
+        title: 'FinderXメニューから「新規ファイル」を選択',
+        body: '「新規ファイル」サブメニューにポインタを合わせ、テキストファイル(.txt)、Markdown(.md)、RTF書類(.rtf)、HTMLファイル(.html)、JSONファイル(.json)、Pythonスクリプト(.py)、シェルスクリプト(.sh)、Git Ignore(.gitignore)から選びます。',
+      },
+      {
+        title: '独自のカスタムテンプレートも追加可能',
+        body: 'FinderXの設定を開けば、プロジェクト専用のひな形など、独自のファイルテンプレートを登録して標準形式と並べて使えます。',
+      },
+    ],
+    checklist: [
+      'システム設定 → プライバシーとセキュリティ → 機能拡張 → Finderで、FinderXを有効にしてください。',
+      'macOSのApp Sandboxの許可ダイアログが出たら、フォルダへのアクセスを許可してください。',
+      'FinderXの設定で「新規ファイル」を右クリックメニューの最上位に固定できます。',
+    ],
+    faqs: [
+      {
+        q: 'FinderXで新規ファイルを作るのは無料ですか？',
+        a: 'はい。「新規ファイル」は、標準のテキスト、Markdown、コード、設定ファイル用テンプレートを含め、サブスクリプション不要でずっと無料です。',
+      },
+      {
+        q: 'デスクトップやiCloud Driveでも使えますか？',
+        a: 'はい。FinderXの機能拡張を有効にすれば、ローカルフォルダ、デスクトップ、外付けドライブ、iCloud Driveのどこでも「新規ファイル」が使えます。',
+      },
+    ],
+  },
+  {
+    slug: 'create-markdown-python-scripts-finder',
+    category: 'files',
+    badge: 'テンプレート • 無料',
+    shortTitle: 'Markdown・コードテンプレート',
+    title: 'FinderでMarkdownやPythonファイルを新規作成',
+    excerpt:
+      '空の.md、.py、.sh、.html、.jsonを作るためだけにエディタを開く必要はありません。今いるフォルダで、そのまま編集できるファイルを右クリックで生成できます。',
+    readTime: '約3分',
+    specPill: '開発者向けテンプレート',
+    specs: [
+      { label: 'コード形式', value: '.py、.sh、.html、.json、.gitignore' },
+      { label: 'ドキュメント形式', value: '.md、.txt、.rtf' },
+      { label: 'カスタムひな形', value: '対応' },
+      { label: '料金', value: '無料' },
+    ],
+    steps: [
+      {
+        title: '対象のプロジェクトフォルダをFinderで開く',
+        body: 'ターミナルに切り替えることなく、リポジトリやメモ用フォルダ、スクリプト置き場をFinderで開きます。',
+      },
+      {
+        title: 'スクリプトやドキュメントの形式を選ぶ',
+        body: '右クリックして、Markdown(.md)、Pythonスクリプト(.py)、シェルスクリプト(.sh)、HTMLファイル(.html)、JSONファイル(.json)、.gitignoreから選びます。',
+      },
+      {
+        title: 'そのまま既定のアプリで編集開始',
+        body: '作成した.md、.py、.sh、.html、.jsonファイルをダブルクリックして開くか、FinderXからフォルダをターミナルで開いてスクリプトを実行できます。',
+      },
+    ],
+    checklist: [
+      'よく使う形式はFinderXの設定で有効にしておきましょう。',
+      '繰り返し使う設定ファイルやREADMEのヘッダーは、カスタムテンプレートに登録できます。',
+      'AppleシリコンとIntel Macの両方にネイティブ対応しています。',
+    ],
+    faqs: [
+      {
+        q: '.gitignoreのようなドットファイルも作れますか？',
+        a: 'はい。「新規ファイル」サブメニューにはGit Ignore(.gitignore)が標準テンプレートとして用意されています。',
+      },
+    ],
+  },
+  {
+    slug: 'open-terminal-from-finder',
+    category: 'dev',
+    badge: '開発者向け • 無料',
+    shortTitle: 'ターミナルで開く',
+    title: 'Finderのフォルダをワンクリックでターミナルで開く',
+    excerpt:
+      'Finderのどのフォルダからでも、そのフォルダを作業ディレクトリにしてmacOSのターミナルを直接開けます。フォルダをドラッグしたりcdコマンドを打ったりする必要はありません。',
+    readTime: '約3分',
+    specPill: 'ターミナル',
+    specs: [
+      { label: 'ターミナル', value: 'ずっと無料' },
+      { label: '作業ディレクトリ', value: '現在のFinderフォルダ' },
+      { label: 'パスの扱い', value: 'スペースやUnicode文字でも安全' },
+      { label: 'アーキテクチャ', value: 'ユニバーサルバイナリ' },
+    ],
+    steps: [
+      {
+        title: '開きたいフォルダの中で右クリック',
+        body: 'Finderで任意のフォルダを開き、空白部分またはサブフォルダを右クリックします。',
+      },
+      {
+        title: '「ターミナルで開く」を選択',
+        body: 'FinderXがそのフォルダのパスでmacOSのターミナルを起動するので、gitやビルド、スクリプトのコマンドをすぐ実行できます。',
+      },
+    ],
+    checklist: [
+      '「ターミナルで開く」はFinderXの無料機能で、ずっと無料です。',
+      'cdコマンドを打ったり、フォルダをターミナルへドラッグしたりする必要はありません。',
+      'スペースや日本語を含むフォルダ名でも正しく動作します。',
+    ],
+    faqs: [
+      {
+        q: '「ターミナルで開く」は無料で使えますか？',
+        a: 'はい。サブスクリプションや利用期限なしで、FinderXの無料の基本機能に含まれています。',
+      },
+    ],
+  },
+  {
+    slug: 'custom-file-templates-finder-mac',
+    category: 'files',
+    badge: 'テンプレート • カスタム',
+    shortTitle: 'カスタムファイルテンプレート',
+    title: 'Finderの右クリックにカスタムテンプレートを追加',
+    excerpt:
+      '標準形式に加えて、Swiftファイル、設定ファイル、READMEのヘッダー、よく使うスクリプトなど、独自のファイルテンプレートをFinderXに追加できます。',
+    readTime: '約3分',
+    specPill: 'カスタムテンプレート',
+    specs: [
+      { label: '標準形式', value: 'TXT、MD、Swift、RTF、HTML、JSON、PY、SH、.gitignore' },
+      { label: 'カスタムテンプレート', value: '設定から追加可能' },
+      { label: '同期', value: 'Appグループ経由で即時反映' },
+      { label: '対応OS', value: 'macOS 13.0 Ventura以降' },
+    ],
+    steps: [
+      {
+        title: 'FinderXの設定 → カスタムテンプレートを開く',
+        body: 'FinderXを起動し、使いたいファイル拡張子と初期コンテンツで新しいテンプレートを追加します。',
+      },
+      {
+        title: 'Finderのどのフォルダでもワンクリックで作成',
+        body: 'Finderで右クリックして「新規ファイル」メニューを開き、カスタムテンプレートを選ぶと、すぐに使えるファイルが生成されます。',
+      },
+    ],
+    checklist: [
+      '繰り返し使うREADMEのヘッダーやSwiftファイル、設定テンプレートに最適です。',
+      '変更はFinderの右クリックメニューに即座に反映されます。',
+    ],
+    faqs: [
+      {
+        q: 'Swiftや独自の拡張子のファイルも作れますか？',
+        a: 'はい。標準テンプレートに加え、FinderXの設定で独自の拡張子を持つカスタムテンプレートを定義できます。',
+      },
+    ],
+  },
+  {
+    slug: 'custom-shell-commands-finder-menu',
+    category: 'dev',
+    badge: 'Pro • 自動化',
+    shortTitle: 'カスタムシェルコマンド',
+    title: 'Finderの右クリックメニューでシェルスクリプトを実行',
+    excerpt:
+      'ターミナルで繰り返し打つコマンドを、FinderXのカスタムコマンドで右クリックメニューのワンクリック操作に変えられます。',
+    readTime: '約4分',
+    specPill: 'シェルスクリプト',
+    specs: [
+      { label: 'プラン', value: 'FinderX Pro（7日間無料トライアル）' },
+      { label: '実行方法', value: 'Finderの右クリックから直接実行' },
+      { label: '活用例', value: 'Gitステータス、圧縮、クリーンアップ、ビルドスクリプト' },
+      { label: 'サンドボックス', value: 'macOS App Sandbox' },
+    ],
+    steps: [
+      {
+        title: 'FinderXの設定 → カスタムコマンドを開く',
+        body: '新しいコマンドを作成し、分かりやすいメニュー名を付けてシェルスクリプトを入力します。',
+      },
+      {
+        title: 'Finderのどのフォルダからでも実行',
+        body: 'Finderで右クリックしてカスタムコマンドを選ぶと、選択中のファイルまたは現在のフォルダに対して実行されます。',
+      },
+    ],
+    checklist: [
+      'シェルコマンドは、まずターミナルで期待どおりに動くかテストしてください。',
+      '7日間のPro無料トライアルと買い切りのLifetimeアクセスに含まれます。',
+    ],
+    faqs: [
+      {
+        q: 'カスタムコマンドにはサブスクリプションが必要ですか？',
+        a: 'いいえ。FinderX Proは買い切り（Lifetime）で、7日間の無料トライアルでカスタムコマンドも試せます。',
+      },
+    ],
+  },
+  {
+    slug: 'cut-and-paste-files-mac-finder',
+    category: 'workflow',
+    badge: 'Pro • ファイル操作',
+    shortTitle: 'カット＆ペースト',
+    title: 'MacのFinderでWindows風カット＆ペーストを使う',
+    excerpt:
+      'Option+Command+Vを覚えなくても、macOSのFinderの右クリックメニューでおなじみの「切り取り」と「貼り付け」が使えます。',
+    readTime: '約3分',
+    specPill: '切り取り＆貼り付け',
+    specs: [
+      { label: 'プラン', value: 'FinderX Pro（7日間無料トライアル）' },
+      { label: '操作', value: '右クリックメニューで切り取り＆貼り付け' },
+      { label: '対象', value: 'ファイルとフォルダ' },
+      { label: '対応OS', value: 'macOS 13.0 Ventura以降' },
+    ],
+    steps: [
+      {
+        title: '移動したいファイルやフォルダを右クリック',
+        body: 'コピーから始めるのではなく、FinderXのショートカットメニューから「切り取り」を選びます。',
+      },
+      {
+        title: '移動先のフォルダへ移動して「貼り付け」',
+        body: '移動先のフォルダ内で右クリックして「貼り付け」をクリックすると、項目がきれいに移動します。',
+      },
+    ],
+    checklist: [
+      '右クリックの切り取り＆貼り付けが恋しい、Windowsから乗り換えた方に最適です。',
+      'ローカルフォルダ、デスクトップ、外付けドライブの間で使えます。',
+    ],
+    faqs: [
+      {
+        q: 'FinderXの切り取り＆貼り付けは、macOSのコピー＋移動と何が違いますか？',
+        a: 'macOSのFinderでは「ここに項目を移動」はペースト時にOptionキーを押さないと出てきません。FinderXは「切り取り」と「貼り付け」を右クリックメニューに直接表示します。',
+      },
+    ],
+  },
+  {
+    slug: 'move-copy-create-alias-icloud-finder',
+    category: 'workflow',
+    badge: 'Pro • クイックアクション',
+    shortTitle: '移動・コピー・エイリアス',
+    title: 'よく使うフォルダへ移動・コピー、エイリアス作成',
+    excerpt:
+      '複数のFinderウィンドウ間でドラッグしなくても、ファイルをよく使うフォルダやiCloud Driveへワンクリックで送ったり、エイリアスを作成したりできます。',
+    readTime: '約3分',
+    specPill: '移動 / コピー / エイリアス',
+    specs: [
+      { label: 'プラン', value: 'FinderX Pro（7日間無料トライアル）' },
+      { label: '操作', value: '移動先…、コピー先…、エイリアスを作成…' },
+      { label: 'iCloud Drive', value: '標準のクイック送信先として用意' },
+      { label: 'お気に入り', value: '送信先フォルダをカスタム可能' },
+    ],
+    steps: [
+      {
+        title: '設定でお気に入りの送信先フォルダを登録',
+        body: 'よく整理するフォルダ（ダウンロード、プロジェクト、アーカイブなど）を、iCloud Driveと並べて追加します。',
+      },
+      {
+        title: 'ファイルを右クリックして移動・コピー・エイリアス作成を選択',
+        body: 'サブメニューから送信先フォルダを選ぶと、FinderXがその場で処理します。',
+      },
+    ],
+    checklist: [
+      'ダウンロードフォルダやデスクトップの散らかり整理に最適です。',
+      'サインインしていればiCloud Driveは自動で検出されます。',
+    ],
+    faqs: [
+      {
+        q: '「移動」や「コピー」の送信先フォルダは変更できますか？',
+        a: 'はい。FinderXの設定で、お気に入りの送信先フォルダを管理できます。',
+      },
+    ],
+  },
+  {
+    slug: 'copy-file-path-posix-url-mac',
+    category: 'share',
+    badge: 'Pro • パスツール',
+    shortTitle: 'パスをコピー（POSIX / URL / HFS）',
+    title: 'ファイルパスをPOSIX、URL、HFS、エスケープ形式でコピー',
+    excerpt:
+      'Unix/POSIXパス、ファイルURL、HFSパス、シェル用エスケープ形式、ファイル名のみを、Finderから正確にコピーできます。',
+    readTime: '約3分',
+    specPill: '複数形式のパス',
+    specs: [
+      { label: 'プラン', value: 'FinderX Pro（7日間無料トライアル）' },
+      { label: '形式', value: 'POSIX/Unix、HFS、URL、エスケープ、ファイル名' },
+      { label: '複数選択', value: '対応' },
+      { label: 'クリップボード', value: '即時コピー＋HUDで通知' },
+    ],
+    steps: [
+      {
+        title: '1つ以上のファイルやフォルダを右クリック',
+        body: 'ターミナル、スクリプト、メール、ドキュメントでパスが必要な項目を選択します。',
+      },
+      {
+        title: '「パスをコピー」から形式を選択',
+        body: '標準のPOSIXパス、シェル用エスケープ済みパス、file:// URL、HFSパス、ファイル名のみから選べます。',
+      },
+    ],
+    checklist: [
+      'スペースを含むパスをターミナルに貼るときはエスケープ形式が便利です。',
+      'ドキュメントやブラウザでローカルファイルへリンクするときはファイルURLを使いましょう。',
+    ],
+    faqs: [
+      {
+        q: 'コピーしたときに確認は表示されますか？',
+        a: 'はい。コピーしたパスを確認できる、すっきりしたHUD通知が表示されます。',
+      },
+    ],
+  },
+  {
+    slug: 'share-files-mac-to-phone-qr-code',
+    category: 'share',
+    badge: 'Pro • ローカルWi-Fi',
+    shortTitle: 'QRコードでスマホへ共有',
+    title: 'QRコードでMacからiPhoneへファイルを共有',
+    excerpt:
+      'MacのWi-Fi上でローカルHTTPファイルサーバーを即座に起動し、スマホでQRコードを読み取るだけでダウンロード。クラウドへのアップロードは一切なく、閉じれば自動で停止します。',
+    readTime: '約3分',
+    specPill: 'ローカルWi-Fi QR',
+    specs: [
+      { label: 'プラン', value: 'FinderX Pro（7日間無料トライアル）' },
+      { label: '転送方式', value: 'ローカルWi-Fi HTTPサーバー' },
+      { label: 'クラウドアップロード', value: 'なし（100%ローカル）' },
+      { label: 'セキュリティ', value: 'QRウィンドウを閉じると自動停止' },
+    ],
+    steps: [
+      {
+        title: 'Macとスマホを同じWi-Fiに接続',
+        body: 'iPhone、iPad、Androidデバイスを、Macと同じローカルWi-Fiネットワークに接続します。',
+      },
+      {
+        title: 'ファイルを右クリックして「QRコードで共有」を選択',
+        body: 'FinderXがローカルHTTPサーバーを起動し、見やすいQRコードのウィンドウを開きます。',
+      },
+      {
+        title: 'スマホのカメラで読み取り、終わったら閉じる',
+        body: 'スマホでリンクをタップすればすぐにダウンロードできます。QRウィンドウを閉じるとサーバーが即座に停止し、ファイルが公開されたままになることはありません。',
+      },
+    ],
+    checklist: [
+      'AirDropやメッセージアプリは不要。Androidでも使えます。',
+      'ダウンロードページはFinderXで選択した言語に追随します。',
+      'ウィンドウを閉じた瞬間にサーバーは自動で停止します。',
+    ],
+    faqs: [
+      {
+        q: 'QR Web共有はAndroidスマホでも使えますか？',
+        a: 'はい。同じWi-Fiに接続した、カメラとWebブラウザのあるスマホならどれでもQRコードを読み取ってファイルをダウンロードできます。',
+      },
+      {
+        q: 'QRウィンドウを閉じた後もファイルにアクセスできますか？',
+        a: 'いいえ。QRウィンドウを閉じると、FinderXはローカル共有サーバーを即座に停止します。',
+      },
+    ],
+  },
+  {
+    slug: 'enable-finderx-extension-macos-settings',
+    category: 'setup',
+    badge: '設定 • macOS',
+    shortTitle: 'Finder機能拡張を有効化',
+    title: 'macOSの設定でFinderXを有効化、メニューが出ないときは',
+    excerpt:
+      'macOS Ventura、Sonoma、SequoiaでFinderXのFinder同期機能拡張を有効にする手順と、右クリックメニューが表示されないときにFinderを再度開く方法を解説します。',
+    readTime: '約2分',
+    specPill: 'macOS 13.0以降',
+    specs: [
+      { label: '設定の場所', value: 'システム設定 → プライバシーとセキュリティ → 機能拡張 → Finder' },
+      { label: '互換性', value: 'macOS 13 Ventura 〜 macOS 15 Sequoia' },
+      { label: '再起動のショートカット', value: 'Optionキーを押しながらFinderを右クリック → 再度開く' },
+      { label: 'アーキテクチャ', value: 'AppleシリコンとIntel' },
+    ],
+    steps: [
+      {
+        title: 'インストール後にFinderXを一度起動',
+        body: 'アプリケーションフォルダからFinderXを開くと、macOSにFinder同期機能拡張が登録されます。',
+      },
+      {
+        title: 'システム設定でFinderXを有効にする',
+        body: 'システム設定 → プライバシーとセキュリティ → 機能拡張 → Finderを開き、FinderXの横のチェックボックスをオンにします。',
+      },
+      {
+        title: '必要に応じてFinderを再度開く',
+        body: '右クリックメニューがすぐ表示されない場合は、Optionキーを押しながらDockのFinderアイコンを右クリックし、「再度開く」を選びます。',
+      },
+    ],
+    checklist: [
+      'FinderXが/Applicationsにインストールされていることを確認してください。',
+      'Finder機能拡張の一覧でFinderXにチェックが入っているか確認してください。',
+      'FinderXは1コピーだけにして、機能拡張の重複登録を避けてください。',
+    ],
+    faqs: [
+      {
+        q: 'なぜFinderXを手動で有効にする必要があるのですか？',
+        a: 'セキュリティのため、macOSではFinder同期機能拡張をシステム設定でユーザーが明示的に承認する必要があります。',
+      },
+    ],
+  },
+  {
+    slug: 'customize-finder-right-click-menu',
+    category: 'setup',
+    badge: '設定 • カスタマイズ',
+    shortTitle: '右クリックメニューをカスタマイズ',
+    title: 'Finderのメニューをカスタマイズ、並べ替え、グループ化',
+    excerpt:
+      'よく使う操作を最上位に置き、ツールをサブメニューにまとめ、使わない項目を隠して、Macの右クリックメニューを高速で散らからない状態に保てます。',
+    readTime: '約3分',
+    specPill: 'メニューレイアウト',
+    specs: [
+      { label: '最上位の項目', value: '順序をカスタマイズ可能' },
+      { label: 'サブメニューのグループ化', value: 'FinderXサブメニュー内またはフラット表示' },
+      { label: '項目を隠す', value: '操作ごとにオン/オフ' },
+      { label: '言語', value: '31言語を内蔵' },
+    ],
+    steps: [
+      {
+        title: 'FinderXの設定 → メニューのカスタマイズを開く',
+        body: 'アプリケーションまたはメニューバーからFinderXを起動し、メニューのカスタマイズ画面を開きます。',
+      },
+      {
+        title: '操作を並べ替え、グループ化、非表示に',
+        body: '毎日使う操作（新規ファイルやターミナルで開くなど）はルートレベルに置き、頻度の低い項目はサブメニューに入れるか隠します。',
+      },
+    ],
+    checklist: [
+      '変更はAppグループ経由でFinder同期機能拡張に即座に同期されます。',
+      '希望すれば、アプリとメニューの言語をシステムの地域設定とは別に切り替えられます。',
+    ],
+    faqs: [
+      {
+        q: 'FinderXのメニュー言語は変更できますか？',
+        a: 'はい。FinderXは31言語に対応し、設定で好みの言語を選べます。',
+      },
+    ],
+  },
+  {
+    slug: 'finderx-vs-context-menu-menuist',
+    category: 'setup',
+    badge: '比較 • macOS',
+    shortTitle: 'FinderXと代替ツールの比較',
+    title: 'FinderXとContext Menu、Menuistを比較',
+    excerpt:
+      'FinderXと他のMac用Finder右クリックツールを比較。ネイティブSwiftのパフォーマンス、App Sandboxのセキュリティ、ローカルQR共有、買い切りのLifetime価格が特長です。',
+    readTime: '約4分',
+    specPill: '比較',
+    specs: [
+      { label: '技術スタック', value: '100%ネイティブSwift + Finder同期' },
+      { label: 'セキュリティ', value: 'Apple App Sandbox有効' },
+      { label: '独自機能', value: 'ローカルWi-Fi QR Web共有を内蔵' },
+      { label: '価格', value: '無料の基本機能 + 7日間トライアル + 買い切りLifetime' },
+    ],
+    steps: [
+      {
+        title: '重いランタイムなしのネイティブSwift',
+        body: 'FinderXはmacOS 13以降向けにSwiftでネイティブに書かれており、AppleシリコンとIntel Macの両方でFinderの応答性を保ちます。',
+      },
+      {
+        title: '日常の操作すべて＋内蔵QR共有',
+        body: '新規ファイル、切り取りと移動、パスのコピー、移動/コピー/エイリアス、ターミナルで開くに加え、ローカルWi-FiのQRファイルサーバーも備えています。',
+      },
+      {
+        title: '継続的なサブスクリプションは不要',
+        body: '新規ファイルとターミナルで開くはずっと無料。Proの7日間トライアルと、1回だけの買い切りLifetimeアンロックがあります。',
+      },
+    ],
+    checklist: [
+      'Apple App Sandbox対応のMac App Store配信。',
+      '31言語を標準サポート。',
+      '月額サブスクリプションのない買い切り価格。',
+    ],
+    faqs: [
+      {
+        q: '購入前にPro機能を試せますか？',
+        a: 'はい。新規インストールには、FinderX Proの全機能が使える7日間の無料トライアルが含まれています。',
+      },
+    ],
+  },
+];
+
+
+const KO_GUIDES: GuideItem[] = [
+  {
+    slug: 'create-new-file-finder-mac',
+    category: 'files',
+    badge: '새 파일 • 무료',
+    shortTitle: 'Finder에서 새 파일 만들기',
+    title: 'Finder 우클릭 메뉴에서 바로 새 파일 만들기',
+    excerpt:
+      'macOS Finder의 우클릭 메뉴에서 텍스트(.txt), Markdown(.md), RTF, HTML, JSON, Python, 셸 스크립트, .gitignore 파일을 바로 만들 수 있습니다.',
+    readTime: '약 3분',
+    specPill: '템플릿 8종 이상',
+    specs: [
+      { label: '요금', value: '평생 무료' },
+      { label: '기본 형식', value: 'TXT, MD, RTF, HTML, JSON, PY, SH, .gitignore' },
+      { label: '사용자 템플릿', value: '지원' },
+      { label: 'macOS 지원', value: 'macOS 13.0 Ventura 이상' },
+    ],
+    steps: [
+      {
+        title: 'Finder 폴더 안에서 우클릭하기',
+        body: 'Finder에서 폴더, 데스크탑, 사이드바 위치를 열고 빈 공간이나 기존 항목을 마우스 오른쪽 버튼으로 클릭(또는 Control-클릭)하세요.',
+      },
+      {
+        title: 'FinderX 메뉴에서 새 파일 선택하기',
+        body: '새 파일 하위 메뉴에서 텍스트 파일(.txt), Markdown(.md), RTF 문서(.rtf), HTML 파일(.html), JSON 파일(.json), Python 스크립트(.py), 셸 스크립트(.sh), Git Ignore(.gitignore) 중 원하는 형식을 고르세요.',
+      },
+      {
+        title: '나만의 사용자 템플릿 추가하기',
+        body: 'FinderX 설정을 열면 프로젝트 전용 보일러플레이트 같은 사용자 파일 템플릿을 등록해 기본 형식과 함께 사용할 수 있습니다.',
+      },
+    ],
+    checklist: [
+      '시스템 설정 → 개인정보 보호 및 보안 → 확장 프로그램 → Finder에서 FinderX를 활성화하세요.',
+      'macOS App Sandbox가 폴더 접근 권한을 요청하면 허용하세요.',
+      'FinderX 설정에서 새 파일을 우클릭 메뉴 최상단에 고정할 수 있습니다.',
+    ],
+    faqs: [
+      {
+        q: 'FinderX에서 새 파일을 만드는 건 무료인가요?',
+        a: '네. 새 파일 기능은 기본 텍스트, Markdown, 코드, 설정 템플릿을 포함해 구독 없이 평생 무료입니다.',
+      },
+      {
+        q: '데스크탑과 iCloud Drive에서도 되나요?',
+        a: '네. FinderX 확장 프로그램을 활성화하면 로컬 폴더, 데스크탑, 외장 드라이브, iCloud Drive 어디에서나 새 파일을 만들 수 있습니다.',
+      },
+    ],
+  },
+  {
+    slug: 'create-markdown-python-scripts-finder',
+    category: 'files',
+    badge: '템플릿 • 무료',
+    shortTitle: 'Markdown 및 코드 템플릿',
+    title: 'Finder에서 Markdown, Python 파일 바로 만들기',
+    excerpt:
+      '빈 .md, .py, .sh, .html, .json 파일을 만들려고 편집기를 열 필요가 없습니다. 지금 보고 있는 폴더에서 바로 편집 가능한 파일을 생성하세요.',
+    readTime: '약 3분',
+    specPill: '개발용 템플릿',
+    specs: [
+      { label: '코드 형식', value: '.py, .sh, .html, .json, .gitignore' },
+      { label: '문서 형식', value: '.md, .txt, .rtf' },
+      { label: '사용자 보일러플레이트', value: '지원' },
+      { label: '요금', value: '무료' },
+    ],
+    steps: [
+      {
+        title: 'Finder에서 대상 프로젝트 폴더 열기',
+        body: '터미널로 전환하지 않고 저장소, 메모 폴더, 스크립트 디렉토리를 Finder에서 여세요.',
+      },
+      {
+        title: '스크립트나 문서 형식 고르기',
+        body: '우클릭 후 Markdown(.md), Python 스크립트(.py), 셸 스크립트(.sh), HTML 파일(.html), JSON 파일(.json) 또는 .gitignore를 선택하세요.',
+      },
+      {
+        title: '기본 앱에서 바로 편집하기',
+        body: '새로 만든 .md, .py, .sh, .html, .json 파일을 더블클릭해 편집하거나, FinderX에서 폴더를 터미널로 바로 열어 스크립트를 실행하세요.',
+      },
+    ],
+    checklist: [
+      '자주 쓰는 형식은 FinderX 설정에서 활성화해 두세요.',
+      '반복 사용하는 설정 파일이나 README 머리글은 사용자 템플릿으로 추가하세요.',
+      'Apple Silicon과 Intel Mac 모두 네이티브로 동작합니다.',
+    ],
+    faqs: [
+      {
+        q: '.gitignore 같은 숨김 파일도 만들 수 있나요?',
+        a: '네. Git Ignore(.gitignore)가 새 파일 하위 메뉴에 기본 템플릿으로 포함되어 있습니다.',
+      },
+    ],
+  },
+  {
+    slug: 'open-terminal-from-finder',
+    category: 'dev',
+    badge: '개발자 • 무료',
+    shortTitle: '터미널에서 열기',
+    title: 'Finder 폴더를 클릭 한 번으로 터미널에서 열기',
+    excerpt:
+      'Finder의 어떤 폴더에서든 해당 폴더를 작업 디렉토리로 macOS 터미널을 바로 열 수 있습니다. 폴더를 드래그하거나 cd 명령을 입력할 필요가 없습니다.',
+    readTime: '약 3분',
+    specPill: '터미널',
+    specs: [
+      { label: '터미널', value: '평생 무료' },
+      { label: '작업 디렉토리', value: '현재 Finder 폴더' },
+      { label: '경로 처리', value: '공백 및 유니코드 이름도 안전' },
+      { label: '아키텍처', value: '유니버설 바이너리' },
+    ],
+    steps: [
+      {
+        title: '들어가고 싶은 폴더 안에서 우클릭하기',
+        body: 'Finder에서 폴더를 열고 빈 공간이나 하위 폴더를 우클릭하세요.',
+      },
+      {
+        title: '터미널에서 열기 선택하기',
+        body: 'FinderX가 해당 폴더 경로로 macOS 터미널을 바로 실행하므로 git, 빌드, 스크립트 명령을 즉시 실행할 수 있습니다.',
+      },
+    ],
+    checklist: [
+      '터미널에서 열기는 FinderX에서 평생 무료입니다.',
+      'cd 명령을 입력하거나 폴더를 터미널로 드래그할 필요가 없습니다.',
+      '공백이나 유니코드 문자가 포함된 폴더 이름에서도 동작합니다.',
+    ],
+    faqs: [
+      {
+        q: '터미널에서 열기는 무료인가요?',
+        a: '네. 구독이나 시간 제한 없이 FinderX 무료 기본 기능에 포함되어 있습니다.',
+      },
+    ],
+  },
+  {
+    slug: 'custom-file-templates-finder-mac',
+    category: 'files',
+    badge: '템플릿 • 사용자 지정',
+    shortTitle: '사용자 파일 템플릿',
+    title: 'Finder 우클릭 메뉴에 사용자 템플릿 추가하기',
+    excerpt:
+      '기본 형식을 넘어 Swift 파일, 설정 파일, README 머리글, 시작 스크립트 같은 나만의 파일 템플릿을 FinderX에 추가할 수 있습니다.',
+    readTime: '약 3분',
+    specPill: '사용자 템플릿',
+    specs: [
+      { label: '기본 형식', value: 'TXT, MD, Swift, RTF, HTML, JSON, PY, SH, .gitignore' },
+      { label: '사용자 템플릿', value: '설정에서 추가 지원' },
+      { label: '동기화', value: 'App Groups로 즉시 반영' },
+      { label: 'macOS', value: 'macOS 13.0 Ventura 이상' },
+    ],
+    steps: [
+      {
+        title: 'FinderX 설정 → 사용자 템플릿 열기',
+        body: 'FinderX를 실행하고 원하는 파일 확장자와 시작 내용으로 새 템플릿을 추가하세요.',
+      },
+      {
+        title: '어떤 Finder 폴더에서든 클릭 한 번으로 생성',
+        body: 'Finder에서 우클릭해 새 파일 메뉴를 열고 사용자 템플릿을 선택하면 바로 사용할 수 있는 파일이 생성됩니다.',
+      },
+    ],
+    checklist: [
+      '반복되는 README 머리글, Swift 파일, 설정 템플릿에 안성맞춤입니다.',
+      '변경 사항은 Finder 우클릭 메뉴에 즉시 반영됩니다.',
+    ],
+    faqs: [
+      {
+        q: 'Swift나 사용자 확장자 파일도 만들 수 있나요?',
+        a: '네. 기본 템플릿을 사용하거나 FinderX 설정에서 직접 확장자를 지정한 사용자 템플릿을 만들 수 있습니다.',
+      },
+    ],
+  },
+  {
+    slug: 'custom-shell-commands-finder-menu',
+    category: 'dev',
+    badge: 'Pro • 자동화',
+    shortTitle: '사용자 셸 명령어',
+    title: 'Finder 단축 메뉴에서 셸 스크립트 실행하기',
+    excerpt:
+      '반복되는 터미널 한 줄 명령을 FinderX 사용자 명령어로 만들어 Finder 단축 메뉴에서 클릭 한 번으로 실행하세요.',
+    readTime: '약 4분',
+    specPill: '셸 스크립트',
+    specs: [
+      { label: '요금제', value: 'FinderX Pro(7일 무료 체험)' },
+      { label: '실행 방식', value: 'Finder 우클릭에서 바로 실행' },
+      { label: '활용 사례', value: 'Git 상태 확인, 압축, 정리, 빌드 스크립트' },
+      { label: '샌드박스', value: 'macOS App Sandbox' },
+    ],
+    steps: [
+      {
+        title: 'FinderX 설정 → 사용자 명령어 열기',
+        body: '새 명령어 항목을 만들고 알기 쉬운 메뉴 이름을 정한 뒤 셸 스크립트를 입력하세요.',
+      },
+      {
+        title: '어떤 Finder 폴더에서든 실행하기',
+        body: 'Finder에서 우클릭하고 사용자 명령어를 선택하면 선택한 파일이나 현재 디렉토리에 대해 실행됩니다.',
+      },
+    ],
+    checklist: [
+      '셸 명령어는 먼저 터미널에서 예상대로 동작하는지 테스트하세요.',
+      '7일 무료 Pro 체험과 평생 이용권에 포함됩니다.',
+    ],
+    faqs: [
+      {
+        q: '사용자 명령어를 쓰려면 구독이 필요한가요?',
+        a: '아니요. FinderX Pro는 일회성 평생 구매이며, 7일 무료 체험 기간에도 사용자 명령어를 테스트할 수 있습니다.',
+      },
+    ],
+  },
+  {
+    slug: 'cut-and-paste-files-mac-finder',
+    category: 'workflow',
+    badge: 'Pro • 파일 워크플로',
+    shortTitle: 'Mac에서 오려두기와 붙여넣기',
+    title: 'Mac Finder에서 Windows식 오려두기와 붙여넣기',
+    excerpt:
+      'Option+Command+V를 외우지 않아도 macOS Finder 우클릭 메뉴에서 익숙한 오려두기와 붙여넣기를 바로 사용할 수 있습니다.',
+    readTime: '약 3분',
+    specPill: '오려두기 및 붙여넣기',
+    specs: [
+      { label: '요금제', value: 'FinderX Pro(7일 무료 체험)' },
+      { label: '동작', value: '우클릭 메뉴의 오려두기 및 붙여넣기' },
+      { label: '적용 범위', value: '파일과 폴더' },
+      { label: 'macOS', value: 'macOS 13.0 Ventura 이상' },
+    ],
+    steps: [
+      {
+        title: '이동할 파일이나 폴더를 우클릭하기',
+        body: '먼저 복사하는 대신 FinderX 단축 메뉴에서 오려두기를 선택하세요.',
+      },
+      {
+        title: '대상 폴더로 이동해 붙여넣기',
+        body: '대상 폴더 안에서 우클릭하고 붙여넣기를 클릭하면 항목이 깔끔하게 이동합니다.',
+      },
+    ],
+    checklist: [
+      '우클릭 오려두기와 붙여넣기가 그리운 Windows 전환 사용자에게 좋습니다.',
+      '로컬 폴더, 데스크탑, 외장 드라이브에서 모두 동작합니다.',
+    ],
+    faqs: [
+      {
+        q: 'FinderX의 오려두기/붙여넣기는 macOS의 복사+이동과 뭐가 다른가요?',
+        a: 'macOS Finder는 붙여넣을 때 Option 키를 눌러야만 여기로 항목 이동이 나타납니다. FinderX는 오려두기와 붙여넣기 항목을 우클릭 메뉴에 직접 제공합니다.',
+      },
+    ],
+  },
+  {
+    slug: 'move-copy-create-alias-icloud-finder',
+    category: 'workflow',
+    badge: 'Pro • 빠른 동작',
+    shortTitle: '이동, 복사 및 가리개',
+    title: '파일을 즐겨찾는 폴더로 이동, 복사, 가리개 만들기',
+    excerpt:
+      '여러 Finder 창 사이를 드래그하지 않고 파일을 즐겨찾는 폴더나 iCloud Drive로 한 번에 보내거나 가리개를 만들 수 있습니다.',
+    readTime: '약 3분',
+    specPill: '이동 / 복사 / 가리개',
+    specs: [
+      { label: '요금제', value: 'FinderX Pro(7일 무료 체험)' },
+      { label: '동작', value: '다음으로 이동, 다음으로 복사, 가리개 만들기' },
+      { label: 'iCloud Drive', value: '기본 빠른 대상 내장' },
+      { label: '즐겨찾기', value: '사용자 대상 폴더 지정 가능' },
+    ],
+    steps: [
+      {
+        title: '설정에서 즐겨찾는 대상 폴더 구성하기',
+        body: '자주 정리하는 폴더(다운로드, 프로젝트, 보관함)를 iCloud Drive와 함께 추가하세요.',
+      },
+      {
+        title: '파일을 우클릭하고 이동, 복사, 가리개 만들기 선택하기',
+        body: '하위 메뉴에서 대상 폴더를 고르면 FinderX가 즉시 전송을 처리합니다.',
+      },
+    ],
+    checklist: [
+      '다운로드와 데스크탑의 어수선함을 정리하는 데 이상적입니다.',
+      '로그인되어 있으면 iCloud Drive가 자동으로 감지됩니다.',
+    ],
+    faqs: [
+      {
+        q: '이동과 복사에 표시되는 폴더를 바꿀 수 있나요?',
+        a: '네. FinderX 설정에서 즐겨찾는 대상 폴더를 관리할 수 있습니다.',
+      },
+    ],
+  },
+  {
+    slug: 'copy-file-path-posix-url-mac',
+    category: 'share',
+    badge: 'Pro • 경로 도구',
+    shortTitle: '경로 복사(POSIX / URL / HFS)',
+    title: '파일 경로를 POSIX, URL, HFS, 이스케이프 형식으로 복사',
+    excerpt:
+      'Finder에서 Unix/POSIX, 파일 URL, HFS, 셸 이스케이프 형식 또는 파일 이름만으로 정확한 파일과 폴더 경로를 복사하세요.',
+    readTime: '약 3분',
+    specPill: '다중 형식 경로',
+    specs: [
+      { label: '요금제', value: 'FinderX Pro(7일 무료 체험)' },
+      { label: '형식', value: 'POSIX/Unix, HFS, URL, 이스케이프, 파일 이름' },
+      { label: '다중 선택', value: '지원' },
+      { label: '클립보드', value: '즉시 복사 + HUD 피드백' },
+    ],
+    steps: [
+      {
+        title: '파일이나 폴더를 하나 이상 우클릭하기',
+        body: '터미널, 스크립트, 이메일, 문서에서 경로가 필요한 항목을 선택하세요.',
+      },
+      {
+        title: '경로 복사 메뉴에서 형식 고르기',
+        body: '표준 POSIX 경로, 셸 이스케이프 경로, file:// URL, HFS 경로, 파일 이름 중에서 선택하세요.',
+      },
+    ],
+    checklist: [
+      '공백이 있는 경로를 터미널 명령에 붙여넣을 때는 이스케이프 경로를 사용하세요.',
+      '문서나 브라우저에서 로컬 파일을 연결할 때는 파일 URL을 사용하세요.',
+    ],
+    faqs: [
+      {
+        q: '경로가 복사되면 확인 표시가 뜨나요?',
+        a: '네. 복사된 경로를 확인해 주는 깔끔한 HUD 알림이 표시됩니다.',
+      },
+    ],
+  },
+  {
+    slug: 'share-files-mac-to-phone-qr-code',
+    category: 'share',
+    badge: 'Pro • 로컬 Wi-Fi',
+    shortTitle: 'QR 코드로 휴대폰에 공유',
+    title: 'QR 코드로 Mac 파일을 iPhone에 공유하기',
+    excerpt:
+      'Mac Wi-Fi에서 로컬 HTTP 파일 서버를 즉시 시작하고 휴대폰으로 QR 코드를 스캔해 다운로드하세요. 클라우드 업로드가 전혀 없고 창을 닫으면 자동으로 중지됩니다.',
+    readTime: '약 3분',
+    specPill: '로컬 Wi-Fi QR',
+    specs: [
+      { label: '요금제', value: 'FinderX Pro(7일 무료 체험)' },
+      { label: '전송 방식', value: '로컬 Wi-Fi HTTP 서버' },
+      { label: '클라우드 업로드', value: '없음(100% 로컬)' },
+      { label: '보안', value: 'QR 창을 닫으면 자동 중지' },
+    ],
+    steps: [
+      {
+        title: 'Mac과 휴대폰이 같은 Wi-Fi에 있는지 확인하기',
+        body: 'iPhone, iPad 또는 Android 기기를 Mac과 같은 로컬 Wi-Fi 네트워크에 연결하세요.',
+      },
+      {
+        title: '파일을 우클릭하고 QR 코드로 공유 선택하기',
+        body: 'FinderX가 로컬 HTTP 서버를 시작하고 깔끔한 QR 코드 창을 엽니다.',
+      },
+      {
+        title: '휴대폰 카메라로 스캔하고 끝나면 닫기',
+        body: '휴대폰에서 링크를 탭하면 바로 다운로드됩니다. QR 창을 닫으면 서버가 즉시 중지되어 파일이 노출된 채로 남지 않습니다.',
+      },
+    ],
+    checklist: [
+      'AirDrop이나 메신저 앱이 필요 없습니다. Android에서도 동작합니다.',
+      '웹 안내 페이지는 선택한 FinderX 언어를 따릅니다.',
+      '창을 닫는 순간 서버가 자동으로 종료됩니다.',
+    ],
+    faqs: [
+      {
+        q: 'QR 웹 공유가 Android 휴대폰에서도 되나요?',
+        a: '네. 같은 Wi-Fi에 연결된 카메라와 웹 브라우저가 있는 휴대폰이라면 QR 코드를 스캔해 파일을 다운로드할 수 있습니다.',
+      },
+      {
+        q: 'QR 창을 닫은 뒤에도 파일에 접근할 수 있나요?',
+        a: '아니요. QR 창을 닫는 즉시 FinderX가 로컬 공유 서버를 중지합니다.',
+      },
+    ],
+  },
+  {
+    slug: 'enable-finderx-extension-macos-settings',
+    category: 'setup',
+    badge: '설정 • macOS',
+    shortTitle: 'Finder 확장 프로그램 활성화',
+    title: 'macOS 설정에서 FinderX 활성화, 메뉴가 안 보일 때',
+    excerpt:
+      'macOS Ventura, Sonoma, Sequoia에서 FinderX Finder 동기화 확장 프로그램을 활성화하는 단계별 안내와, 우클릭 메뉴가 나타나지 않을 때 Finder를 재시작하는 방법입니다.',
+    readTime: '약 2분',
+    specPill: 'macOS 13.0 이상',
+    specs: [
+      { label: '설정 경로', value: '시스템 설정 → 개인정보 보호 및 보안 → 확장 프로그램 → Finder' },
+      { label: '호환성', value: 'macOS 13 Ventura – macOS 15 Sequoia' },
+      { label: '재시작 단축 방법', value: 'Option + Finder 우클릭 → 재실행' },
+      { label: '아키텍처', value: 'Apple Silicon 및 Intel' },
+    ],
+    steps: [
+      {
+        title: '설치 후 FinderX를 한 번 실행하기',
+        body: '응용 프로그램 폴더에서 FinderX를 열면 macOS에 Finder 동기화 확장 프로그램이 등록됩니다.',
+      },
+      {
+        title: '시스템 설정에서 FinderX 활성화하기',
+        body: '시스템 설정 → 개인정보 보호 및 보안 → 확장 프로그램 → Finder로 이동해 FinderX 옆의 체크상자를 선택하세요.',
+      },
+      {
+        title: '필요하면 Finder 재실행하기',
+        body: '우클릭 메뉴가 바로 나타나지 않으면 Option 키를 누른 채 Dock의 Finder 아이콘을 우클릭하고 재실행을 선택하세요.',
+      },
+    ],
+    checklist: [
+      'FinderX가 응용 프로그램 폴더에 설치되어 있는지 확인하세요.',
+      'Finder 확장 프로그램 목록에서 FinderX가 체크되어 있는지 확인하세요.',
+      '확장 프로그램이 중복 등록되지 않도록 FinderX는 한 개만 두세요.',
+    ],
+    faqs: [
+      {
+        q: 'FinderX를 왜 직접 활성화해야 하나요?',
+        a: '보안상의 이유로 macOS는 Finder 동기화 확장 프로그램을 시스템 설정에서 사용자가 직접 승인하도록 요구합니다.',
+      },
+    ],
+  },
+  {
+    slug: 'customize-finder-right-click-menu',
+    category: 'setup',
+    badge: '설정 • 사용자화',
+    shortTitle: '단축 메뉴 사용자화',
+    title: 'Finder 메뉴 순서 바꾸기, 그룹화, 사용자화하기',
+    excerpt:
+      '최상위 동작을 고르고 도구를 하위 메뉴로 묶고 쓰지 않는 항목은 숨겨서 Mac 우클릭 메뉴를 빠르고 깔끔하게 유지하세요.',
+    readTime: '약 3분',
+    specPill: '메뉴 레이아웃',
+    specs: [
+      { label: '최상위 항목', value: '순서 사용자 지정 가능' },
+      { label: '하위 메뉴 그룹화', value: 'FinderX 하위 메뉴 또는 평면 배치' },
+      { label: '항목 숨기기', value: '동작별 토글' },
+      { label: '언어', value: '31개 언어 내장' },
+    ],
+    steps: [
+      {
+        title: 'FinderX 설정 → 메뉴 사용자화 열기',
+        body: '응용 프로그램이나 메뉴 막대에서 FinderX를 실행하고 메뉴 사용자화 화면을 여세요.',
+      },
+      {
+        title: '동작 순서 변경, 그룹화, 숨기기',
+        body: '매일 쓰는 동작(새 파일, 터미널에서 열기 등)은 최상위에 두고, 덜 쓰는 항목은 하위 메뉴로 넣거나 숨기세요.',
+      },
+    ],
+    checklist: [
+      '변경 사항은 App Groups를 통해 Finder 동기화 확장 프로그램에 즉시 동기화됩니다.',
+      '원하면 앱과 메뉴 언어를 시스템 로캘과 별개로 전환할 수 있습니다.',
+    ],
+    faqs: [
+      {
+        q: 'FinderX 메뉴 언어를 바꿀 수 있나요?',
+        a: '네. FinderX는 31개 언어를 지원하며 설정에서 원하는 언어를 선택할 수 있습니다.',
+      },
+    ],
+  },
+  {
+    slug: 'finderx-vs-context-menu-menuist',
+    category: 'setup',
+    badge: '비교 • macOS',
+    shortTitle: 'FinderX와 대안 비교',
+    title: 'FinderX와 Context Menu, Menuist 비교하기',
+    excerpt:
+      'FinderX를 다른 Mac Finder 우클릭 도구와 비교합니다. 네이티브 Swift 성능, App Sandbox 보안, 로컬 QR 공유, 일회성 평생 요금이 특징입니다.',
+    readTime: '약 4분',
+    specPill: '비교',
+    specs: [
+      { label: '기술 스택', value: '100% 네이티브 Swift + Finder 동기화' },
+      { label: '보안', value: 'Apple App Sandbox 활성화' },
+      { label: '고유 기능', value: '로컬 Wi-Fi QR 웹 공유 내장' },
+      { label: '요금', value: '무료 기본 기능 + 7일 체험 + 일회성 평생 이용' },
+    ],
+    steps: [
+      {
+        title: '무거운 런타임 없는 네이티브 Swift',
+        body: 'FinderX는 macOS 13 이상을 위해 Swift로 네이티브하게 작성되어 Apple Silicon과 Intel Mac 모두에서 Finder 반응 속도를 유지합니다.',
+      },
+      {
+        title: '일상 동작 전부 + 내장 QR 공유',
+        body: '새 파일, 오려두기와 이동, 경로 복사, 이동/복사/가리개, 터미널에서 열기에 더해 로컬 Wi-Fi QR 파일 서버까지 포함합니다.',
+      },
+      {
+        title: '반복 구독료 없음',
+        body: '새 파일과 터미널에서 열기는 평생 무료이고, Pro 7일 무료 체험과 일회성 평생 잠금 해제가 제공됩니다.',
+      },
+    ],
+    checklist: [
+      'Apple App Sandbox를 적용한 Mac App Store 배포.',
+      '31개 언어를 기본 지원합니다.',
+      '월 구독 없는 일회성 구매.',
+    ],
+    faqs: [
+      {
+        q: '구매 전에 Pro 기능을 써 볼 수 있나요?',
+        a: '네. 모든 신규 설치에는 FinderX Pro 전체 기능을 쓸 수 있는 7일 무료 체험이 포함됩니다.',
+      },
+    ],
+  },
+];
+
+
+const ES_GUIDES: GuideItem[] = [
+  {
+    slug: 'create-new-file-finder-mac',
+    category: 'files',
+    badge: 'Archivo nuevo • Gratis',
+    shortTitle: 'Crear archivos en Finder',
+    title: 'Crear un archivo nuevo desde el menú contextual',
+    excerpt:
+      'Añade archivos de texto (.txt), Markdown (.md), RTF, HTML, JSON, Python, scripts de shell y .gitignore directamente al menú contextual de Finder en macOS.',
+    readTime: '3 min de lectura',
+    specPill: 'Más de 8 plantillas',
+    specs: [
+      { label: 'Precio', value: 'Gratis para siempre' },
+      { label: 'Formatos incluidos', value: 'TXT, MD, RTF, HTML, JSON, PY, SH, .gitignore' },
+      { label: 'Plantillas personalizadas', value: 'Compatibles' },
+      { label: 'Compatibilidad', value: 'macOS 13.0 Ventura o posterior' },
+    ],
+    steps: [
+      {
+        title: 'Haz clic con el botón derecho en una carpeta de Finder',
+        body: 'Ve a cualquier carpeta, al Escritorio o a una ubicación de la barra lateral en Finder y haz clic con el botón derecho (o con la tecla Control) en una zona vacía o en un ítem existente.',
+      },
+      {
+        title: 'Elige Archivo nuevo en el menú de FinderX',
+        body: 'Pasa el cursor sobre el submenú Archivo nuevo y elige Archivo de texto (.txt), Markdown (.md), Documento RTF (.rtf), Archivo HTML (.html), Archivo JSON (.json), Script de Python (.py), Script de shell (.sh) o Git Ignore (.gitignore).',
+      },
+      {
+        title: 'Añade tus propias plantillas de archivo',
+        body: 'Abre los ajustes de FinderX para registrar plantillas personalizadas y que tus textos base de proyecto aparezcan junto a los formatos incluidos.',
+      },
+    ],
+    checklist: [
+      'Activa FinderX en Ajustes del Sistema → Privacidad y seguridad → Extensiones → Finder.',
+      'Concede acceso a la carpeta si el App Sandbox de macOS lo solicita.',
+      'Usa los ajustes de FinderX para fijar Archivo nuevo en el primer nivel del menú contextual.',
+    ],
+    faqs: [
+      {
+        q: '¿Crear archivos nuevos con FinderX es gratis?',
+        a: 'Sí. Archivo nuevo (incluidas las plantillas de texto, Markdown, código y configuración) es gratis para siempre y no requiere suscripción.',
+      },
+      {
+        q: '¿Funciona en el Escritorio y en iCloud Drive?',
+        a: 'Sí. Una vez activada la extensión de FinderX, Archivo nuevo funciona en carpetas locales, el Escritorio, discos externos e iCloud Drive.',
+      },
+    ],
+  },
+  {
+    slug: 'create-markdown-python-scripts-finder',
+    category: 'files',
+    badge: 'Plantillas • Gratis',
+    shortTitle: 'Plantillas Markdown y de código',
+    title: 'Crea archivos Markdown y Python desde Finder',
+    excerpt:
+      'Olvídate de abrir un editor solo para crear un .md, .py, .sh, .html o .json en blanco: genera archivos listos para editar justo donde estás navegando.',
+    readTime: '3 min de lectura',
+    specPill: 'Plantillas de código',
+    specs: [
+      { label: 'Formatos de código', value: '.py, .sh, .html, .json, .gitignore' },
+      { label: 'Formatos de documento', value: '.md, .txt, .rtf' },
+      { label: 'Textos base personalizados', value: 'Compatibles' },
+      { label: 'Precio', value: 'Gratis' },
+    ],
+    steps: [
+      {
+        title: 'Abre la carpeta del proyecto en Finder',
+        body: 'Navega hasta tu repositorio, tu carpeta de notas o tu directorio de scripts en Finder, sin cambiar a Terminal.',
+      },
+      {
+        title: 'Elige el formato de script o documento',
+        body: 'Haz clic con el botón derecho y selecciona Markdown (.md), Script de Python (.py), Script de shell (.sh), Archivo HTML (.html), Archivo JSON (.json) o .gitignore.',
+      },
+      {
+        title: 'Edítalo al instante en tu app por omisión',
+        body: 'Haz doble clic en el archivo .md, .py, .sh, .html o .json recién creado, o abre la carpeta en Terminal desde FinderX para ejecutar tu script.',
+      },
+    ],
+    checklist: [
+      'Mantén activados tus formatos más usados en los ajustes de FinderX.',
+      'Añade plantillas personalizadas para configuraciones o encabezados de README recurrentes.',
+      'Funciona de forma nativa en Mac con Apple silicon y con Intel.',
+    ],
+    faqs: [
+      {
+        q: '¿Puedo crear archivos ocultos como .gitignore?',
+        a: 'Sí. Git Ignore (.gitignore) está incluido como plantilla en el submenú Archivo nuevo.',
+      },
+    ],
+  },
+  {
+    slug: 'open-terminal-from-finder',
+    category: 'dev',
+    badge: 'Desarrolladores • Gratis',
+    shortTitle: 'Abrir en Terminal',
+    title: 'Abre una carpeta de Finder en Terminal con un clic',
+    excerpt:
+      'Salta directamente desde cualquier carpeta de Finder a Terminal de macOS en ese directorio exacto: olvídate de arrastrar carpetas o escribir comandos cd.',
+    readTime: '3 min de lectura',
+    specPill: 'Terminal',
+    specs: [
+      { label: 'Terminal', value: 'Gratis para siempre' },
+      { label: 'Directorio de trabajo', value: 'La carpeta actual de Finder' },
+      { label: 'Rutas', value: 'Seguro con espacios y Unicode' },
+      { label: 'Arquitectura', value: 'Binario universal' },
+    ],
+    steps: [
+      {
+        title: 'Haz clic con el botón derecho dentro de la carpeta',
+        body: 'Abre cualquier carpeta en Finder y haz clic con el botón derecho en un espacio vacío o en una subcarpeta.',
+      },
+      {
+        title: 'Selecciona Abrir en Terminal',
+        body: 'FinderX abre Terminal de macOS directamente en la ruta de esa carpeta para que ejecutes comandos de git, compilación o scripts al momento.',
+      },
+    ],
+    checklist: [
+      'Abrir en Terminal es gratis para siempre en FinderX.',
+      'Sin comandos cd manuales ni arrastrar carpetas a Terminal.',
+      'Funciona incluso con nombres de carpeta con espacios o caracteres Unicode.',
+    ],
+    faqs: [
+      {
+        q: '¿Abrir en Terminal es gratis?',
+        a: 'Sí. Abrir en Terminal forma parte de las funciones esenciales gratuitas de FinderX, sin suscripción ni límite de tiempo.',
+      },
+    ],
+  },
+  {
+    slug: 'custom-file-templates-finder-mac',
+    category: 'files',
+    badge: 'Plantillas • Personalizadas',
+    shortTitle: 'Plantillas de archivo personalizadas',
+    title: 'Plantillas personalizadas para el menú de Finder',
+    excerpt:
+      'Ve más allá de los formatos incluidos añadiendo tus propias plantillas (Swift, archivos de configuración, encabezados de README o scripts iniciales) a FinderX.',
+    readTime: '3 min de lectura',
+    specPill: 'Plantillas personalizadas',
+    specs: [
+      { label: 'Formatos incluidos', value: 'TXT, MD, Swift, RTF, HTML, JSON, PY, SH, .gitignore' },
+      { label: 'Plantillas personalizadas', value: 'Compatibles desde Ajustes' },
+      { label: 'Sincronización', value: 'Instantánea mediante App Groups' },
+      { label: 'macOS', value: '13.0 Ventura o posterior' },
+    ],
+    steps: [
+      {
+        title: 'Abre Ajustes de FinderX → Plantillas personalizadas',
+        body: 'Inicia FinderX y añade una plantilla nueva con la extensión de archivo y el contenido inicial que prefieras.',
+      },
+      {
+        title: 'Crea desde cualquier carpeta de Finder con un clic',
+        body: 'Haz clic con el botón derecho en Finder, abre el menú Archivo nuevo y selecciona tu plantilla personalizada para generar un archivo listo para usar.',
+      },
+    ],
+    checklist: [
+      'Ideal para encabezados de README, archivos Swift o plantillas de configuración recurrentes.',
+      'Los cambios aparecen al instante en el menú contextual de Finder.',
+    ],
+    faqs: [
+      {
+        q: '¿Puedo crear archivos Swift o con extensiones propias?',
+        a: 'Sí. Puedes usar las plantillas incluidas o definir plantillas personalizadas con tus propias extensiones en los ajustes de FinderX.',
+      },
+    ],
+  },
+  {
+    slug: 'custom-shell-commands-finder-menu',
+    category: 'dev',
+    badge: 'Pro • Automatización',
+    shortTitle: 'Comandos de shell personalizados',
+    title: 'Scripts de shell en el menú contextual de Finder',
+    excerpt:
+      'Convierte los comandos de terminal que más repites en acciones de un solo clic en el menú contextual de Finder con los comandos personalizados de FinderX.',
+    readTime: '4 min de lectura',
+    specPill: 'Scripts de shell',
+    specs: [
+      { label: 'Plan', value: 'FinderX Pro (prueba de 7 días)' },
+      { label: 'Ejecución', value: 'Directa desde el menú contextual' },
+      { label: 'Casos de uso', value: 'Git status, zip, limpieza, scripts de compilación' },
+      { label: 'Sandbox', value: 'App Sandbox de macOS' },
+    ],
+    steps: [
+      {
+        title: 'Abre Ajustes de FinderX → Comandos personalizados',
+        body: 'Crea una entrada de comando nueva, ponle un nombre claro para el menú y escribe tu script de shell.',
+      },
+      {
+        title: 'Actívalo desde cualquier carpeta de Finder',
+        body: 'Haz clic con el botón derecho en Finder y selecciona tu comando personalizado para ejecutarlo sobre el archivo seleccionado o el directorio actual.',
+      },
+    ],
+    checklist: [
+      'Prueba primero tu comando en Terminal para comprobar que hace lo esperado.',
+      'Incluido en la prueba gratuita de Pro de 7 días y en el acceso Lifetime.',
+    ],
+    faqs: [
+      {
+        q: '¿Necesito una suscripción para los comandos personalizados?',
+        a: 'No. FinderX Pro es una compra única Lifetime, y puedes probar los comandos personalizados gratis durante la prueba de 7 días.',
+      },
+    ],
+  },
+  {
+    slug: 'cut-and-paste-files-mac-finder',
+    category: 'workflow',
+    badge: 'Pro • Flujo de archivos',
+    shortTitle: 'Cortar y pegar archivos en Mac',
+    title: 'Corta y pega archivos en Finder como en Windows',
+    excerpt:
+      'Por fin tienes las acciones Cortar y Pegar en el menú contextual de Finder en macOS, sin memorizar Opción+Comando+V.',
+    readTime: '3 min de lectura',
+    specPill: 'Cortar y pegar',
+    specs: [
+      { label: 'Plan', value: 'FinderX Pro (prueba de 7 días)' },
+      { label: 'Acciones', value: 'Cortar y Pegar en el menú contextual' },
+      { label: 'Alcance', value: 'Archivos y carpetas' },
+      { label: 'macOS', value: '13.0 Ventura o posterior' },
+    ],
+    steps: [
+      {
+        title: 'Haz clic con el botón derecho en el archivo o carpeta',
+        body: 'Elige Cortar en el menú contextual de FinderX en lugar de copiar primero.',
+      },
+      {
+        title: 'Ve a la carpeta de destino y elige Pegar',
+        body: 'Haz clic con el botón derecho dentro de la carpeta de destino y pulsa Pegar para mover los ítems sin complicaciones.',
+      },
+    ],
+    checklist: [
+      'Perfecto para quienes vienen de Windows y echan de menos Cortar y Pegar con clic derecho.',
+      'Funciona en carpetas locales, el Escritorio y discos externos.',
+    ],
+    faqs: [
+      {
+        q: '¿En qué se diferencia de Copiar + Mover de macOS?',
+        a: 'Finder en macOS esconde «Mover ítem aquí» tras mantener pulsada la tecla Opción al pegar. FinderX pone Cortar y Pegar directamente en el menú contextual.',
+      },
+    ],
+  },
+  {
+    slug: 'move-copy-create-alias-icloud-finder',
+    category: 'workflow',
+    badge: 'Pro • Acciones rápidas',
+    shortTitle: 'Mover, copiar y crear alias',
+    title: 'Mueve, copia y crea alias a carpetas favoritas',
+    excerpt:
+      'Envía archivos a tus carpetas favoritas o a iCloud Drive con un clic, o crea alias sin arrastrar entre varias ventanas de Finder.',
+    readTime: '3 min de lectura',
+    specPill: 'Mover / Copiar / Alias',
+    specs: [
+      { label: 'Plan', value: 'FinderX Pro (prueba de 7 días)' },
+      { label: 'Acciones', value: 'Mover a…, Copiar a…, Crear alias en…' },
+      { label: 'iCloud Drive', value: 'Destino rápido integrado' },
+      { label: 'Favoritos', value: 'Carpetas de destino personalizadas' },
+    ],
+    steps: [
+      {
+        title: 'Configura tus carpetas de destino favoritas en Ajustes',
+        body: 'Añade las carpetas donde más organizas (Descargas, Proyectos, Archivo) junto a iCloud Drive.',
+      },
+      {
+        title: 'Haz clic con el botón derecho y elige Mover a, Copiar a o Crear alias en',
+        body: 'Elige la carpeta de destino en el submenú y FinderX se encarga de la transferencia al instante.',
+      },
+    ],
+    checklist: [
+      'Ideal para ordenar el desorden de Descargas y el Escritorio.',
+      'iCloud Drive se detecta automáticamente si has iniciado sesión.',
+    ],
+    faqs: [
+      {
+        q: '¿Puedo personalizar las carpetas de Mover a y Copiar a?',
+        a: 'Sí. Puedes gestionar tus carpetas de destino favoritas en los ajustes de FinderX.',
+      },
+    ],
+  },
+  {
+    slug: 'copy-file-path-posix-url-mac',
+    category: 'share',
+    badge: 'Pro • Herramientas de rutas',
+    shortTitle: 'Copiar ruta (POSIX / URL / HFS)',
+    title: 'Copia rutas: POSIX, URL, HFS y con escape',
+    excerpt:
+      'Copia rutas exactas de archivos o carpetas en formato Unix/POSIX, URL de archivo, HFS, con escape para shell o solo el nombre, directamente desde Finder.',
+    readTime: '3 min de lectura',
+    specPill: 'Rutas en varios formatos',
+    specs: [
+      { label: 'Plan', value: 'FinderX Pro (prueba de 7 días)' },
+      { label: 'Formatos', value: 'POSIX/Unix, HFS, URL, con escape, nombre' },
+      { label: 'Selección múltiple', value: 'Compatible' },
+      { label: 'Portapapeles', value: 'Copia instantánea + aviso HUD' },
+    ],
+    steps: [
+      {
+        title: 'Haz clic con el botón derecho en uno o varios archivos',
+        body: 'Selecciona los ítems cuyas rutas necesitas en Terminal, scripts, correos o documentación.',
+      },
+      {
+        title: 'Elige el formato en Copiar ruta',
+        body: 'Escoge ruta POSIX estándar, ruta con escape para shell, URL file://, ruta HFS o solo el nombre de archivo.',
+      },
+    ],
+    checklist: [
+      'Usa la ruta con escape al pegar en comandos de Terminal con espacios.',
+      'Usa la URL de archivo al enlazar archivos locales en documentos o navegadores.',
+    ],
+    faqs: [
+      {
+        q: '¿Copiar ruta muestra alguna confirmación?',
+        a: 'Sí, FinderX muestra un aviso HUD limpio que confirma la ruta copiada.',
+      },
+    ],
+  },
+  {
+    slug: 'share-files-mac-to-phone-qr-code',
+    category: 'share',
+    badge: 'Pro • Wi-Fi local',
+    shortTitle: 'Compartir por QR al teléfono',
+    title: 'Comparte archivos del Mac al iPhone con un QR',
+    excerpt:
+      'Inicia un servidor HTTP local en el Wi-Fi de tu Mac y escanea el código QR con el teléfono para descargar. Sin nube y se detiene al cerrar la ventana.',
+    readTime: '3 min de lectura',
+    specPill: 'QR por Wi-Fi local',
+    specs: [
+      { label: 'Plan', value: 'FinderX Pro (prueba de 7 días)' },
+      { label: 'Transporte', value: 'Servidor HTTP por Wi-Fi local' },
+      { label: 'Subida a la nube', value: 'Ninguna (100 % local)' },
+      { label: 'Seguridad', value: 'Se detiene al cerrar la ventana QR' },
+    ],
+    steps: [
+      {
+        title: 'Comprueba que Mac y teléfono están en el mismo Wi-Fi',
+        body: 'Conecta tu iPhone, iPad o dispositivo Android a la misma red Wi-Fi local que tu Mac.',
+      },
+      {
+        title: 'Haz clic con el botón derecho y elige Compartir como código QR',
+        body: 'FinderX inicia un servidor HTTP local y abre una ventana limpia con el código QR.',
+      },
+      {
+        title: 'Escanea con la cámara del teléfono y cierra al terminar',
+        body: 'Toca el enlace en tu teléfono para descargar al instante. Al cerrar la ventana QR, el servidor se detiene de inmediato para que el archivo no quede expuesto.',
+      },
+    ],
+    checklist: [
+      'No necesitas AirDrop ni apps de mensajería: también funciona con Android.',
+      'La página de descarga sigue el idioma que hayas elegido en FinderX.',
+      'El servidor se apaga automáticamente en cuanto cierras la ventana.',
+    ],
+    faqs: [
+      {
+        q: '¿Compartir por QR funciona con teléfonos Android?',
+        a: 'Sí. Cualquier teléfono con cámara y navegador web en el mismo Wi-Fi puede escanear el código QR y descargar el archivo.',
+      },
+      {
+        q: '¿El archivo sigue accesible tras cerrar la ventana QR?',
+        a: 'No. FinderX detiene el servidor local de inmediato en cuanto se cierra la ventana QR.',
+      },
+    ],
+  },
+  {
+    slug: 'enable-finderx-extension-macos-settings',
+    category: 'setup',
+    badge: 'Configuración • macOS',
+    shortTitle: 'Activar la extensión de Finder',
+    title: 'Activa FinderX en Ajustes y recupera el menú',
+    excerpt:
+      'Guía paso a paso para activar la extensión Finder Sync de FinderX en macOS Ventura, Sonoma y Sequoia, y reiniciar Finder si el menú no aparece.',
+    readTime: '2 min de lectura',
+    specPill: 'macOS 13.0 o posterior',
+    specs: [
+      { label: 'Ruta de ajuste', value: 'Ajustes del Sistema → Privacidad y seguridad → Extensiones → Finder' },
+      { label: 'Compatibilidad', value: 'macOS 13 Ventura – macOS 15 Sequoia' },
+      { label: 'Atajo de reinicio', value: 'Opción + clic derecho en Finder → Reiniciar' },
+      { label: 'Arquitectura', value: 'Apple silicon e Intel' },
+    ],
+    steps: [
+      {
+        title: 'Abre FinderX una vez tras instalarlo',
+        body: 'Abre FinderX desde tu carpeta Aplicaciones para que macOS registre la extensión Finder Sync.',
+      },
+      {
+        title: 'Activa FinderX en Ajustes del Sistema',
+        body: 'Ve a Ajustes del Sistema → Privacidad y seguridad → Extensiones → Finder y marca la casilla junto a FinderX.',
+      },
+      {
+        title: 'Reinicia Finder si hace falta',
+        body: 'Si el menú contextual no aparece enseguida, mantén pulsada la tecla Opción, haz clic con el botón derecho en el icono de Finder del Dock y elige Reiniciar.',
+      },
+    ],
+    checklist: [
+      'Asegúrate de que FinderX está instalado en /Aplicaciones.',
+      'Comprueba que FinderX está marcado en Extensiones de Finder.',
+      'Usa una sola copia de FinderX para evitar registros duplicados de la extensión.',
+    ],
+    faqs: [
+      {
+        q: '¿Por qué tengo que activar FinderX manualmente?',
+        a: 'Por seguridad, macOS exige que apruebes expresamente las extensiones Finder Sync en Ajustes del Sistema.',
+      },
+    ],
+  },
+  {
+    slug: 'customize-finder-right-click-menu',
+    category: 'setup',
+    badge: 'Configuración • Personalización',
+    shortTitle: 'Personalizar el menú contextual',
+    title: 'Personaliza, reordena y agrupa los menús de Finder',
+    excerpt:
+      'Mantén el menú contextual de tu Mac rápido y despejado eligiendo acciones de primer nivel, agrupando herramientas en submenús y ocultando lo que no usas.',
+    readTime: '3 min de lectura',
+    specPill: 'Diseño del menú',
+    specs: [
+      { label: 'Ítems de primer nivel', value: 'Orden personalizable' },
+      { label: 'Agrupación en submenús', value: 'Submenú de FinderX o plano' },
+      { label: 'Ocultar ítems', value: 'Interruptor por acción' },
+      { label: 'Idiomas', value: '31 idiomas integrados' },
+    ],
+    steps: [
+      {
+        title: 'Abre Ajustes de FinderX → Personalización del menú',
+        body: 'Inicia FinderX desde Aplicaciones o la barra de menús y abre la vista de personalización del menú.',
+      },
+      {
+        title: 'Reordena, agrupa u oculta acciones',
+        body: 'Coloca tus acciones diarias (como Archivo nuevo o Abrir en Terminal) en el nivel raíz y guarda las menos frecuentes en un submenú u ocúltalas.',
+      },
+    ],
+    checklist: [
+      'Los cambios se sincronizan al instante con la extensión Finder Sync mediante App Groups.',
+      'Si quieres, cambia el idioma de la app y del menú independientemente del idioma del sistema.',
+    ],
+    faqs: [
+      {
+        q: '¿Puedo cambiar el idioma del menú de FinderX?',
+        a: 'Sí. FinderX admite 31 idiomas y te permite elegir el que prefieras en Ajustes.',
+      },
+    ],
+  },
+  {
+    slug: 'finderx-vs-context-menu-menuist',
+    category: 'setup',
+    badge: 'Comparativa • macOS',
+    shortTitle: 'FinderX frente a alternativas',
+    title: 'FinderX frente a Context Menu y Menuist',
+    excerpt:
+      'Compara FinderX con otras herramientas para el menú de Finder: Swift nativo, App Sandbox, compartir por QR en local y un único pago Lifetime.',
+    readTime: '4 min de lectura',
+    specPill: 'Comparativa',
+    specs: [
+      { label: 'Tecnología', value: '100 % Swift nativo + Finder Sync' },
+      { label: 'Seguridad', value: 'App Sandbox de Apple activado' },
+      { label: 'Función única', value: 'Compartir web por QR en Wi-Fi local' },
+      { label: 'Precio', value: 'Esenciales gratis + prueba de 7 días + Lifetime único' },
+    ],
+    steps: [
+      {
+        title: 'Swift nativo, sin tiempos de ejecución pesados',
+        body: 'FinderX está escrito de forma nativa en Swift para macOS 13 o posterior, y mantiene Finder ágil en Mac con Apple silicon e Intel.',
+      },
+      {
+        title: 'Todas las acciones diarias + compartir por QR integrado',
+        body: 'Además de Archivo nuevo, Cortar y Mover, Copiar ruta, Mover/Copiar/Alias y Abrir en Terminal, FinderX incluye un servidor de archivos local por QR en Wi-Fi.',
+      },
+      {
+        title: 'Sin suscripción recurrente',
+        body: 'Archivo nuevo y Abrir en Terminal son gratis para siempre, con una prueba de 7 días de Pro y un único desbloqueo Lifetime.',
+      },
+    ],
+    checklist: [
+      'Distribución en la Mac App Store con App Sandbox de Apple.',
+      '31 idiomas compatibles desde el primer día.',
+      'Compra única, sin suscripción mensual.',
+    ],
+    faqs: [
+      {
+        q: '¿Puedo probar las funciones Pro antes de comprar?',
+        a: 'Sí, cada instalación nueva incluye una prueba gratuita completa de 7 días de todas las funciones Pro de FinderX.',
+      },
+    ],
+  },
+];
+
+
+const DE_GUIDES: GuideItem[] = [
+  {
+    slug: 'create-new-file-finder-mac',
+    category: 'files',
+    badge: 'Neue Datei • Kostenlos',
+    shortTitle: 'Neue Datei im Finder erstellen',
+    title: 'Neue Datei per Rechtsklick im Finder erstellen',
+    excerpt:
+      'Textdatei (.txt), Markdown (.md), RTF, HTML, JSON, Python, Shell-Skript und .gitignore direkt ins Kontextmenü des macOS Finders einfügen.',
+    readTime: '3 Min. Lesezeit',
+    specPill: '8+ Vorlagen',
+    specs: [
+      { label: 'Preis', value: 'Für immer kostenlos' },
+      { label: 'Enthaltene Formate', value: 'TXT, MD, RTF, HTML, JSON, PY, SH, .gitignore' },
+      { label: 'Eigene Vorlagen', value: 'Unterstützt' },
+      { label: 'macOS-Support', value: 'macOS 13.0 Ventura+' },
+    ],
+    steps: [
+      {
+        title: 'In einem Finder-Ordner rechtsklicken',
+        body: 'Öffne einen beliebigen Ordner, den Schreibtisch oder einen Ort in der Seitenleiste im Finder und klicke mit der rechten Maustaste (oder mit gedrückter Ctrl-Taste) auf eine freie Fläche oder ein vorhandenes Objekt.',
+      },
+      {
+        title: '„Neue Datei" im FinderX-Menü wählen',
+        body: 'Fahre über das Untermenü „Neue Datei" und wähle Textdatei (.txt), Markdown (.md), RTF-Dokument (.rtf), HTML-Datei (.html), JSON-Datei (.json), Python-Skript (.py), Shell-Skript (.sh) oder Git Ignore (.gitignore).',
+      },
+      {
+        title: 'Eigene Dateivorlagen hinzufügen',
+        body: 'Öffne die FinderX-Einstellungen, um eigene Dateivorlagen zu hinterlegen, damit projektspezifische Boilerplates direkt neben den mitgelieferten Formaten erscheinen.',
+      },
+    ],
+    checklist: [
+      'Aktiviere FinderX in Systemeinstellungen → Datenschutz & Sicherheit → Erweiterungen → Finder.',
+      'Erlaube den Ordnerzugriff, falls die macOS App Sandbox danach fragt.',
+      'Pinne „Neue Datei" über die FinderX-Einstellungen auf die oberste Ebene deines Kontextmenüs.',
+    ],
+    faqs: [
+      {
+        q: 'Ist das Erstellen neuer Dateien mit FinderX kostenlos?',
+        a: 'Ja. „Neue Datei" (inklusive der mitgelieferten Text-, Markdown-, Code- und Konfigurationsvorlagen) ist für immer kostenlos, ganz ohne Abo.',
+      },
+      {
+        q: 'Geht das auch auf dem Schreibtisch und in iCloud Drive?',
+        a: 'Ja. Sobald die FinderX-Erweiterung aktiviert ist, funktioniert „Neue Datei" in lokalen Ordnern, auf dem Schreibtisch, auf externen Laufwerken und in iCloud Drive.',
+      },
+    ],
+  },
+  {
+    slug: 'create-markdown-python-scripts-finder',
+    category: 'files',
+    badge: 'Vorlagen • Kostenlos',
+    shortTitle: 'Markdown- & Code-Vorlagen',
+    title: 'Markdown- und Python-Dateien im Finder erstellen',
+    excerpt:
+      'Öffne keinen Editor, nur um eine leere .md, .py, .sh, .html oder .json anzulegen — erstelle sofort bearbeitbare Dateien genau dort, wo du gerade stöberst.',
+    readTime: '3 Min. Lesezeit',
+    specPill: 'Entwickler-Vorlagen',
+    specs: [
+      { label: 'Code-Formate', value: '.py, .sh, .html, .json, .gitignore' },
+      { label: 'Dokument-Formate', value: '.md, .txt, .rtf' },
+      { label: 'Eigene Boilerplates', value: 'Unterstützt' },
+      { label: 'Preis', value: 'Kostenlos' },
+    ],
+    steps: [
+      {
+        title: 'Ziel-Projektordner im Finder öffnen',
+        body: 'Navigiere im Finder zu deinem Repository, Notizordner oder Skriptverzeichnis, ohne ins Terminal zu wechseln.',
+      },
+      {
+        title: 'Skript- oder Dokumentformat auswählen',
+        body: 'Klicke mit der rechten Maustaste und wähle Markdown (.md), Python-Skript (.py), Shell-Skript (.sh), HTML-Datei (.html), JSON-Datei (.json) oder .gitignore.',
+      },
+      {
+        title: 'Sofort in deiner Standard-App bearbeiten',
+        body: 'Doppelklicke die neu erstellte .md-, .py-, .sh-, .html- oder .json-Datei, oder öffne den Ordner über FinderX direkt im Terminal, um dein Skript auszuführen.',
+      },
+    ],
+    checklist: [
+      'Lasse deine meistgenutzten Formate in den FinderX-Einstellungen aktiviert.',
+      'Füge eigene Vorlagen für wiederkehrende Konfigurationen oder README-Kopfzeilen hinzu.',
+      'Läuft nativ auf Apple-Silicon- und Intel-Macs.',
+    ],
+    faqs: [
+      {
+        q: 'Kann ich versteckte Dateien wie .gitignore erstellen?',
+        a: 'Ja. Git Ignore (.gitignore) ist als mitgelieferte Vorlage im Untermenü „Neue Datei" enthalten.',
+      },
+    ],
+  },
+  {
+    slug: 'open-terminal-from-finder',
+    category: 'dev',
+    badge: 'Entwickler • Kostenlos',
+    shortTitle: 'Im Terminal öffnen',
+    title: 'Finder-Ordner mit einem Klick im Terminal öffnen',
+    excerpt:
+      'Springe aus jedem Finder-Ordner direkt ins macOS Terminal mit exakt diesem Arbeitsverzeichnis — ganz ohne Ordner herumzuziehen oder cd-Befehle zu tippen.',
+    readTime: '3 Min. Lesezeit',
+    specPill: 'Terminal',
+    specs: [
+      { label: 'Terminal', value: 'Für immer kostenlos' },
+      { label: 'Arbeitsverzeichnis', value: 'Aktueller Finder-Ordner' },
+      { label: 'Pfadbehandlung', value: 'Sicher bei Leerzeichen & Unicode' },
+      { label: 'Architektur', value: 'Universal Binary' },
+    ],
+    steps: [
+      {
+        title: 'Im gewünschten Ordner rechtsklicken',
+        body: 'Öffne einen beliebigen Ordner im Finder und klicke mit der rechten Maustaste auf eine freie Fläche oder einen Unterordner.',
+      },
+      {
+        title: '„Im Terminal öffnen" auswählen',
+        body: 'FinderX startet das macOS Terminal direkt mit diesem Ordnerpfad, sodass du git-, Build- oder Skriptbefehle sofort ausführen kannst.',
+      },
+    ],
+    checklist: [
+      '„Im Terminal öffnen" ist in FinderX für immer kostenlos.',
+      'Keine manuellen cd-Befehle und kein Ordner-ins-Terminal-Ziehen.',
+      'Funktioniert auch bei Ordnernamen mit Leerzeichen oder Unicode-Zeichen.',
+    ],
+    faqs: [
+      {
+        q: 'Ist „Im Terminal öffnen" kostenlos?',
+        a: 'Ja. Es gehört zu den kostenlosen Grundfunktionen von FinderX, ohne Abo und ohne Zeitlimit.',
+      },
+    ],
+  },
+  {
+    slug: 'custom-file-templates-finder-mac',
+    category: 'files',
+    badge: 'Vorlagen • Eigene',
+    shortTitle: 'Eigene Dateivorlagen',
+    title: 'Eigene Vorlagen für das Finder-Kontextmenü',
+    excerpt:
+      'Mehr als die mitgelieferten Formate: Füge FinderX deine eigenen Dateivorlagen hinzu (Swift, Konfigurationsdateien, README-Kopfzeilen oder Startskripte).',
+    readTime: '3 Min. Lesezeit',
+    specPill: 'Eigene Vorlagen',
+    specs: [
+      { label: 'Mitgelieferte Formate', value: 'TXT, MD, Swift, RTF, HTML, JSON, PY, SH, .gitignore' },
+      { label: 'Eigene Vorlagen', value: 'In den Einstellungen möglich' },
+      { label: 'Sync', value: 'Sofort über App Groups' },
+      { label: 'macOS', value: '13.0 Ventura+' },
+    ],
+    steps: [
+      {
+        title: 'FinderX-Einstellungen → Eigene Vorlagen öffnen',
+        body: 'Starte FinderX und füge eine neue Vorlage mit deiner gewünschten Dateiendung und Startinhalt hinzu.',
+      },
+      {
+        title: 'Aus jedem Finder-Ordner per Klick erstellen',
+        body: 'Klicke im Finder mit der rechten Maustaste, öffne das Menü „Neue Datei" und wähle deine eigene Vorlage, um eine sofort nutzbare Datei zu erzeugen.',
+      },
+    ],
+    checklist: [
+      'Ideal für wiederkehrende README-Kopfzeilen, Swift-Dateien oder Konfigurationsvorlagen.',
+      'Änderungen erscheinen sofort im Kontextmenü des Finders.',
+    ],
+    faqs: [
+      {
+        q: 'Kann ich Swift-Dateien oder eigene Endungen erstellen?',
+        a: 'Ja. Du kannst die mitgelieferten Vorlagen nutzen oder in den FinderX-Einstellungen eigene Vorlagen mit deinen Dateiendungen definieren.',
+      },
+    ],
+  },
+  {
+    slug: 'custom-shell-commands-finder-menu',
+    category: 'dev',
+    badge: 'Pro • Automatisierung',
+    shortTitle: 'Eigene Shell-Befehle',
+    title: 'Shell-Skripte im Finder-Kontextmenü ausführen',
+    excerpt:
+      'Verwandle ständige Terminal-Einzeiler in Aktionen per Mausklick im Finder-Kontextmenü — mit den eigenen Befehlen von FinderX.',
+    readTime: '4 Min. Lesezeit',
+    specPill: 'Shell-Skripte',
+    specs: [
+      { label: 'Tarif', value: 'FinderX Pro (7 Tage Testphase)' },
+      { label: 'Ausführung', value: 'Direkt per Rechtsklick im Finder' },
+      { label: 'Anwendungsfälle', value: 'Git-Status, Zip, Aufräumen, Build-Skripte' },
+      { label: 'Sandbox', value: 'macOS App Sandbox' },
+    ],
+    steps: [
+      {
+        title: 'FinderX-Einstellungen → Eigene Befehle öffnen',
+        body: 'Erstelle einen neuen Befehlseintrag, gib ihm einen klaren Menünamen und trage dein Shell-Skript ein.',
+      },
+      {
+        title: 'Aus jedem Finder-Ordner auslösen',
+        body: 'Klicke im Finder mit der rechten Maustaste und wähle deinen eigenen Befehl, um ihn auf die ausgewählte Datei oder das aktuelle Verzeichnis anzuwenden.',
+      },
+    ],
+    checklist: [
+      'Teste deinen Shell-Befehl zuerst im Terminal, um das erwartete Verhalten zu prüfen.',
+      'In der 7-tägigen kostenlosen Pro-Testphase und im Lifetime-Zugang enthalten.',
+    ],
+    faqs: [
+      {
+        q: 'Brauche ich für eigene Befehle ein Abo?',
+        a: 'Nein. FinderX Pro ist ein einmaliger Lifetime-Kauf, und in der 7-tägigen Testphase kannst du eigene Befehle kostenlos ausprobieren.',
+      },
+    ],
+  },
+  {
+    slug: 'cut-and-paste-files-mac-finder',
+    category: 'workflow',
+    badge: 'Pro • Datei-Workflow',
+    shortTitle: 'Ausschneiden & Einsetzen am Mac',
+    title: 'Dateien im Finder ausschneiden und einsetzen',
+    excerpt:
+      'Endlich die vertrauten Aktionen Ausschneiden und Einsetzen im Kontextmenü des macOS Finders — ohne dir Wahl+Befehl+V merken zu müssen.',
+    readTime: '3 Min. Lesezeit',
+    specPill: 'Ausschneiden & Einsetzen',
+    specs: [
+      { label: 'Tarif', value: 'FinderX Pro (7 Tage Testphase)' },
+      { label: 'Aktionen', value: 'Ausschneiden & Einsetzen im Kontextmenü' },
+      { label: 'Umfang', value: 'Dateien und Ordner' },
+      { label: 'macOS', value: '13.0 Ventura+' },
+    ],
+    steps: [
+      {
+        title: 'Die zu verschiebende Datei oder den Ordner rechtsklicken',
+        body: 'Wähle im FinderX-Kontextmenü „Ausschneiden", statt zuerst zu kopieren.',
+      },
+      {
+        title: 'Zum Zielordner navigieren und einsetzen',
+        body: 'Klicke im Zielordner mit der rechten Maustaste und wähle „Einsetzen", um die Objekte sauber zu verschieben.',
+      },
+    ],
+    checklist: [
+      'Ideal für Windows-Umsteiger, die Ausschneiden & Einsetzen per Rechtsklick vermissen.',
+      'Funktioniert in lokalen Ordnern, auf dem Schreibtisch und auf externen Laufwerken.',
+    ],
+    faqs: [
+      {
+        q: 'Worin unterscheidet sich FinderX von Kopieren + Bewegen in macOS?',
+        a: 'Der macOS Finder versteckt „Objekt hierher bewegen" hinter der gedrückten Wahltaste beim Einsetzen. FinderX legt Ausschneiden und Einsetzen direkt ins Kontextmenü.',
+      },
+    ],
+  },
+  {
+    slug: 'move-copy-create-alias-icloud-finder',
+    category: 'workflow',
+    badge: 'Pro • Schnellaktionen',
+    shortTitle: 'Verschieben, Kopieren & Alias',
+    title: 'Dateien in Lieblingsordner verschieben, kopieren',
+    excerpt:
+      'Sende Dateien mit einem Klick an deine Lieblingsordner oder in iCloud Drive, oder erstelle Aliase — ohne Objekte zwischen mehreren Finder-Fenstern zu ziehen.',
+    readTime: '3 Min. Lesezeit',
+    specPill: 'Verschieben / Kopieren / Alias',
+    specs: [
+      { label: 'Tarif', value: 'FinderX Pro (7 Tage Testphase)' },
+      { label: 'Aktionen', value: 'Verschieben nach…, Kopieren nach…, Alias in… erstellen' },
+      { label: 'iCloud Drive', value: 'Integriertes Schnellziel' },
+      { label: 'Favoriten', value: 'Eigene Zielordner' },
+    ],
+    steps: [
+      {
+        title: 'Lieblings-Zielordner in den Einstellungen festlegen',
+        body: 'Füge Ordner hinzu, in die du häufig sortierst (Downloads, Projekte, Archiv), zusätzlich zu iCloud Drive.',
+      },
+      {
+        title: 'Datei rechtsklicken und Verschieben, Kopieren oder Alias wählen',
+        body: 'Wähle deinen Zielordner im Untermenü, und FinderX erledigt die Übertragung sofort.',
+      },
+    ],
+    checklist: [
+      'Ideal zum Aufräumen von Downloads und Schreibtisch.',
+      'iCloud Drive wird bei Anmeldung automatisch erkannt.',
+    ],
+    faqs: [
+      {
+        q: 'Kann ich die Ordner unter „Verschieben nach" und „Kopieren nach" anpassen?',
+        a: 'Ja. Deine Lieblings-Zielordner verwaltest du in den FinderX-Einstellungen.',
+      },
+    ],
+  },
+  {
+    slug: 'copy-file-path-posix-url-mac',
+    category: 'share',
+    badge: 'Pro • Pfad-Werkzeuge',
+    shortTitle: 'Pfad kopieren (POSIX / URL / HFS)',
+    title: 'Dateipfade kopieren: POSIX, URL, HFS, Escape',
+    excerpt:
+      'Kopiere exakte Datei- oder Ordnerpfade als Unix/POSIX, Datei-URL, HFS, im Shell-Escape-Format oder nur den Dateinamen — direkt aus dem Finder.',
+    readTime: '3 Min. Lesezeit',
+    specPill: 'Pfade in mehreren Formaten',
+    specs: [
+      { label: 'Tarif', value: 'FinderX Pro (7 Tage Testphase)' },
+      { label: 'Formate', value: 'POSIX/Unix, HFS, URL, Escape, Dateiname' },
+      { label: 'Mehrfachauswahl', value: 'Unterstützt' },
+      { label: 'Zwischenablage', value: 'Sofort kopiert + HUD-Rückmeldung' },
+    ],
+    steps: [
+      {
+        title: 'Eine oder mehrere Dateien oder Ordner rechtsklicken',
+        body: 'Wähle die Objekte aus, deren Pfade du in Terminal, Skripten, E-Mails oder Dokumentationen brauchst.',
+      },
+      {
+        title: 'Pfadformat unter „Pfad kopieren" wählen',
+        body: 'Wähle zwischen Standard-POSIX-Pfad, Shell-Escape-Pfad, file://-URL, HFS-Pfad oder nur dem Dateinamen.',
+      },
+    ],
+    checklist: [
+      'Nutze den Escape-Pfad beim Einfügen in Terminal-Befehle mit Leerzeichen.',
+      'Nutze die Datei-URL, um lokale Dateien in Dokumenten oder Browsern zu verlinken.',
+    ],
+    faqs: [
+      {
+        q: 'Zeigt „Pfad kopieren" eine Bestätigung an?',
+        a: 'Ja, FinderX zeigt eine dezente HUD-Benachrichtigung, die den kopierten Pfad bestätigt.',
+      },
+    ],
+  },
+  {
+    slug: 'share-files-mac-to-phone-qr-code',
+    category: 'share',
+    badge: 'Pro • Lokales WLAN',
+    shortTitle: 'Per QR-Code ans Handy teilen',
+    title: 'Dateien per QR-Code vom Mac ans iPhone teilen',
+    excerpt:
+      'Starte einen lokalen HTTP-Dateiserver im WLAN deines Macs und scanne den QR-Code mit dem Handy zum Herunterladen. Kein Cloud-Upload, Stopp beim Schließen.',
+    readTime: '3 Min. Lesezeit',
+    specPill: 'QR im lokalen WLAN',
+    specs: [
+      { label: 'Tarif', value: 'FinderX Pro (7 Tage Testphase)' },
+      { label: 'Übertragung', value: 'Lokaler WLAN-HTTP-Server' },
+      { label: 'Cloud-Upload', value: 'Keiner (100 % lokal)' },
+      { label: 'Sicherheit', value: 'Stoppt automatisch beim Schließen des QR-Fensters' },
+    ],
+    steps: [
+      {
+        title: 'Mac und Handy ins gleiche WLAN bringen',
+        body: 'Verbinde dein iPhone, iPad oder Android-Gerät mit demselben lokalen WLAN wie deinen Mac.',
+      },
+      {
+        title: 'Datei rechtsklicken und „Als QR-Code teilen" wählen',
+        body: 'FinderX startet einen lokalen HTTP-Server und öffnet ein übersichtliches QR-Code-Fenster.',
+      },
+      {
+        title: 'Mit der Handykamera scannen und danach schließen',
+        body: 'Tippe auf dem Handy auf den Link, um sofort herunterzuladen. Beim Schließen des QR-Fensters stoppt der Server sofort, sodass die Datei nicht offengelegt bleibt.',
+      },
+    ],
+    checklist: [
+      'Kein AirDrop und keine Messenger-App nötig — funktioniert auch mit Android.',
+      'Die Download-Webseite folgt der in FinderX gewählten Sprache.',
+      'Der Server fährt automatisch herunter, sobald du das Fenster schließt.',
+    ],
+    faqs: [
+      {
+        q: 'Funktioniert QR Web Share auch mit Android-Handys?',
+        a: 'Ja. Jedes Handy mit Kamera und Webbrowser im selben WLAN kann den QR-Code scannen und die Datei herunterladen.',
+      },
+      {
+        q: 'Ist die Datei nach dem Schließen des QR-Fensters noch erreichbar?',
+        a: 'Nein. FinderX stoppt den lokalen Sharing-Server sofort, sobald das QR-Fenster geschlossen wird.',
+      },
+    ],
+  },
+  {
+    slug: 'enable-finderx-extension-macos-settings',
+    category: 'setup',
+    badge: 'Einrichtung • macOS',
+    shortTitle: 'Finder-Erweiterung aktivieren',
+    title: 'FinderX aktivieren, fehlendes Menü beheben',
+    excerpt:
+      'So aktivierst du die Finder-Sync-Erweiterung von FinderX unter macOS Ventura, Sonoma und Sequoia — und startest den Finder neu, falls das Menü fehlt.',
+    readTime: '2 Min. Lesezeit',
+    specPill: 'macOS 13.0+',
+    specs: [
+      { label: 'Einstellungspfad', value: 'Systemeinstellungen → Datenschutz & Sicherheit → Erweiterungen → Finder' },
+      { label: 'Kompatibilität', value: 'macOS 13 Ventura – macOS 15 Sequoia' },
+      { label: 'Neustart-Kürzel', value: 'Wahl + Rechtsklick auf Finder → Neu starten' },
+      { label: 'Architektur', value: 'Apple Silicon & Intel' },
+    ],
+    steps: [
+      {
+        title: 'FinderX nach der Installation einmal starten',
+        body: 'Öffne FinderX aus deinem Programme-Ordner, damit macOS die Finder-Sync-Erweiterung registriert.',
+      },
+      {
+        title: 'FinderX in den Systemeinstellungen aktivieren',
+        body: 'Gehe zu Systemeinstellungen → Datenschutz & Sicherheit → Erweiterungen → Finder und aktiviere das Kontrollkästchen neben FinderX.',
+      },
+      {
+        title: 'Falls nötig, Finder neu starten',
+        body: 'Erscheint das Kontextmenü nicht sofort, halte die Wahltaste gedrückt, klicke mit der rechten Maustaste auf das Finder-Symbol im Dock und wähle „Neu starten".',
+      },
+    ],
+    checklist: [
+      'Stelle sicher, dass FinderX in /Programme installiert ist.',
+      'Prüfe, ob FinderX unter Finder-Erweiterungen aktiviert ist.',
+      'Verwende nur eine Kopie von FinderX, um doppelte Erweiterungs-Registrierungen zu vermeiden.',
+    ],
+    faqs: [
+      {
+        q: 'Warum muss ich FinderX manuell aktivieren?',
+        a: 'Aus Sicherheitsgründen verlangt macOS, dass Nutzer Finder-Sync-Erweiterungen in den Systemeinstellungen ausdrücklich genehmigen.',
+      },
+    ],
+  },
+  {
+    slug: 'customize-finder-right-click-menu',
+    category: 'setup',
+    badge: 'Einrichtung • Anpassung',
+    shortTitle: 'Kontextmenü anpassen',
+    title: 'Finder-Menüs anpassen, sortieren und gruppieren',
+    excerpt:
+      'Halte dein Mac-Kontextmenü schnell und aufgeräumt: Wähle Aktionen für die oberste Ebene, gruppiere Werkzeuge in Untermenüs und blende Unbenutztes aus.',
+    readTime: '3 Min. Lesezeit',
+    specPill: 'Menü-Layout',
+    specs: [
+      { label: 'Einträge oben', value: 'Reihenfolge anpassbar' },
+      { label: 'Untermenü-Gruppierung', value: 'FinderX-Untermenü oder flach' },
+      { label: 'Einträge ausblenden', value: 'Schalter pro Aktion' },
+      { label: 'Sprachen', value: '31 integrierte Sprachen' },
+    ],
+    steps: [
+      {
+        title: 'FinderX-Einstellungen → Menü-Anpassung öffnen',
+        body: 'Starte FinderX aus Programme oder der Menüleiste und öffne die Ansicht zur Menü-Anpassung.',
+      },
+      {
+        title: 'Aktionen neu ordnen, gruppieren oder ausblenden',
+        body: 'Lege deine täglichen Aktionen (wie Neue Datei oder Im Terminal öffnen) auf die oberste Ebene und packe selten Genutztes in ein Untermenü oder blende es aus.',
+      },
+    ],
+    checklist: [
+      'Änderungen synchronisieren sich über App Groups sofort mit der Finder-Sync-Erweiterung.',
+      'App- und Menüsprache lassen sich auf Wunsch unabhängig von der Systemsprache wechseln.',
+    ],
+    faqs: [
+      {
+        q: 'Kann ich die Menüsprache von FinderX ändern?',
+        a: 'Ja. FinderX unterstützt 31 Sprachen, und du kannst deine bevorzugte Sprache in den Einstellungen wählen.',
+      },
+    ],
+  },
+  {
+    slug: 'finderx-vs-context-menu-menuist',
+    category: 'setup',
+    badge: 'Vergleich • macOS',
+    shortTitle: 'FinderX vs. Alternativen',
+    title: 'FinderX vs. Context Menu und Menuist im Vergleich',
+    excerpt:
+      'FinderX im Vergleich mit anderen Finder-Werkzeugen: native Swift-Performance, App Sandbox, lokales QR-Teilen und einmaliger Lifetime-Preis.',
+    readTime: '4 Min. Lesezeit',
+    specPill: 'Vergleich',
+    specs: [
+      { label: 'Tech-Stack', value: '100 % natives Swift + Finder Sync' },
+      { label: 'Sicherheit', value: 'Apple App Sandbox aktiviert' },
+      { label: 'Alleinstellung', value: 'Integriertes QR-Web-Teilen im lokalen WLAN' },
+      { label: 'Preis', value: 'Kostenlose Grundlagen + 7 Tage Test + einmalig Lifetime' },
+    ],
+    steps: [
+      {
+        title: 'Natives Swift ohne schwere Laufzeitumgebung',
+        body: 'FinderX ist nativ in Swift für macOS 13+ geschrieben und hält den Finder auf Apple-Silicon- und Intel-Macs reaktionsschnell.',
+      },
+      {
+        title: 'Alle Alltagsaktionen + integriertes QR-Teilen',
+        body: 'Neben Neuer Datei, Ausschneiden & Bewegen, Pfad kopieren, Verschieben/Kopieren/Alias und Im Terminal öffnen bringt FinderX einen lokalen WLAN-QR-Dateiserver mit.',
+      },
+      {
+        title: 'Kein wiederkehrendes Abo nötig',
+        body: 'Neue Datei und Im Terminal öffnen sind für immer kostenlos, dazu gibt es 7 Tage Pro-Testphase und eine einmalige Lifetime-Freischaltung.',
+      },
+    ],
+    checklist: [
+      'Vertrieb über den Mac App Store mit Apple App Sandbox.',
+      '31 Sprachen werden von Haus aus unterstützt.',
+      'Einmalkauf ohne monatliches Abo.',
+    ],
+    faqs: [
+      {
+        q: 'Kann ich Pro-Funktionen vor dem Kauf testen?',
+        a: 'Ja, jede neue Installation enthält eine vollständige, 7-tägige kostenlose Testphase aller FinderX-Pro-Funktionen.',
+      },
+    ],
+  },
+];
+
+
+const FR_GUIDES: GuideItem[] = [
+  {
+    slug: 'create-new-file-finder-mac',
+    category: 'files',
+    badge: 'Nouveau fichier • Gratuit',
+    shortTitle: 'Créer des fichiers dans Finder',
+    title: 'Créer un fichier d’un clic droit dans Finder',
+    excerpt:
+      'Ajoutez texte (.txt), Markdown (.md), RTF, HTML, JSON, Python, scripts shell et .gitignore directement au menu contextuel de Finder sur macOS.',
+    readTime: '3 min de lecture',
+    specPill: '8 modèles et plus',
+    specs: [
+      { label: 'Tarif', value: 'Gratuit pour toujours' },
+      { label: 'Formats inclus', value: 'TXT, MD, RTF, HTML, JSON, PY, SH, .gitignore' },
+      { label: 'Modèles personnalisés', value: 'Pris en charge' },
+      { label: 'Compatibilité macOS', value: 'macOS 13.0 Ventura+' },
+    ],
+    steps: [
+      {
+        title: 'Faites un clic droit dans un dossier du Finder',
+        body: 'Accédez à un dossier, au Bureau ou à un emplacement de la barre latérale dans le Finder, puis faites un clic droit (ou un Ctrl-clic) sur une zone vide ou un élément existant.',
+      },
+      {
+        title: 'Choisissez Nouveau fichier dans le menu FinderX',
+        body: 'Survolez le sous-menu Nouveau fichier et choisissez Fichier texte (.txt), Markdown (.md), Document RTF (.rtf), Fichier HTML (.html), Fichier JSON (.json), Script Python (.py), Script shell (.sh) ou Git Ignore (.gitignore).',
+      },
+      {
+        title: 'Ajoutez vos propres modèles de fichiers',
+        body: 'Ouvrez les réglages de FinderX pour enregistrer des modèles personnalisés, afin que vos gabarits de projet apparaissent aux côtés des formats inclus.',
+      },
+    ],
+    checklist: [
+      'Activez FinderX dans Réglages Système → Confidentialité et sécurité → Extensions → Finder.',
+      'Accordez l’accès au dossier si le bac à sable (App Sandbox) de macOS le demande.',
+      'Épinglez Nouveau fichier au premier niveau de votre menu contextuel depuis les réglages de FinderX.',
+    ],
+    faqs: [
+      {
+        q: 'Créer de nouveaux fichiers avec FinderX est-il gratuit ?',
+        a: 'Oui. Nouveau fichier (y compris les modèles de texte, Markdown, code et configuration inclus) est gratuit pour toujours, sans abonnement.',
+      },
+      {
+        q: 'Est-ce que cela fonctionne sur le Bureau et dans iCloud Drive ?',
+        a: 'Oui. Une fois l’extension FinderX activée, Nouveau fichier fonctionne dans les dossiers locaux, sur le Bureau, sur les disques externes et dans iCloud Drive.',
+      },
+    ],
+  },
+  {
+    slug: 'create-markdown-python-scripts-finder',
+    category: 'files',
+    badge: 'Modèles • Gratuit',
+    shortTitle: 'Modèles Markdown et code',
+    title: 'Créer des fichiers Markdown et Python dans Finder',
+    excerpt:
+      'Inutile d’ouvrir un éditeur juste pour créer un .md, .py, .sh, .html ou .json vierge : générez des fichiers prêts à modifier là où vous naviguez.',
+    readTime: '3 min de lecture',
+    specPill: 'Modèles de code',
+    specs: [
+      { label: 'Formats de code', value: '.py, .sh, .html, .json, .gitignore' },
+      { label: 'Formats de document', value: '.md, .txt, .rtf' },
+      { label: 'Gabarits personnalisés', value: 'Pris en charge' },
+      { label: 'Tarif', value: 'Gratuit' },
+    ],
+    steps: [
+      {
+        title: 'Ouvrez le dossier du projet dans le Finder',
+        body: 'Parcourez votre dépôt, votre dossier de notes ou votre répertoire de scripts dans le Finder, sans passer par Terminal.',
+      },
+      {
+        title: 'Choisissez le format de script ou de document',
+        body: 'Faites un clic droit et sélectionnez Markdown (.md), Script Python (.py), Script shell (.sh), Fichier HTML (.html), Fichier JSON (.json) ou .gitignore.',
+      },
+      {
+        title: 'Modifiez-le aussitôt dans votre app par défaut',
+        body: 'Double-cliquez sur le fichier .md, .py, .sh, .html ou .json nouvellement créé, ou ouvrez le dossier dans Terminal depuis FinderX pour exécuter votre script.',
+      },
+    ],
+    checklist: [
+      'Gardez vos formats les plus utilisés activés dans les réglages de FinderX.',
+      'Ajoutez des modèles personnalisés pour vos configurations ou en-têtes de README récurrents.',
+      'Fonctionne nativement sur les Mac Apple silicon et Intel.',
+    ],
+    faqs: [
+      {
+        q: 'Puis-je créer des fichiers masqués comme .gitignore ?',
+        a: 'Oui. Git Ignore (.gitignore) est inclus comme modèle dans le sous-menu Nouveau fichier.',
+      },
+    ],
+  },
+  {
+    slug: 'open-terminal-from-finder',
+    category: 'dev',
+    badge: 'Développeurs • Gratuit',
+    shortTitle: 'Ouvrir dans Terminal',
+    title: 'Ouvrir un dossier Finder dans Terminal en un clic',
+    excerpt:
+      'Passez directement de n’importe quel dossier du Finder à Terminal de macOS, dans le répertoire exact — sans glisser de dossiers ni taper de commandes cd.',
+    readTime: '3 min de lecture',
+    specPill: 'Terminal',
+    specs: [
+      { label: 'Terminal', value: 'Gratuit pour toujours' },
+      { label: 'Répertoire de travail', value: 'Dossier actuel du Finder' },
+      { label: 'Gestion des chemins', value: 'Sûr avec espaces et Unicode' },
+      { label: 'Architecture', value: 'Binaire universel' },
+    ],
+    steps: [
+      {
+        title: 'Faites un clic droit dans le dossier visé',
+        body: 'Ouvrez un dossier dans le Finder et faites un clic droit sur un espace vide ou un sous-dossier.',
+      },
+      {
+        title: 'Sélectionnez Ouvrir dans Terminal',
+        body: 'FinderX lance Terminal de macOS directement sur le chemin de ce dossier, pour exécuter aussitôt vos commandes git, de compilation ou de script.',
+      },
+    ],
+    checklist: [
+      'Ouvrir dans Terminal est gratuit pour toujours dans FinderX.',
+      'Aucune commande cd manuelle, aucun dossier à glisser dans Terminal.',
+      'Fonctionne même avec des noms de dossier contenant des espaces ou des caractères Unicode.',
+    ],
+    faqs: [
+      {
+        q: 'Ouvrir dans Terminal est-il gratuit ?',
+        a: 'Oui. Ouvrir dans Terminal fait partie des fonctions essentielles gratuites de FinderX, sans abonnement ni limite de durée.',
+      },
+    ],
+  },
+  {
+    slug: 'custom-file-templates-finder-mac',
+    category: 'files',
+    badge: 'Modèles • Personnalisés',
+    shortTitle: 'Modèles de fichiers personnalisés',
+    title: 'Des modèles personnalisés pour le menu du Finder',
+    excerpt:
+      'Allez plus loin que les formats inclus : ajoutez vos propres modèles (Swift, configuration, en-têtes de README, scripts de démarrage) à FinderX.',
+    readTime: '3 min de lecture',
+    specPill: 'Modèles personnalisés',
+    specs: [
+      { label: 'Formats inclus', value: 'TXT, MD, Swift, RTF, HTML, JSON, PY, SH, .gitignore' },
+      { label: 'Modèles personnalisés', value: 'Pris en charge dans les Réglages' },
+      { label: 'Synchronisation', value: 'Instantanée via App Groups' },
+      { label: 'macOS', value: 'macOS 13.0 Ventura+' },
+    ],
+    steps: [
+      {
+        title: 'Ouvrez Réglages FinderX → Modèles personnalisés',
+        body: 'Lancez FinderX et ajoutez un nouveau modèle avec l’extension de fichier et le contenu de départ de votre choix.',
+      },
+      {
+        title: 'Créez depuis n’importe quel dossier du Finder en un clic',
+        body: 'Faites un clic droit dans le Finder, ouvrez le menu Nouveau fichier et sélectionnez votre modèle personnalisé pour générer un fichier prêt à l’emploi.',
+      },
+    ],
+    checklist: [
+      'Parfait pour les en-têtes de README, les fichiers Swift ou les modèles de configuration récurrents.',
+      'Les modifications apparaissent immédiatement dans le menu contextuel du Finder.',
+    ],
+    faqs: [
+      {
+        q: 'Puis-je créer des fichiers Swift ou à extension personnalisée ?',
+        a: 'Oui. Vous pouvez utiliser les modèles inclus ou définir vos propres modèles avec vos extensions dans les réglages de FinderX.',
+      },
+    ],
+  },
+  {
+    slug: 'custom-shell-commands-finder-menu',
+    category: 'dev',
+    badge: 'Pro • Automatisation',
+    shortTitle: 'Commandes shell personnalisées',
+    title: 'Scripts shell dans le menu contextuel du Finder',
+    excerpt:
+      'Transformez vos commandes de terminal répétitives en actions en un clic dans le menu contextuel du Finder grâce aux commandes personnalisées de FinderX.',
+    readTime: '4 min de lecture',
+    specPill: 'Scripts shell',
+    specs: [
+      { label: 'Offre', value: 'FinderX Pro (essai de 7 jours)' },
+      { label: 'Exécution', value: 'Directement depuis le clic droit du Finder' },
+      { label: 'Cas d’usage', value: 'Git status, zip, nettoyage, scripts de compilation' },
+      { label: 'Bac à sable', value: 'App Sandbox de macOS' },
+    ],
+    steps: [
+      {
+        title: 'Ouvrez Réglages FinderX → Commandes personnalisées',
+        body: 'Créez une nouvelle commande, donnez-lui un libellé de menu clair et saisissez votre script shell.',
+      },
+      {
+        title: 'Déclenchez-la depuis n’importe quel dossier du Finder',
+        body: 'Faites un clic droit dans le Finder et sélectionnez votre commande personnalisée pour l’exécuter sur le fichier sélectionné ou le répertoire actuel.',
+      },
+    ],
+    checklist: [
+      'Testez d’abord votre commande dans Terminal pour vérifier son comportement.',
+      'Inclus dans l’essai gratuit Pro de 7 jours et dans l’accès Lifetime.',
+    ],
+    faqs: [
+      {
+        q: 'Faut-il un abonnement pour les commandes personnalisées ?',
+        a: 'Non. FinderX Pro est un achat unique Lifetime, et vous pouvez tester les commandes personnalisées gratuitement pendant l’essai de 7 jours.',
+      },
+    ],
+  },
+  {
+    slug: 'cut-and-paste-files-mac-finder',
+    category: 'workflow',
+    badge: 'Pro • Flux de fichiers',
+    shortTitle: 'Couper-coller de fichiers sur Mac',
+    title: 'Couper-coller dans Finder, comme sous Windows',
+    excerpt:
+      'Retrouvez enfin les actions Couper et Coller dans le menu contextuel du Finder sur macOS, sans mémoriser Option+Commande+V.',
+    readTime: '3 min de lecture',
+    specPill: 'Couper-coller',
+    specs: [
+      { label: 'Offre', value: 'FinderX Pro (essai de 7 jours)' },
+      { label: 'Actions', value: 'Couper et Coller dans le menu contextuel' },
+      { label: 'Portée', value: 'Fichiers et dossiers' },
+      { label: 'macOS', value: 'macOS 13.0 Ventura+' },
+    ],
+    steps: [
+      {
+        title: 'Faites un clic droit sur le fichier ou dossier à déplacer',
+        body: 'Choisissez Couper dans le menu contextuel de FinderX au lieu de copier d’abord.',
+      },
+      {
+        title: 'Allez dans le dossier de destination et choisissez Coller',
+        body: 'Faites un clic droit dans le dossier de destination et cliquez sur Coller pour déplacer les éléments proprement.',
+      },
+    ],
+    checklist: [
+      'Idéal pour les utilisateurs venant de Windows à qui le couper-coller au clic droit manque.',
+      'Fonctionne dans les dossiers locaux, sur le Bureau et sur les disques externes.',
+    ],
+    faqs: [
+      {
+        q: 'En quoi le couper-coller de FinderX diffère-t-il du Copier + Déplacer de macOS ?',
+        a: 'Le Finder de macOS masque « Déplacer l’élément ici » derrière la touche Option pendant le collage. FinderX place Couper et Coller directement dans votre menu contextuel.',
+      },
+    ],
+  },
+  {
+    slug: 'move-copy-create-alias-icloud-finder',
+    category: 'workflow',
+    badge: 'Pro • Actions rapides',
+    shortTitle: 'Déplacer, copier et alias',
+    title: 'Déplacer, copier, alias vers vos dossiers favoris',
+    excerpt:
+      'Envoyez des fichiers vers vos dossiers favoris ou iCloud Drive en un clic, ou créez des alias sans glisser entre plusieurs fenêtres du Finder.',
+    readTime: '3 min de lecture',
+    specPill: 'Déplacer / Copier / Alias',
+    specs: [
+      { label: 'Offre', value: 'FinderX Pro (essai de 7 jours)' },
+      { label: 'Actions', value: 'Déplacer vers…, Copier vers…, Créer un alias dans…' },
+      { label: 'iCloud Drive', value: 'Destination rapide intégrée' },
+      { label: 'Favoris', value: 'Dossiers de destination personnalisés' },
+    ],
+    steps: [
+      {
+        title: 'Configurez vos dossiers de destination favoris dans les Réglages',
+        body: 'Ajoutez les dossiers où vous rangez le plus souvent (Téléchargements, Projets, Archives) aux côtés d’iCloud Drive.',
+      },
+      {
+        title: 'Faites un clic droit et choisissez Déplacer, Copier ou Créer un alias',
+        body: 'Choisissez le dossier cible dans le sous-menu et FinderX s’occupe du transfert immédiatement.',
+      },
+    ],
+    checklist: [
+      'Idéal pour ranger le fouillis de Téléchargements et du Bureau.',
+      'iCloud Drive est détecté automatiquement si vous êtes connecté.',
+    ],
+    faqs: [
+      {
+        q: 'Puis-je personnaliser les dossiers de Déplacer vers et Copier vers ?',
+        a: 'Oui. Vous gérez vos dossiers de destination favoris dans les réglages de FinderX.',
+      },
+    ],
+  },
+  {
+    slug: 'copy-file-path-posix-url-mac',
+    category: 'share',
+    badge: 'Pro • Outils de chemin',
+    shortTitle: 'Copier le chemin (POSIX / URL / HFS)',
+    title: 'Copier les chemins : POSIX, URL, HFS, échappé',
+    excerpt:
+      'Copiez les chemins exacts de fichiers ou dossiers au format Unix/POSIX, URL de fichier, HFS, échappé pour le shell ou nom seul, directement depuis le Finder.',
+    readTime: '3 min de lecture',
+    specPill: 'Chemins multi-formats',
+    specs: [
+      { label: 'Offre', value: 'FinderX Pro (essai de 7 jours)' },
+      { label: 'Formats', value: 'POSIX/Unix, HFS, URL, échappé, nom de fichier' },
+      { label: 'Sélection multiple', value: 'Prise en charge' },
+      { label: 'Presse-papiers', value: 'Copie instantanée + retour HUD' },
+    ],
+    steps: [
+      {
+        title: 'Faites un clic droit sur un ou plusieurs fichiers ou dossiers',
+        body: 'Sélectionnez les éléments dont vous avez besoin du chemin dans Terminal, des scripts, des e-mails ou de la documentation.',
+      },
+      {
+        title: 'Choisissez le format dans Copier le chemin',
+        body: 'Choisissez entre chemin POSIX standard, chemin échappé pour le shell, URL file://, chemin HFS ou nom de fichier seul.',
+      },
+    ],
+    checklist: [
+      'Utilisez le chemin échappé pour coller dans des commandes Terminal contenant des espaces.',
+      'Utilisez l’URL de fichier pour lier des fichiers locaux dans des documents ou des navigateurs.',
+    ],
+    faqs: [
+      {
+        q: 'Copier le chemin affiche-t-il une confirmation ?',
+        a: 'Oui, FinderX affiche une notification HUD épurée confirmant le chemin copié.',
+      },
+    ],
+  },
+  {
+    slug: 'share-files-mac-to-phone-qr-code',
+    category: 'share',
+    badge: 'Pro • Wi-Fi local',
+    shortTitle: 'Partage par QR vers le téléphone',
+    title: 'Partager des fichiers du Mac vers l’iPhone par QR',
+    excerpt:
+      'Un serveur HTTP sur le Wi-Fi de votre Mac, un QR code à scanner avec le téléphone, et le fichier se télécharge — sans cloud, arrêt automatique à la fermeture.',
+    readTime: '3 min de lecture',
+    specPill: 'QR en Wi-Fi local',
+    specs: [
+      { label: 'Offre', value: 'FinderX Pro (essai de 7 jours)' },
+      { label: 'Transport', value: 'Serveur HTTP en Wi-Fi local' },
+      { label: 'Envoi dans le cloud', value: 'Aucun (100 % local)' },
+      { label: 'Sécurité', value: 'Arrêt automatique à la fermeture de la fenêtre QR' },
+    ],
+    steps: [
+      {
+        title: 'Vérifiez que le Mac et le téléphone sont sur le même Wi-Fi',
+        body: 'Connectez votre iPhone, iPad ou appareil Android au même réseau Wi-Fi local que votre Mac.',
+      },
+      {
+        title: 'Faites un clic droit sur le fichier et choisissez Partager par QR code',
+        body: 'FinderX démarre un serveur HTTP local et ouvre une fenêtre QR code épurée.',
+      },
+      {
+        title: 'Scannez avec l’appareil photo du téléphone, puis fermez',
+        body: 'Touchez le lien sur votre téléphone pour télécharger immédiatement. Fermer la fenêtre QR arrête le serveur aussitôt, pour que le fichier ne reste jamais exposé.',
+      },
+    ],
+    checklist: [
+      'Pas besoin d’AirDrop ni d’app de messagerie — fonctionne aussi avec Android.',
+      'La page de téléchargement suit la langue choisie dans FinderX.',
+      'Le serveur s’arrête automatiquement dès que vous fermez la fenêtre.',
+    ],
+    faqs: [
+      {
+        q: 'Le partage web par QR fonctionne-t-il avec les téléphones Android ?',
+        a: 'Oui. Tout téléphone doté d’un appareil photo et d’un navigateur web sur le même Wi-Fi peut scanner le QR code et télécharger le fichier.',
+      },
+      {
+        q: 'Le fichier reste-t-il accessible après la fermeture de la fenêtre QR ?',
+        a: 'Non. FinderX arrête immédiatement le serveur de partage local dès que la fenêtre QR est fermée.',
+      },
+    ],
+  },
+  {
+    slug: 'enable-finderx-extension-macos-settings',
+    category: 'setup',
+    badge: 'Configuration • macOS',
+    shortTitle: 'Activer l’extension Finder',
+    title: 'Activer FinderX dans les Réglages, menu absent',
+    excerpt:
+      'Guide pas à pas pour activer l’extension Finder Sync de FinderX sous macOS Ventura, Sonoma et Sequoia, et relancer le Finder si le menu n’apparaît pas.',
+    readTime: '2 min de lecture',
+    specPill: 'macOS 13.0+',
+    specs: [
+      { label: 'Chemin de réglage', value: 'Réglages Système → Confidentialité et sécurité → Extensions → Finder' },
+      { label: 'Compatibilité', value: 'macOS 13 Ventura – macOS 15 Sequoia' },
+      { label: 'Raccourci de relance', value: 'Option + clic droit sur Finder → Relancer' },
+      { label: 'Architecture', value: 'Apple silicon et Intel' },
+    ],
+    steps: [
+      {
+        title: 'Lancez FinderX une fois après l’installation',
+        body: 'Ouvrez FinderX depuis votre dossier Applications pour que macOS enregistre l’extension Finder Sync.',
+      },
+      {
+        title: 'Activez FinderX dans les Réglages Système',
+        body: 'Allez dans Réglages Système → Confidentialité et sécurité → Extensions → Finder et cochez la case à côté de FinderX.',
+      },
+      {
+        title: 'Relancez le Finder si nécessaire',
+        body: 'Si le menu contextuel n’apparaît pas tout de suite, maintenez la touche Option, faites un clic droit sur l’icône du Finder dans le Dock et choisissez Relancer.',
+      },
+    ],
+    checklist: [
+      'Assurez-vous que FinderX est installé dans /Applications.',
+      'Vérifiez que FinderX est coché sous Extensions du Finder.',
+      'N’utilisez qu’une seule copie de FinderX pour éviter les enregistrements d’extension en double.',
+    ],
+    faqs: [
+      {
+        q: 'Pourquoi dois-je activer FinderX manuellement ?',
+        a: 'Pour des raisons de sécurité, macOS exige que vous approuviez explicitement les extensions Finder Sync dans les Réglages Système.',
+      },
+    ],
+  },
+  {
+    slug: 'customize-finder-right-click-menu',
+    category: 'setup',
+    badge: 'Configuration • Personnalisation',
+    shortTitle: 'Personnaliser le menu contextuel',
+    title: 'Personnaliser et réorganiser les menus du Finder',
+    excerpt:
+      'Gardez le menu contextuel de votre Mac rapide et épuré : choisissez les actions de premier niveau, regroupez les outils en sous-menus et masquez les inutiles.',
+    readTime: '3 min de lecture',
+    specPill: 'Disposition du menu',
+    specs: [
+      { label: 'Éléments de premier niveau', value: 'Ordre personnalisable' },
+      { label: 'Regroupement en sous-menus', value: 'Sous-menu FinderX ou à plat' },
+      { label: 'Masquer des éléments', value: 'Interrupteur par action' },
+      { label: 'Langues', value: '31 langues intégrées' },
+    ],
+    steps: [
+      {
+        title: 'Ouvrez Réglages FinderX → Personnalisation du menu',
+        body: 'Lancez FinderX depuis Applications ou la barre des menus et ouvrez la vue de personnalisation du menu.',
+      },
+      {
+        title: 'Réorganisez, regroupez ou masquez les actions',
+        body: 'Placez vos actions quotidiennes (comme Nouveau fichier ou Ouvrir dans Terminal) au niveau racine et rangez les moins fréquentes dans un sous-menu ou masquez-les.',
+      },
+    ],
+    checklist: [
+      'Les modifications se synchronisent instantanément avec l’extension Finder Sync via App Groups.',
+      'Changez la langue de l’app et du menu indépendamment de la langue du système si vous le souhaitez.',
+    ],
+    faqs: [
+      {
+        q: 'Puis-je changer la langue du menu de FinderX ?',
+        a: 'Oui. FinderX prend en charge 31 langues et vous laisse choisir celle que vous préférez dans les Réglages.',
+      },
+    ],
+  },
+  {
+    slug: 'finderx-vs-context-menu-menuist',
+    category: 'setup',
+    badge: 'Comparatif • macOS',
+    shortTitle: 'FinderX face aux alternatives',
+    title: 'FinderX face à Context Menu et Menuist',
+    excerpt:
+      'Comparez FinderX aux autres outils de menu contextuel pour Mac : performances natives en Swift, sécurité App Sandbox, partage QR local et tarif Lifetime unique.',
+    readTime: '4 min de lecture',
+    specPill: 'Comparatif',
+    specs: [
+      { label: 'Technologie', value: '100 % Swift natif + Finder Sync' },
+      { label: 'Sécurité', value: 'App Sandbox d’Apple activé' },
+      { label: 'Fonction unique', value: 'Partage web par QR en Wi-Fi local intégré' },
+      { label: 'Tarif', value: 'Essentiels gratuits + essai de 7 jours + Lifetime unique' },
+    ],
+    steps: [
+      {
+        title: 'Swift natif, sans moteur d’exécution lourd',
+        body: 'FinderX est écrit nativement en Swift pour macOS 13 et versions ultérieures, et garde le Finder réactif sur les Mac Apple silicon et Intel.',
+      },
+      {
+        title: 'Toutes les actions du quotidien + le partage QR intégré',
+        body: 'En plus de Nouveau fichier, Couper et Déplacer, Copier le chemin, Déplacer/Copier/Alias et Ouvrir dans Terminal, FinderX inclut un serveur de fichiers local par QR en Wi-Fi.',
+      },
+      {
+        title: 'Aucun abonnement récurrent requis',
+        body: 'Nouveau fichier et Ouvrir dans Terminal sont gratuits pour toujours, avec un essai Pro de 7 jours et un déblocage Lifetime en un seul paiement.',
+      },
+    ],
+    checklist: [
+      'Distribution via le Mac App Store avec l’App Sandbox d’Apple.',
+      '31 langues prises en charge dès le départ.',
+      'Achat unique, sans abonnement mensuel.',
+    ],
+    faqs: [
+      {
+        q: 'Puis-je essayer les fonctions Pro avant d’acheter ?',
+        a: 'Oui, chaque nouvelle installation inclut un essai gratuit complet de 7 jours de toutes les fonctions Pro de FinderX.',
+      },
+    ],
+  },
+];
+
+
+const PT_BR_GUIDES: GuideItem[] = [
+  {
+    slug: 'create-new-file-finder-mac',
+    category: 'files',
+    badge: 'Arquivo novo • Grátis',
+    shortTitle: 'Criar arquivos no Finder',
+    title: 'Crie um arquivo novo com o botão direito no Finder',
+    excerpt:
+      'Adicione arquivos de texto (.txt), Markdown (.md), RTF, HTML, JSON, Python, scripts de shell e .gitignore direto ao menu contextual do Finder no macOS.',
+    readTime: '3 min de leitura',
+    specPill: 'Mais de 8 modelos',
+    specs: [
+      { label: 'Preço', value: 'Grátis para sempre' },
+      { label: 'Formatos incluídos', value: 'TXT, MD, RTF, HTML, JSON, PY, SH, .gitignore' },
+      { label: 'Modelos personalizados', value: 'Suportados' },
+      { label: 'Suporte ao macOS', value: 'macOS 13.0 Ventura+' },
+    ],
+    steps: [
+      {
+        title: 'Clique com o botão direito em uma pasta do Finder',
+        body: 'Vá até qualquer pasta, a Mesa ou um local da barra lateral no Finder e clique com o botão direito (ou Control-clique) em uma área vazia ou em um item existente.',
+      },
+      {
+        title: 'Escolha Arquivo Novo no menu do FinderX',
+        body: 'Passe o cursor sobre o submenu Arquivo Novo e escolha Arquivo de Texto (.txt), Markdown (.md), Documento RTF (.rtf), Arquivo HTML (.html), Arquivo JSON (.json), Script Python (.py), Script de Shell (.sh) ou Git Ignore (.gitignore).',
+      },
+      {
+        title: 'Adicione seus próprios modelos de arquivo',
+        body: 'Abra os ajustes do FinderX para registrar modelos personalizados, para que seus textos-base de projeto apareçam junto aos formatos incluídos.',
+      },
+    ],
+    checklist: [
+      'Ative o FinderX em Ajustes do Sistema → Privacidade e Segurança → Extensões → Finder.',
+      'Conceda acesso à pasta se o App Sandbox do macOS solicitar.',
+      'Use os ajustes do FinderX para fixar Arquivo Novo no primeiro nível do menu contextual.',
+    ],
+    faqs: [
+      {
+        q: 'Criar arquivos novos com o FinderX é grátis?',
+        a: 'Sim. O Arquivo Novo (incluindo os modelos de texto, Markdown, código e configuração) é grátis para sempre, sem assinatura.',
+      },
+      {
+        q: 'Funciona na Mesa e no iCloud Drive?',
+        a: 'Sim. Com a extensão do FinderX ativada, o Arquivo Novo funciona em pastas locais, na Mesa, em discos externos e no iCloud Drive.',
+      },
+    ],
+  },
+  {
+    slug: 'create-markdown-python-scripts-finder',
+    category: 'files',
+    badge: 'Modelos • Grátis',
+    shortTitle: 'Modelos Markdown e de código',
+    title: 'Crie arquivos Markdown e Python direto no Finder',
+    excerpt:
+      'Nada de abrir um editor só para criar um .md, .py, .sh, .html ou .json em branco — gere arquivos prontos para editar exatamente onde você está navegando.',
+    readTime: '3 min de leitura',
+    specPill: 'Modelos para devs',
+    specs: [
+      { label: 'Formatos de código', value: '.py, .sh, .html, .json, .gitignore' },
+      { label: 'Formatos de documento', value: '.md, .txt, .rtf' },
+      { label: 'Textos-base personalizados', value: 'Suportados' },
+      { label: 'Preço', value: 'Grátis' },
+    ],
+    steps: [
+      {
+        title: 'Abra a pasta do projeto no Finder',
+        body: 'Navegue até seu repositório, pasta de notas ou diretório de scripts no Finder, sem mudar para o Terminal.',
+      },
+      {
+        title: 'Escolha o formato de script ou documento',
+        body: 'Clique com o botão direito e selecione Markdown (.md), Script Python (.py), Script de Shell (.sh), Arquivo HTML (.html), Arquivo JSON (.json) ou .gitignore.',
+      },
+      {
+        title: 'Edite na hora no seu app padrão',
+        body: 'Dê um duplo clique no arquivo .md, .py, .sh, .html ou .json recém-criado, ou abra a pasta no Terminal a partir do FinderX para executar seu script.',
+      },
+    ],
+    checklist: [
+      'Mantenha seus formatos mais usados ativados nos ajustes do FinderX.',
+      'Adicione modelos personalizados para configurações recorrentes ou cabeçalhos de README.',
+      'Funciona nativamente em Macs com Apple silicon e Intel.',
+    ],
+    faqs: [
+      {
+        q: 'Posso criar arquivos ocultos como .gitignore?',
+        a: 'Sim. O Git Ignore (.gitignore) está incluído como modelo no submenu Arquivo Novo.',
+      },
+    ],
+  },
+  {
+    slug: 'open-terminal-from-finder',
+    category: 'dev',
+    badge: 'Desenvolvedores • Grátis',
+    shortTitle: 'Abrir no Terminal',
+    title: 'Abra uma pasta do Finder no Terminal com um clique',
+    excerpt:
+      'Vá direto de qualquer pasta do Finder para o Terminal do macOS, exatamente naquele diretório — sem arrastar pastas nem digitar comandos cd.',
+    readTime: '3 min de leitura',
+    specPill: 'Terminal',
+    specs: [
+      { label: 'Terminal', value: 'Grátis para sempre' },
+      { label: 'Diretório de trabalho', value: 'Pasta atual do Finder' },
+      { label: 'Tratamento de caminhos', value: 'Seguro com espaços e Unicode' },
+      { label: 'Arquitetura', value: 'Binário universal' },
+    ],
+    steps: [
+      {
+        title: 'Clique com o botão direito dentro da pasta desejada',
+        body: 'Abra qualquer pasta no Finder e clique com o botão direito em um espaço vazio ou em uma subpasta.',
+      },
+      {
+        title: 'Selecione Abrir no Terminal',
+        body: 'O FinderX abre o Terminal do macOS direto no caminho daquela pasta, para você executar comandos de git, build ou scripts imediatamente.',
+      },
+    ],
+    checklist: [
+      'Abrir no Terminal é grátis para sempre no FinderX.',
+      'Sem comandos cd manuais nem arrastar pastas para o Terminal.',
+      'Funciona até com nomes de pasta com espaços ou caracteres Unicode.',
+    ],
+    faqs: [
+      {
+        q: 'Abrir no Terminal é grátis?',
+        a: 'Sim. Abrir no Terminal faz parte dos recursos essenciais gratuitos do FinderX, sem assinatura e sem limite de tempo.',
+      },
+    ],
+  },
+  {
+    slug: 'custom-file-templates-finder-mac',
+    category: 'files',
+    badge: 'Modelos • Personalizados',
+    shortTitle: 'Modelos de arquivo personalizados',
+    title: 'Modelos personalizados para o menu do Finder',
+    excerpt:
+      'Vá além dos formatos incluídos: adicione seus próprios modelos (Swift, configuração, cabeçalhos de README, scripts iniciais) ao FinderX.',
+    readTime: '3 min de leitura',
+    specPill: 'Modelos personalizados',
+    specs: [
+      { label: 'Formatos incluídos', value: 'TXT, MD, Swift, RTF, HTML, JSON, PY, SH, .gitignore' },
+      { label: 'Modelos personalizados', value: 'Suportados nos Ajustes' },
+      { label: 'Sincronização', value: 'Instantânea via App Groups' },
+      { label: 'macOS', value: 'macOS 13.0 Ventura+' },
+    ],
+    steps: [
+      {
+        title: 'Abra Ajustes do FinderX → Modelos personalizados',
+        body: 'Inicie o FinderX e adicione um novo modelo com a extensão de arquivo e o conteúdo inicial que você preferir.',
+      },
+      {
+        title: 'Crie de qualquer pasta do Finder com um clique',
+        body: 'Clique com o botão direito no Finder, abra o menu Arquivo Novo e selecione seu modelo personalizado para gerar um arquivo pronto para uso.',
+      },
+    ],
+    checklist: [
+      'Ótimo para cabeçalhos de README, arquivos Swift ou modelos de configuração recorrentes.',
+      'As alterações aparecem na hora no menu contextual do Finder.',
+    ],
+    faqs: [
+      {
+        q: 'Posso criar arquivos Swift ou com extensões próprias?',
+        a: 'Sim. Você pode usar os modelos incluídos ou definir modelos personalizados com suas próprias extensões nos ajustes do FinderX.',
+      },
+    ],
+  },
+  {
+    slug: 'custom-shell-commands-finder-menu',
+    category: 'dev',
+    badge: 'Pro • Automação',
+    shortTitle: 'Comandos de shell personalizados',
+    title: 'Scripts de shell no menu contextual do Finder',
+    excerpt:
+      'Transforme comandos de terminal repetitivos em ações de um clique no menu contextual do Finder com os comandos personalizados do FinderX.',
+    readTime: '4 min de leitura',
+    specPill: 'Scripts de shell',
+    specs: [
+      { label: 'Plano', value: 'FinderX Pro (teste de 7 dias)' },
+      { label: 'Execução', value: 'Direto do clique com o botão direito no Finder' },
+      { label: 'Casos de uso', value: 'Git status, zip, limpeza, scripts de build' },
+      { label: 'Sandbox', value: 'App Sandbox do macOS' },
+    ],
+    steps: [
+      {
+        title: 'Abra Ajustes do FinderX → Comandos personalizados',
+        body: 'Crie uma nova entrada de comando, dê um nome claro para o menu e insira seu script de shell.',
+      },
+      {
+        title: 'Dispare de qualquer pasta do Finder',
+        body: 'Clique com o botão direito no Finder e selecione seu comando personalizado para executá-lo no arquivo selecionado ou no diretório atual.',
+      },
+    ],
+    checklist: [
+      'Teste seu comando no Terminal primeiro para confirmar o comportamento esperado.',
+      'Incluído no teste gratuito do Pro de 7 dias e no acesso Lifetime.',
+    ],
+    faqs: [
+      {
+        q: 'Preciso de assinatura para os comandos personalizados?',
+        a: 'Não. O FinderX Pro é uma compra única Lifetime, e você pode testar os comandos personalizados de graça durante o teste de 7 dias.',
+      },
+    ],
+  },
+  {
+    slug: 'cut-and-paste-files-mac-finder',
+    category: 'workflow',
+    badge: 'Pro • Fluxo de arquivos',
+    shortTitle: 'Recortar e colar arquivos no Mac',
+    title: 'Recorte e cole arquivos no Finder, como no Windows',
+    excerpt:
+      'Finalmente, as conhecidas ações Recortar e Colar no menu contextual do Finder no macOS, sem precisar memorizar Option+Command+V.',
+    readTime: '3 min de leitura',
+    specPill: 'Recortar e colar',
+    specs: [
+      { label: 'Plano', value: 'FinderX Pro (teste de 7 dias)' },
+      { label: 'Ações', value: 'Recortar e Colar no menu contextual' },
+      { label: 'Abrangência', value: 'Arquivos e pastas' },
+      { label: 'macOS', value: 'macOS 13.0 Ventura+' },
+    ],
+    steps: [
+      {
+        title: 'Clique com o botão direito no arquivo ou pasta que quer mover',
+        body: 'Escolha Recortar no menu contextual do FinderX, em vez de copiar primeiro.',
+      },
+      {
+        title: 'Vá até a pasta de destino e escolha Colar',
+        body: 'Clique com o botão direito dentro da pasta de destino e clique em Colar para mover os itens sem complicação.',
+      },
+    ],
+    checklist: [
+      'Ótimo para quem veio do Windows e sente falta de Recortar e Colar com o botão direito.',
+      'Funciona em pastas locais, na Mesa e em discos externos.',
+    ],
+    faqs: [
+      {
+        q: 'Qual a diferença do Recortar e Colar do FinderX para o Copiar + Mover do macOS?',
+        a: 'O Finder do macOS esconde o Mover Item Aqui atrás da tecla Option durante a colagem. O FinderX coloca Recortar e Colar direto no menu contextual.',
+      },
+    ],
+  },
+  {
+    slug: 'move-copy-create-alias-icloud-finder',
+    category: 'workflow',
+    badge: 'Pro • Ações rápidas',
+    shortTitle: 'Mover, copiar e criar alias',
+    title: 'Mova, copie e crie alias para pastas favoritas',
+    excerpt:
+      'Envie arquivos para suas pastas favoritas ou para o iCloud Drive com um clique, ou crie alias sem arrastar entre várias janelas do Finder.',
+    readTime: '3 min de leitura',
+    specPill: 'Mover / Copiar / Alias',
+    specs: [
+      { label: 'Plano', value: 'FinderX Pro (teste de 7 dias)' },
+      { label: 'Ações', value: 'Mover para…, Copiar para…, Criar alias em…' },
+      { label: 'iCloud Drive', value: 'Destino rápido integrado' },
+      { label: 'Favoritos', value: 'Pastas de destino personalizadas' },
+    ],
+    steps: [
+      {
+        title: 'Configure as pastas de destino favoritas nos Ajustes',
+        body: 'Adicione as pastas onde você mais organiza (Downloads, Projetos, Arquivo) ao lado do iCloud Drive.',
+      },
+      {
+        title: 'Clique com o botão direito e escolha Mover para, Copiar para ou Criar alias',
+        body: 'Escolha a pasta de destino no submenu e o FinderX cuida da transferência na hora.',
+      },
+    ],
+    checklist: [
+      'Ideal para organizar a bagunça de Downloads e da Mesa.',
+      'O iCloud Drive é detectado automaticamente quando você está com a sessão iniciada.',
+    ],
+    faqs: [
+      {
+        q: 'Posso personalizar as pastas de Mover para e Copiar para?',
+        a: 'Sim. Você gerencia suas pastas de destino favoritas nos ajustes do FinderX.',
+      },
+    ],
+  },
+  {
+    slug: 'copy-file-path-posix-url-mac',
+    category: 'share',
+    badge: 'Pro • Ferramentas de caminho',
+    shortTitle: 'Copiar caminho (POSIX / URL / HFS)',
+    title: 'Copie caminhos: POSIX, URL, HFS e com escape',
+    excerpt:
+      'Copie caminhos exatos de arquivos ou pastas em formato Unix/POSIX, URL de arquivo, HFS, com escape para shell ou só o nome, direto do Finder.',
+    readTime: '3 min de leitura',
+    specPill: 'Caminhos em vários formatos',
+    specs: [
+      { label: 'Plano', value: 'FinderX Pro (teste de 7 dias)' },
+      { label: 'Formatos', value: 'POSIX/Unix, HFS, URL, com escape, nome do arquivo' },
+      { label: 'Seleção múltipla', value: 'Suportada' },
+      { label: 'Área de transferência', value: 'Cópia instantânea + retorno HUD' },
+    ],
+    steps: [
+      {
+        title: 'Clique com o botão direito em um ou mais arquivos ou pastas',
+        body: 'Selecione os itens cujos caminhos você precisa no Terminal, em scripts, e-mails ou documentação.',
+      },
+      {
+        title: 'Escolha o formato em Copiar caminho',
+        body: 'Escolha entre caminho POSIX padrão, caminho com escape para shell, URL file://, caminho HFS ou só o nome do arquivo.',
+      },
+    ],
+    checklist: [
+      'Use o caminho com escape ao colar em comandos do Terminal com espaços.',
+      'Use a URL de arquivo ao vincular arquivos locais em documentos ou navegadores.',
+    ],
+    faqs: [
+      {
+        q: 'Copiar caminho mostra alguma confirmação?',
+        a: 'Sim, o FinderX exibe uma notificação HUD discreta confirmando o caminho copiado.',
+      },
+    ],
+  },
+  {
+    slug: 'share-files-mac-to-phone-qr-code',
+    category: 'share',
+    badge: 'Pro • Wi-Fi local',
+    shortTitle: 'Compartilhar por QR para o celular',
+    title: 'Compartilhe arquivos do Mac para o iPhone via QR',
+    excerpt:
+      'Um servidor HTTP local no Wi-Fi do seu Mac, um QR code para escanear com o celular e o arquivo baixa na hora — sem nuvem, com parada automática ao fechar.',
+    readTime: '3 min de leitura',
+    specPill: 'QR via Wi-Fi local',
+    specs: [
+      { label: 'Plano', value: 'FinderX Pro (teste de 7 dias)' },
+      { label: 'Transporte', value: 'Servidor HTTP via Wi-Fi local' },
+      { label: 'Upload para a nuvem', value: 'Nenhum (100% local)' },
+      { label: 'Segurança', value: 'Para automaticamente ao fechar a janela do QR' },
+    ],
+    steps: [
+      {
+        title: 'Verifique se Mac e celular estão no mesmo Wi-Fi',
+        body: 'Conecte seu iPhone, iPad ou aparelho Android à mesma rede Wi-Fi local do seu Mac.',
+      },
+      {
+        title: 'Clique com o botão direito no arquivo e escolha Compartilhar como QR code',
+        body: 'O FinderX inicia um servidor HTTP local e abre uma janela de QR code limpa.',
+      },
+      {
+        title: 'Escaneie com a câmera do celular e feche ao terminar',
+        body: 'Toque no link no celular para baixar imediatamente. Fechar a janela do QR para o servidor na hora, para o arquivo nunca ficar exposto.',
+      },
+    ],
+    checklist: [
+      'Sem AirDrop nem apps de mensagem — funciona com Android também.',
+      'A página de download segue o idioma selecionado no FinderX.',
+      'O servidor desliga automaticamente assim que você fecha a janela.',
+    ],
+    faqs: [
+      {
+        q: 'O compartilhamento web por QR funciona com celulares Android?',
+        a: 'Sim. Qualquer celular com câmera e navegador web no mesmo Wi-Fi pode escanear o QR code e baixar o arquivo.',
+      },
+      {
+        q: 'O arquivo continua acessível depois que fecho a janela do QR?',
+        a: 'Não. O FinderX para o servidor local de compartilhamento imediatamente quando a janela do QR é fechada.',
+      },
+    ],
+  },
+  {
+    slug: 'enable-finderx-extension-macos-settings',
+    category: 'setup',
+    badge: 'Configuração • macOS',
+    shortTitle: 'Ativar a extensão do Finder',
+    title: 'Ative o FinderX nos Ajustes e recupere o menu',
+    excerpt:
+      'Guia passo a passo para ativar a extensão Finder Sync do FinderX no macOS Ventura, Sonoma e Sequoia, e reiniciar o Finder se o menu não aparecer.',
+    readTime: '2 min de leitura',
+    specPill: 'macOS 13.0+',
+    specs: [
+      { label: 'Caminho do ajuste', value: 'Ajustes do Sistema → Privacidade e Segurança → Extensões → Finder' },
+      { label: 'Compatibilidade', value: 'macOS 13 Ventura – macOS 15 Sequoia' },
+      { label: 'Atalho para reiniciar', value: 'Option + clique com o botão direito no Finder → Reiniciar' },
+      { label: 'Arquitetura', value: 'Apple silicon e Intel' },
+    ],
+    steps: [
+      {
+        title: 'Abra o FinderX uma vez após instalar',
+        body: 'Abra o FinderX da pasta Aplicativos para que o macOS registre a extensão Finder Sync.',
+      },
+      {
+        title: 'Ative o FinderX nos Ajustes do Sistema',
+        body: 'Vá em Ajustes do Sistema → Privacidade e Segurança → Extensões → Finder e marque a caixa ao lado do FinderX.',
+      },
+      {
+        title: 'Reinicie o Finder se necessário',
+        body: 'Se o menu contextual não aparecer de imediato, mantenha a tecla Option pressionada, clique com o botão direito no ícone do Finder no Dock e escolha Reiniciar.',
+      },
+    ],
+    checklist: [
+      'Confira se o FinderX está instalado em /Aplicativos.',
+      'Verifique se o FinderX está marcado em Extensões do Finder.',
+      'Use uma única cópia do FinderX para evitar registros duplicados da extensão.',
+    ],
+    faqs: [
+      {
+        q: 'Por que preciso ativar o FinderX manualmente?',
+        a: 'Por segurança, o macOS exige que você aprove expressamente as extensões Finder Sync nos Ajustes do Sistema.',
+      },
+    ],
+  },
+  {
+    slug: 'customize-finder-right-click-menu',
+    category: 'setup',
+    badge: 'Configuração • Personalização',
+    shortTitle: 'Personalizar o menu contextual',
+    title: 'Personalize, reordene e agrupe os menus do Finder',
+    excerpt:
+      'Mantenha o menu contextual do seu Mac rápido e organizado escolhendo ações de primeiro nível, agrupando ferramentas em submenus e ocultando itens sem uso.',
+    readTime: '3 min de leitura',
+    specPill: 'Layout do menu',
+    specs: [
+      { label: 'Itens de primeiro nível', value: 'Ordem personalizável' },
+      { label: 'Agrupamento em submenus', value: 'Submenu do FinderX ou plano' },
+      { label: 'Ocultar itens', value: 'Alternância por ação' },
+      { label: 'Idiomas', value: '31 idiomas integrados' },
+    ],
+    steps: [
+      {
+        title: 'Abra Ajustes do FinderX → Personalização do menu',
+        body: 'Inicie o FinderX de Aplicativos ou da barra de menus e abra a tela de personalização do menu.',
+      },
+      {
+        title: 'Reordene, agrupe ou oculte ações',
+        body: 'Coloque suas ações do dia a dia (como Arquivo Novo ou Abrir no Terminal) no nível raiz e guarde as menos frequentes em um submenu ou oculte-as.',
+      },
+    ],
+    checklist: [
+      'As alterações sincronizam instantaneamente com a extensão Finder Sync via App Groups.',
+      'Se quiser, troque o idioma do app e do menu independentemente do idioma do sistema.',
+    ],
+    faqs: [
+      {
+        q: 'Posso mudar o idioma do menu do FinderX?',
+        a: 'Sim. O FinderX suporta 31 idiomas e permite escolher o seu preferido nos Ajustes.',
+      },
+    ],
+  },
+  {
+    slug: 'finderx-vs-context-menu-menuist',
+    category: 'setup',
+    badge: 'Comparativo • macOS',
+    shortTitle: 'FinderX x alternativas',
+    title: 'FinderX x Context Menu e Menuist: comparativo',
+    excerpt:
+      'Compare o FinderX com outras ferramentas para o Finder: Swift nativo, App Sandbox, compartilhamento local por QR e um único pagamento Lifetime.',
+    readTime: '4 min de leitura',
+    specPill: 'Comparativo',
+    specs: [
+      { label: 'Tecnologia', value: '100% Swift nativo + Finder Sync' },
+      { label: 'Segurança', value: 'App Sandbox da Apple ativado' },
+      { label: 'Recurso exclusivo', value: 'Compartilhamento web por QR via Wi-Fi local integrado' },
+      { label: 'Preço', value: 'Essenciais grátis + teste de 7 dias + Lifetime único' },
+    ],
+    steps: [
+      {
+        title: 'Swift nativo, sem runtime pesado',
+        body: 'O FinderX é escrito nativamente em Swift para macOS 13 ou posterior, mantendo o Finder ágil em Macs com Apple silicon e Intel.',
+      },
+      {
+        title: 'Todas as ações do dia a dia + compartilhamento por QR integrado',
+        body: 'Além de Arquivo Novo, Recortar e Mover, Copiar caminho, Mover/Copiar/Alias e Abrir no Terminal, o FinderX inclui um servidor de arquivos local por QR via Wi-Fi.',
+      },
+      {
+        title: 'Sem assinatura recorrente',
+        body: 'Arquivo Novo e Abrir no Terminal são grátis para sempre, com um teste de 7 dias do Pro e um desbloqueio Lifetime de pagamento único.',
+      },
+    ],
+    checklist: [
+      'Distribuição pela Mac App Store com App Sandbox da Apple.',
+      '31 idiomas suportados de fábrica.',
+      'Compra única, sem assinatura mensal.',
+    ],
+    faqs: [
+      {
+        q: 'Posso testar os recursos Pro antes de comprar?',
+        a: 'Sim, toda instalação nova inclui um teste gratuito completo de 7 dias de todos os recursos Pro do FinderX.',
+      },
+    ],
+  },
+];
+
+
+const ZH_TW_GUIDES: GuideItem[] = [
+  {
+    slug: 'create-new-file-finder-mac',
+    category: 'files',
+    badge: '新增檔案 • 免費',
+    shortTitle: 'Finder 右鍵新增檔案',
+    title: '在 Mac Finder 右鍵選單中一鍵新增檔案',
+    excerpt:
+      '直接在 macOS Finder 右鍵選單中新增 TXT、Markdown（.md）、RTF、HTML、JSON、Python、Shell 指令稿和 .gitignore 檔案。',
+    readTime: '3 分鐘閱讀',
+    specPill: '8+ 內建範本',
+    specs: [
+      { label: '方案', value: '永久免費' },
+      { label: '內建格式', value: 'TXT、MD、RTF、HTML、JSON、PY、SH、.gitignore' },
+      { label: '自訂範本', value: '支援' },
+      { label: '系統需求', value: 'macOS 13.0 Ventura+' },
+    ],
+    steps: [
+      {
+        title: '在任何 Finder 檔案夾中按右鍵',
+        body: '開啟任何本機檔案夾、桌面或側邊欄位置，在空白處或檔案上按右鍵（或 Control + 點按）。',
+      },
+      {
+        title: '從 FinderX 選單選擇「新增檔案」',
+        body: '選擇文字檔案（.txt）、Markdown（.md）、RTF、HTML、JSON、Python（.py）、Shell（.sh）或 .gitignore，即可在目前目錄產生檔案。',
+      },
+      {
+        title: '加入專屬自訂範本',
+        body: '在 FinderX 設定中加入自訂檔案範本，常用的設定檔或筆記開頭也能一鍵產生。',
+      },
+    ],
+    checklist: [
+      '在「系統設定 → 隱私權與安全性 → 擴充功能 → Finder」中勾選 FinderX。',
+      '若跳出沙盒目錄授權提示，依提示授予檔案夾存取權限。',
+      '可在設定中將「新增檔案」固定在右鍵選單的第一層。',
+    ],
+    faqs: [
+      {
+        q: '右鍵新增檔案功能要收費嗎？',
+        a: '完全免費。「新增檔案」與「在終端機中開啟」都是 FinderX 的永久免費功能。',
+      },
+      {
+        q: '可以在桌面和 iCloud 雲碟中使用嗎？',
+        a: '可以。啟用擴充功能後，在桌面、本機檔案夾、外接磁碟和 iCloud Drive 中都能使用。',
+      },
+    ],
+  },
+  {
+    slug: 'create-markdown-python-scripts-finder',
+    category: 'files',
+    badge: '範本 • 免費',
+    shortTitle: 'Markdown 與程式碼範本',
+    title: '在 Finder 中快速新增 Markdown、Python、HTML 與 JSON 檔案',
+    excerpt:
+      '不用先開編輯器再另存新檔，直接在 Finder 目前目錄一鍵產生 .md、.py、.sh、.html、.json 或 .gitignore 檔案。',
+    readTime: '3 分鐘閱讀',
+    specPill: '開發範本',
+    specs: [
+      { label: '程式碼格式', value: '.py、.sh、.html、.json、.gitignore' },
+      { label: '文件格式', value: '.md、.txt、.rtf' },
+      { label: '自訂範本', value: '支援' },
+      { label: '價格', value: '免費' },
+    ],
+    steps: [
+      {
+        title: '在 Finder 中進入目標專案目錄',
+        body: '不必切換到終端機執行 touch 指令，直接在目前瀏覽的目錄中操作。',
+      },
+      {
+        title: '按右鍵選擇需要的檔案類型',
+        body: '從「新增檔案」子選單點選 Markdown（.md）、Python（.py）、Shell（.sh）或 JSON（.json）。',
+      },
+      {
+        title: '建立後直接開啟或執行',
+        body: '產生檔案後，雙擊即可用預設 App 編輯，也能直接按右鍵「在終端機中開啟」執行你的指令稿。',
+      },
+    ],
+    checklist: [
+      '可在選單設定中隱藏不常用的格式，讓子選單保持精簡。',
+      '原生支援 Apple Silicon（M 系列）與 Intel Mac。',
+    ],
+    faqs: [
+      {
+        q: '支援直接新增 .gitignore 這類隱藏檔嗎？',
+        a: '支援，FinderX 內建 .gitignore 範本，可一鍵建立。',
+      },
+    ],
+  },
+  {
+    slug: 'open-terminal-from-finder',
+    category: 'dev',
+    badge: '開發者 • 免費',
+    shortTitle: '一鍵開啟終端機',
+    title: '從 Mac Finder 目前目錄一鍵開啟終端機',
+    excerpt:
+      '告別手動拖曳目錄或輸入 cd 路徑，在 Finder 任何檔案夾按右鍵即可直接定位到 macOS 終端機的工作目錄。',
+    readTime: '3 分鐘閱讀',
+    specPill: '終端機',
+    specs: [
+      { label: '系統終端機', value: '永久免費' },
+      { label: '定位路徑', value: '目前 Finder 目錄' },
+      { label: '路徑相容', value: '支援空格與中文路徑' },
+      { label: '晶片支援', value: 'Apple Silicon 與 Intel' },
+    ],
+    steps: [
+      {
+        title: '在目標檔案夾內按右鍵',
+        body: '在 Finder 中開啟你想進入的目錄，在空白處或子檔案夾上按右鍵。',
+      },
+      {
+        title: '點選「在終端機中開啟」',
+        body: 'FinderX 會立即啟動 macOS 終端機並定位到目前檔案夾路徑，直接就能執行 git、編譯或指令稿命令。',
+      },
+    ],
+    checklist: [
+      '「在終端機中開啟」是永久免費功能。',
+      '不必手動輸入 cd 指令或拖曳檔案夾。',
+      '完美處理包含空格或中文的路徑名稱。',
+    ],
+    faqs: [
+      {
+        q: '在終端機中開啟功能要收費嗎？',
+        a: '完全免費。「在終端機中開啟」與「新增檔案」都是 FinderX 的永久免費功能。',
+      },
+    ],
+  },
+  {
+    slug: 'custom-file-templates-finder-mac',
+    category: 'files',
+    badge: '範本 • 自訂',
+    shortTitle: '自訂檔案範本',
+    title: '在 Mac Finder 右鍵選單中加入自訂檔案範本',
+    excerpt:
+      '除了內建格式外，還能在 FinderX 設定中加入 Swift、設定檔、README 範本或常用指令稿範本，按右鍵一鍵產生。',
+    readTime: '3 分鐘閱讀',
+    specPill: '自訂範本',
+    specs: [
+      { label: '內建格式', value: 'TXT、MD、Swift、RTF、HTML、JSON、PY、SH、.gitignore' },
+      { label: '自訂範本', value: '支援在設定中加入' },
+      { label: '同步方式', value: '透過 App Groups 即時同步' },
+      { label: '系統需求', value: 'macOS 13.0+' },
+    ],
+    steps: [
+      {
+        title: '開啟 FinderX 設定中的「自訂範本」',
+        body: '在設定介面加入新範本，指定檔案副檔名與預設初始內容。',
+      },
+      {
+        title: '在 Finder 任何目錄按右鍵一鍵建立',
+        body: '開啟右鍵選單中的「新增檔案」，就能看到並建立你的專屬範本檔案。',
+      },
+    ],
+    checklist: [
+      '非常適合高頻使用的 README、Swift 檔案或設定範本。',
+      '加入後立刻在 Finder 右鍵選單中生效。',
+    ],
+    faqs: [
+      {
+        q: '支援新增 Swift 或其他自訂副檔名的檔案嗎？',
+        a: '支援，你可以在 FinderX 設定中自由加入任意副檔名與範本內容。',
+      },
+    ],
+  },
+  {
+    slug: 'custom-shell-commands-finder-menu',
+    category: 'dev',
+    badge: 'Pro • 自動化',
+    shortTitle: '自訂 Shell 指令',
+    title: '在 Finder 右鍵選單直接執行自訂 Shell 指令稿',
+    excerpt:
+      '把常用的 Git 檢查、打包、清理或建置指令稿設定為 FinderX 自訂指令，在 Finder 中按右鍵一鍵觸發。',
+    readTime: '4 分鐘閱讀',
+    specPill: 'Shell 指令稿',
+    specs: [
+      { label: '方案需求', value: 'FinderX Pro（含 7 天試用）' },
+      { label: '觸發方式', value: 'Finder 右鍵選單直接執行' },
+      { label: '常見情境', value: 'Git、壓縮打包、批次處理、指令稿自動化' },
+      { label: '安全機制', value: 'macOS App Sandbox' },
+    ],
+    steps: [
+      {
+        title: '在 FinderX 設定中加入自訂指令',
+        body: '填寫指令名稱與要執行的 Shell 指令稿內容。',
+      },
+      {
+        title: '在 Finder 中按右鍵一鍵執行',
+        body: '在任何目標檔案夾按右鍵點選你的自訂指令即可執行。',
+      },
+    ],
+    checklist: [
+      '建議先在終端機中測試指令稿，確認無誤。',
+      '支援在 7 天免費 Pro 試用期內完整體驗。',
+    ],
+    faqs: [
+      {
+        q: '自訂指令需要每月訂閱嗎？',
+        a: '不需要。FinderX Pro 採一次性買斷制，並提供 7 天免費試用。',
+      },
+    ],
+  },
+  {
+    slug: 'cut-and-paste-files-mac-finder',
+    category: 'workflow',
+    badge: 'Pro • 檔案流轉',
+    shortTitle: 'Windows 式剪下貼上',
+    title: '在 Mac Finder 中實現像 Windows 一樣的剪下與貼上',
+    excerpt:
+      '不必記 Option+Command+V，在 FinderX 右鍵選單中直接使用直覺的「剪下」和「貼上」移動檔案與檔案夾。',
+    readTime: '3 分鐘閱讀',
+    specPill: '剪下與貼上',
+    specs: [
+      { label: '方案需求', value: 'FinderX Pro（含 7 天試用）' },
+      { label: '支援操作', value: '右鍵「剪下」與「貼上」' },
+      { label: '適用對象', value: '檔案與檔案夾' },
+      { label: '系統需求', value: 'macOS 13.0+' },
+    ],
+    steps: [
+      {
+        title: '按右鍵需要移動的檔案或檔案夾',
+        body: '在 FinderX 右鍵選單中點選「剪下」。',
+      },
+      {
+        title: '進入目標目錄並點選「貼上」',
+        body: '開啟目標檔案夾，按右鍵選擇「貼上」即可完成檔案移動。',
+      },
+    ],
+    checklist: [
+      '非常適合剛從 Windows 切換到 Mac 的使用者。',
+      '支援本機目錄、桌面及外接硬碟。',
+    ],
+    faqs: [
+      {
+        q: '和 macOS 內建的移動方式有什麼不同？',
+        a: 'macOS 原生需要先拷貝再按住 Option 移動，FinderX 直接在右鍵選單提供清楚的「剪下」與「貼上」項目。',
+      },
+    ],
+  },
+  {
+    slug: 'move-copy-create-alias-icloud-finder',
+    category: 'workflow',
+    badge: 'Pro • 快速整理',
+    shortTitle: '移動、拷貝與替身',
+    title: '一鍵移動、拷貝到常用檔案夾或 iCloud Drive 並建立替身',
+    excerpt:
+      '不用在多個 Finder 視窗之間拖曳檔案，按右鍵就能把檔案快速移動、拷貝或建立替身到收藏目錄與 iCloud 雲碟。',
+    readTime: '3 分鐘閱讀',
+    specPill: '移動 / 拷貝 / 替身',
+    specs: [
+      { label: '方案需求', value: 'FinderX Pro（含 7 天試用）' },
+      { label: '支援動作', value: '移動到…、拷貝到…、建立替身到…' },
+      { label: 'iCloud 支援', value: '內建 iCloud Drive 快速入口' },
+      { label: '常用目錄', value: '支援自訂收藏檔案夾' },
+    ],
+    steps: [
+      {
+        title: '在設定中加入常用目標檔案夾',
+        body: '把下載歸檔、工作文件等高頻檔案夾加入收藏清單。',
+      },
+      {
+        title: '按右鍵檔案選擇移動到、拷貝到或建立替身',
+        body: '從子選單中選擇目標位置（含 iCloud Drive），檔案立刻完成處理。',
+      },
+    ],
+    checklist: [
+      '整理下載目錄與桌面檔案效率極高。',
+      '登入 iCloud 後自動顯示 iCloud Drive 選項。',
+    ],
+    faqs: [
+      {
+        q: '可以自訂「移動到」裡的目標檔案夾嗎？',
+        a: '可以，在 FinderX 設定中隨時增刪你的常用目錄。',
+      },
+    ],
+  },
+  {
+    slug: 'copy-file-path-posix-url-mac',
+    category: 'share',
+    badge: 'Pro • 路徑工具',
+    shortTitle: '多格式路徑拷貝',
+    title: '在 Mac Finder 一鍵拷貝 POSIX、URL、HFS 與跳脫路徑',
+    excerpt:
+      '寫指令稿、發文件或設定專案時，按右鍵即可拷貝標準 POSIX 路徑、Shell 跳脫路徑、file:// URL、HFS 路徑或純檔名。',
+    readTime: '3 分鐘閱讀',
+    specPill: '多格式路徑',
+    specs: [
+      { label: '方案需求', value: 'FinderX Pro（含 7 天試用）' },
+      { label: '支援格式', value: 'POSIX/Unix、HFS、URL、跳脫路徑、檔名' },
+      { label: '批次選取', value: '支援多選' },
+      { label: '提示回饋', value: 'HUD 彈窗即時確認' },
+    ],
+    steps: [
+      {
+        title: '按右鍵選取一個或多個檔案/檔案夾',
+        body: '在 Finder 中選取目標項目並開啟右鍵選單。',
+      },
+      {
+        title: '在「拷貝路徑」中選擇需要的格式',
+        body: '依需求選擇標準路徑、跳脫路徑（適合終端機含空格路徑）、URL 或檔名。',
+      },
+    ],
+    checklist: [
+      '終端機貼上含空格路徑時，優先使用「跳脫路徑」。',
+      '拷貝完成後會彈出簡潔的 HUD 提示。',
+    ],
+    faqs: [
+      {
+        q: '支援同時拷貝多個檔案的路徑嗎？',
+        a: '支援，多選檔案後按右鍵拷貝即可。',
+      },
+    ],
+  },
+  {
+    slug: 'share-files-mac-to-phone-qr-code',
+    category: 'share',
+    badge: 'Pro • 區網傳輸',
+    shortTitle: 'QR Code 傳檔到手機',
+    title: '透過區網 QR Code 將 Mac 檔案快速分享到 iPhone 或 Android',
+    excerpt:
+      '在本機 Wi-Fi 啟動臨時 HTTP 檔案伺服器並產生 QR Code，手機掃碼即可下載——零雲端上傳，關閉分享視窗立即自動停止服務。',
+    readTime: '3 分鐘閱讀',
+    specPill: '本機 Wi-Fi 掃碼',
+    specs: [
+      { label: '方案需求', value: 'FinderX Pro（含 7 天試用）' },
+      { label: '傳輸方式', value: '本機區網 HTTP 服務' },
+      { label: '雲端中轉', value: '無（100% 區網直傳）' },
+      { label: '安全機制', value: '關閉視窗立即自動停止服務' },
+    ],
+    steps: [
+      {
+        title: '確保 Mac 與手機連接同一個 Wi-Fi',
+        body: 'iPhone、iPad 或 Android 手機與 Mac 處於同一個區網即可。',
+      },
+      {
+        title: '按右鍵檔案選擇「產生 QR Code 分享」',
+        body: 'FinderX 會立即啟動本機檔案服務並彈出清爽的 QR Code 視窗。',
+      },
+      {
+        title: '手機掃碼下載，用完關窗即停',
+        body: '手機瀏覽器開啟即可下載檔案；關閉 QR Code 視窗後，區網伺服器會立即停止，避免檔案持續暴露。',
+      },
+    ],
+    checklist: [
+      '跨平台相容，Android 手機也能直接掃碼下載。',
+      '掃碼網頁語言與 FinderX App 內所選語言保持一致。',
+      '關閉分享視窗即自動銷毀臨時服務。',
+    ],
+    faqs: [
+      {
+        q: 'Android 手機可以掃碼下載嗎？',
+        a: '可以，任何連接到同一個 Wi-Fi 的手機瀏覽器都能掃碼下載。',
+      },
+      {
+        q: '關閉視窗後別人還能透過連結存取檔案嗎？',
+        a: '不能。關閉分享視窗後，FinderX 會立即停止本機 HTTP 伺服器。',
+      },
+    ],
+  },
+  {
+    slug: 'enable-finderx-extension-macos-settings',
+    category: 'setup',
+    badge: '設定 • 系統設定',
+    shortTitle: '啟用 Finder 擴充功能教學',
+    title: '如何在 macOS 系統設定中啟用 FinderX 並排查右鍵選單未顯示',
+    excerpt:
+      'macOS Ventura / Sonoma / Sequoia 啟用 FinderX Finder 擴充功能的完整步驟，以及右鍵選單未出現時的快速重新整理方法。',
+    readTime: '2 分鐘閱讀',
+    specPill: 'macOS 13.0+',
+    specs: [
+      { label: '設定路徑', value: '系統設定 → 隱私權與安全性 → 擴充功能 → Finder' },
+      { label: '支援系統', value: 'macOS 13 Ventura – macOS 15 Sequoia' },
+      { label: '重新啟動 Finder', value: 'Option + 右鍵 Finder 圖示 → 重新開啟' },
+      { label: '架構支援', value: 'Apple Silicon 與 Intel' },
+    ],
+    steps: [
+      {
+        title: '安裝後先開啟一次 FinderX 主程式',
+        body: '從「應用程式」開啟 FinderX，觸發系統註冊 Finder 擴充功能。',
+      },
+      {
+        title: '前往系統設定勾選 FinderX 擴充功能',
+        body: '開啟「系統設定 → 隱私權與安全性 → 擴充功能 → Finder」，勾選 FinderX。',
+      },
+      {
+        title: '必要時重新啟動 Finder',
+        body: '若選單未立即顯示，按住 Option 鍵以右鍵點按 Dock 中的 Finder 圖示，選擇「重新開啟」即可。',
+      },
+    ],
+    checklist: [
+      '確認 FinderX.app 位於 /Applications 應用程式目錄。',
+      '確認擴充功能清單中已勾選 FinderX。',
+    ],
+    faqs: [
+      {
+        q: '為什麼安裝後需要手動去系統設定勾選？',
+        a: '這是 macOS 的安全機制，所有 Finder Sync 擴充功能都需要使用者手動授權啟用。',
+      },
+    ],
+  },
+  {
+    slug: 'customize-finder-right-click-menu',
+    category: 'setup',
+    badge: '設定 • 選單自訂',
+    shortTitle: '自訂右鍵選單',
+    title: '如何自訂、排序與摺疊 FinderX 右鍵選單項目',
+    excerpt:
+      '把高頻操作放在右鍵第一層選單，把低頻項目摺疊進子選單或隱藏，打造最順手的 Mac Finder 右鍵選單。',
+    readTime: '3 分鐘閱讀',
+    specPill: '自由排版',
+    specs: [
+      { label: '第一層選單', value: '自由排序與置頂' },
+      { label: '子選單摺疊', value: '支援摺疊進 FinderX 子選單' },
+      { label: '依需隱藏', value: '支援單項開關' },
+      { label: '多語言', value: '內建 31 種語言' },
+    ],
+    steps: [
+      {
+        title: '開啟 FinderX 設定中的「選單自訂」',
+        body: '從應用程式或選單列開啟 FinderX 設定介面。',
+      },
+      {
+        title: '拖曳排序或隱藏不需要的項目',
+        body: '將新增檔案、開啟終端機等常用項目留在頂層選單，其餘項目可摺疊或隱藏。',
+      },
+    ],
+    checklist: [
+      '修改會透過 App Groups 即時同步到 Finder 擴充功能。',
+      '支援在設定中獨立切換 App 與選單語言。',
+    ],
+    faqs: [
+      {
+        q: '選單語言可以單獨切換嗎？',
+        a: '可以，FinderX 內建 31 種語言，可在設定中自由切換。',
+      },
+    ],
+  },
+  {
+    slug: 'finderx-vs-context-menu-menuist',
+    category: 'setup',
+    badge: '比較 • 選型',
+    shortTitle: 'FinderX 與同類比較',
+    title: 'FinderX vs Context Menu / Menuist：輕量原生的右鍵工具',
+    excerpt:
+      '比較 FinderX 與常見 Mac 右鍵增強工具：原生 Swift 開發、App Sandbox 沙盒保護、獨家區網掃碼傳檔與一次買斷制。',
+    readTime: '4 分鐘閱讀',
+    specPill: '產品比較',
+    specs: [
+      { label: '技術架構', value: '原生 Swift + Finder Sync 擴充功能' },
+      { label: '安全規範', value: '開啟 Apple App Sandbox' },
+      { label: '特色能力', value: '內建區網 QR Code 分享伺服器' },
+      { label: '定價模式', value: '基礎免費 + 7 天試用 + 一次買斷' },
+    ],
+    steps: [
+      {
+        title: '原生 Swift 撰寫，輕量無臃腫相依性',
+        body: '針對 macOS 13 及以上系統打造，Apple Silicon 與 Intel 均可流暢執行。',
+      },
+      {
+        title: '日常右鍵增強 + 區網掃碼傳檔',
+        body: '涵蓋新增檔案、剪下移動、路徑拷貝、移動替身、一鍵開啟終端機，並自帶關窗即停的區網掃碼傳輸。',
+      },
+      {
+        title: '拒絕訂閱焦慮，一次買斷終身使用',
+        body: '新增檔案與開啟終端機永久免費，新使用者可先享 7 天 Pro 完整試用，滿意再一次性買斷。',
+      },
+    ],
+    checklist: [
+      '上架 Mac App Store，通過 Apple 沙盒安全規範。',
+      '支援 31 種語言本地化。',
+      '一次性買斷，無持續訂閱費用。',
+    ],
+    faqs: [
+      {
+        q: '購買前可以先體驗 Pro 功能嗎？',
+        a: '可以，下載後即可直接享有 7 天全功能 Pro 免費試用。',
+      },
+    ],
+  },
+];
+
+
 export const GUIDE_SLUGS = EN_GUIDES.map((g) => g.slug);
 
 const GUIDES_BY_LOCALE: Partial<Record<LocaleCode, GuideItem[]>> = {
   en: EN_GUIDES,
   'zh-cn': ZH_CN_GUIDES,
+  'zh-tw': ZH_TW_GUIDES,
+  'pt-br': PT_BR_GUIDES,
+  'fr': FR_GUIDES,
+  'de': DE_GUIDES,
+  'es': ES_GUIDES,
+  'ko': KO_GUIDES,
+  'ja': JA_GUIDES,
 };
 
 export function getGuidesForLocale(locale: LocaleCode): GuideItem[] {
