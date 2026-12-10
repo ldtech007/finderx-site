@@ -511,6 +511,56 @@ const EN_GUIDES: GuideItem[] = [
       },
     ],
   },
+  {
+    slug: 'create-env-file-mac-finder',
+    category: 'files',
+    badge: 'Templates • Free',
+    shortTitle: 'Create a .env File',
+    title: 'Create a .env File on Mac Finder: Right-Click, No Terminal',
+    excerpt:
+      'Add a .env custom template once in FinderX Settings, then right-click in any Finder folder to create a .env file exactly where your project needs it — no Terminal, no TextEdit .txt workaround.',
+    readTime: '3 min read',
+    specPill: '.env Template',
+    specs: [
+      { label: 'Feature', value: 'Custom Templates' },
+      { label: 'File Type', value: '.env and any dotfile' },
+      { label: 'Setup', value: 'One-time template' },
+      { label: 'Tier', value: 'Free Forever' },
+    ],
+    steps: [
+      {
+        title: 'Add a .env template in FinderX Settings',
+        body: 'Open FinderX Settings → Custom Templates and add a new template with the extension "env". Give it starter content such as placeholder lines like API_KEY= so every new file starts from a sane shape.',
+      },
+      {
+        title: 'Right-click inside your project folder',
+        body: 'In Finder, open the project folder where the .env file belongs and right-click on empty space. Open the New File submenu and pick your .env template.',
+      },
+      {
+        title: 'Edit the values in your editor',
+        body: 'Double-click the new .env file to open it in your default editor and fill in the real values. The file is created in place, so there is nothing to move or rename afterwards.',
+      },
+    ],
+    checklist: [
+      'FinderX must be enabled in System Settings → Privacy & Security → Extensions → Finder.',
+      'macOS hides dotfiles by default — press Command + Shift + . in Finder to show your new .env file.',
+      'Keep real secrets out of version control: a .env file belongs in your project folder, not in a shared screenshot or commit.',
+    ],
+    faqs: [
+      {
+        q: 'Why can’t I create a .env file in Finder directly?',
+        a: 'Finder has no New File command, and macOS hides files that start with a dot. A FinderX custom template gives you a one-click .env entry in the right-click menu instead.',
+      },
+      {
+        q: 'Can I create other dotfiles like .env.local or .editorconfig?',
+        a: 'Yes. Custom templates accept any file extension, so .env.local, .editorconfig, and other dotfiles work the same way.',
+      },
+      {
+        q: 'I created the .env file but I can’t see it in Finder. Where is it?',
+        a: 'It is in your project folder — macOS just hides dotfiles. Press Command + Shift + . in Finder to reveal hidden files, or open the folder in your editor to see it.',
+      },
+    ],
+  },
 ];
 
 const ZH_CN_GUIDES: GuideItem[] = [
@@ -987,6 +1037,56 @@ const ZH_CN_GUIDES: GuideItem[] = [
       {
         q: '购买前可以先体验 Pro 功能吗？',
         a: '可以，下载后即可直接享受 7 天全功能 Pro 免费试用。',
+      },
+    ],
+  },
+  {
+    slug: 'create-env-file-mac-finder',
+    category: 'files',
+    badge: '模板 • 免费',
+    shortTitle: '新建 .env 文件',
+    title: '在 Mac 访达右键新建 .env 文件：不用打开终端',
+    excerpt:
+      '在 FinderX 设置里添加一次 .env 自定义模板，之后在任意访达文件夹右键即可生成 .env 文件，精确落在项目目录里——不用终端、不用 TextEdit 先存 .txt 再改名。',
+    readTime: '3 分钟阅读',
+    specPill: '.env 模板',
+    specs: [
+      { label: '功能', value: '自定义模板' },
+      { label: '文件类型', value: '.env 及任意点号文件' },
+      { label: '设置', value: '一次添加' },
+      { label: '版本权益', value: '永久免费' },
+    ],
+    steps: [
+      {
+        title: '在 FinderX 设置中添加 .env 模板',
+        body: '打开「FinderX 设置 → 自定义模板」，新增一个模板，扩展名填 env，并预置占位内容（如 API_KEY=），以后每次新建都有统一的初始内容。',
+      },
+      {
+        title: '在项目文件夹中右键点击',
+        body: '在访达中打开 .env 文件所属的项目文件夹，在空白处右键，打开「新建文件」子菜单，选择你的 .env 模板。',
+      },
+      {
+        title: '用编辑器填写真实配置值',
+        body: '双击新建的 .env 文件，用默认编辑器打开并填入真实值。文件直接生成在项目目录中，无需移动或改名。',
+      },
+    ],
+    checklist: [
+      '需先在「系统设置 → 隐私与安全性 → 扩展 → 访达」中启用 FinderX。',
+      'macOS 默认隐藏点号文件——在访达中按 Command + Shift + . 即可显示新建的 .env 文件。',
+      '真实密钥不要提交进版本控制：.env 文件只放在本地项目目录，不要放进截图或公开提交。',
+    ],
+    faqs: [
+      {
+        q: '为什么不能直接在访达里新建 .env 文件？',
+        a: '访达本身没有「新建文件」命令，且 macOS 会隐藏以点号开头的文件。用 FinderX 自定义模板，右键菜单里就有了一键新建 .env 的入口。',
+      },
+      {
+        q: '能新建 .env.local、.editorconfig 这类点号文件吗？',
+        a: '可以。自定义模板支持任意扩展名，.env.local、.editorconfig 等点号文件用法相同。',
+      },
+      {
+        q: '建好了 .env 文件，为什么在访达里看不到？',
+        a: '文件就在项目文件夹里，只是 macOS 默认隐藏点号文件。在访达中按 Command + Shift + . 显示隐藏文件，或在编辑器里打开该目录即可看到。',
       },
     ],
   },
@@ -1468,6 +1568,56 @@ const JA_GUIDES: GuideItem[] = [
       {
         q: '購入前にPro機能を試せますか？',
         a: 'はい。新規インストールには、FinderX Proの全機能が使える7日間の無料トライアルが含まれています。',
+      },
+    ],
+  },
+  {
+    slug: 'create-env-file-mac-finder',
+    category: 'files',
+    badge: 'テンプレート • 無料',
+    shortTitle: '.envファイルを作成',
+    title: 'MacのFinderで.envファイルを作成：右クリックだけ、ターミナル不要',
+    excerpt:
+      'FinderXの設定で.envカスタムテンプレートを一度登録すれば、あとはFinderのどのフォルダでも右クリックで.envファイルを作成できます。ターミナルも、TextEditで.txtとして保存してからリネームする手間も不要です。',
+    readTime: '約3分',
+    specPill: '.envテンプレート',
+    specs: [
+      { label: '機能', value: 'カスタムテンプレート' },
+      { label: 'ファイル種別', value: '.envや任意のドットファイル' },
+      { label: '設定', value: '一度だけ登録' },
+      { label: '料金', value: 'ずっと無料' },
+    ],
+    steps: [
+      {
+        title: 'FinderXの設定で.envテンプレートを追加',
+        body: 'FinderXの設定 → カスタムテンプレートを開き、拡張子に「env」を指定したテンプレートを追加します。API_KEY=のようなプレースホルダーを初期コンテンツに入れておけば、毎回同じ形で作成できます。',
+      },
+      {
+        title: 'プロジェクトフォルダで右クリック',
+        body: 'Finderで.envファイルを置きたいプロジェクトフォルダを開き、空白部分を右クリックします。「新規ファイル」サブメニューから、登録した.envテンプレートを選びます。',
+      },
+      {
+        title: 'エディタで実際の値を入力',
+        body: '作成された.envファイルをダブルクリックして既定のエディタで開き、実際の値を入力します。ファイルはその場に作られるので、移動やリネームは不要です。',
+      },
+    ],
+    checklist: [
+      'システム設定 → プライバシーとセキュリティ → 機能拡張 → Finderで、FinderXを有効にしておく必要があります。',
+      'macOSはドットファイルを既定で隠します。FinderでCommand + Shift + .を押すと、作成した.envファイルが表示されます。',
+      '本物の秘密情報はバージョン管理に入れないこと。.envファイルはローカルのプロジェクトフォルダに置き、スクリーンショットや公開コミットには含めないでください。',
+    ],
+    faqs: [
+      {
+        q: 'Finderで直接.envファイルを作れないのはなぜですか？',
+        a: 'Finderには「新規ファイル」コマンドがなく、macOSはドットで始まるファイルを隠します。FinderXのカスタムテンプレートを使えば、右クリックメニューに.env作成の入口ができます。',
+      },
+      {
+        q: '.env.localや.editorconfigのようなドットファイルも作れますか？',
+        a: 'はい。カスタムテンプレートは任意の拡張子に対応しているので、.env.localや.editorconfigも同じ方法で作成できます。',
+      },
+      {
+        q: '.envファイルを作ったのにFinderに表示されません。どこにありますか？',
+        a: 'プロジェクトフォルダの中にあります。macOSがドットファイルを隠しているだけです。FinderでCommand + Shift + .を押して隠しファイルを表示するか、エディタでフォルダを開いて確認してください。',
       },
     ],
   },
@@ -1953,6 +2103,56 @@ const KO_GUIDES: GuideItem[] = [
       },
     ],
   },
+  {
+    slug: 'create-env-file-mac-finder',
+    category: 'files',
+    badge: '템플릿 • 무료',
+    shortTitle: '.env 파일 만들기',
+    title: 'Mac Finder에서 .env 파일 만들기: 오른쪽 클릭만으로, 터미널 없이',
+    excerpt:
+      'FinderX 설정에서 .env 사용자 지정 템플릿을 한 번만 등록하면, 이후에는 어떤 Finder 폴더에서든 오른쪽 클릭으로 프로젝트 폴더에 바로 .env 파일을 만들 수 있습니다. 터미널도, TextEdit에 .txt로 저장한 뒤 이름을 바꾸는 방법도 필요 없습니다.',
+    readTime: '약 3분',
+    specPill: '.env 템플릿',
+    specs: [
+      { label: '기능', value: '사용자 지정 템플릿' },
+      { label: '파일 형식', value: '.env 및 모든 도트파일' },
+      { label: '설정', value: '한 번만 등록' },
+      { label: '요금', value: '무료' },
+    ],
+    steps: [
+      {
+        title: 'FinderX 설정에서 .env 템플릿 추가',
+        body: 'FinderX 설정 → 사용자 지정 템플릿을 열고 확장자에 "env"를 지정한 템플릿을 추가합니다. API_KEY= 같은 자리 표시자를 초기 내용에 넣어 두면 매번 같은 형태로 만들 수 있습니다.',
+      },
+      {
+        title: '프로젝트 폴더에서 오른쪽 클릭',
+        body: 'Finder에서 .env 파일을 둘 프로젝트 폴더를 열고 빈 공간을 오른쪽 클릭합니다. "새 파일" 하위 메뉴에서 등록한 .env 템플릿을 선택합니다.',
+      },
+      {
+        title: '편집기에서 실제 값 입력',
+        body: '새로 만든 .env 파일을 더블 클릭해 기본 편집기로 열고 실제 값을 입력합니다. 파일이 그 자리에 바로 만들어지므로 이동하거나 이름을 바꿀 필요가 없습니다.',
+      },
+    ],
+    checklist: [
+      '시스템 설정 → 개인정보 보호 및 보안 → 확장 프로그램 → Finder에서 FinderX를 활성화해야 합니다.',
+      'macOS는 도트파일을 기본적으로 숨깁니다. Finder에서 Command + Shift + .를 누르면 만든 .env 파일이 표시됩니다.',
+      '진짜 비밀 값은 버전 관리에 넣지 마세요. .env 파일은 로컬 프로젝트 폴더에만 두고 스크린샷이나 공개 커밋에 포함하지 마세요.',
+    ],
+    faqs: [
+      {
+        q: 'Finder에서 바로 .env 파일을 만들 수 없는 이유는 무엇인가요?',
+        a: 'Finder에는 "새 파일" 명령이 없고, macOS는 점으로 시작하는 파일을 숨깁니다. FinderX 사용자 지정 템플릿을 사용하면 오른쪽 클릭 메뉴에 .env 만들기 항목이 생깁니다.',
+      },
+      {
+        q: '.env.local이나 .editorconfig 같은 도트파일도 만들 수 있나요?',
+        a: '네. 사용자 지정 템플릿은 모든 확장자를 지원하므로 .env.local, .editorconfig도 같은 방법으로 만들 수 있습니다.',
+      },
+      {
+        q: '.env 파일을 만들었는데 Finder에 보이지 않습니다. 어디에 있나요?',
+        a: '프로젝트 폴더 안에 있습니다. macOS가 도트파일을 숨기고 있을 뿐입니다. Finder에서 Command + Shift + .를 눌러 숨긴 파일을 표시하거나 편집기에서 폴더를 열어 확인하세요.',
+      },
+    ],
+  },
 ];
 
 
@@ -2432,6 +2632,56 @@ const ES_GUIDES: GuideItem[] = [
       {
         q: '¿Puedo probar las funciones Pro antes de comprar?',
         a: 'Sí, cada instalación nueva incluye una prueba gratuita completa de 7 días de todas las funciones Pro de FinderX.',
+      },
+    ],
+  },
+  {
+    slug: 'create-env-file-mac-finder',
+    category: 'files',
+    badge: 'Plantillas • Gratis',
+    shortTitle: 'Crear un archivo .env',
+    title: 'Crear un archivo .env en el Finder de Mac: clic derecho, sin Terminal',
+    excerpt:
+      'Añade una plantilla personalizada .env una vez en los ajustes de FinderX y luego crea un archivo .env con un clic derecho en cualquier carpeta del Finder, justo donde lo necesita tu proyecto: sin Terminal y sin el truco de guardar un .txt en TextEdit y renombrarlo.',
+    readTime: '3 min de lectura',
+    specPill: 'Plantilla .env',
+    specs: [
+      { label: 'Función', value: 'Plantillas personalizadas' },
+      { label: 'Tipo de archivo', value: '.env y cualquier archivo oculto' },
+      { label: 'Configuración', value: 'Una sola vez' },
+      { label: 'Plan', value: 'Gratis' },
+    ],
+    steps: [
+      {
+        title: 'Añade una plantilla .env en los ajustes de FinderX',
+        body: 'Abre Ajustes de FinderX → Plantillas personalizadas y añade una plantilla con la extensión "env". Incluye líneas de ejemplo como API_KEY= en el contenido inicial para que cada archivo nuevo nazca con una forma sensata.',
+      },
+      {
+        title: 'Haz clic derecho dentro de tu carpeta de proyecto',
+        body: 'En el Finder, abre la carpeta del proyecto donde debe ir el archivo .env y haz clic derecho en un espacio vacío. Abre el submenú Nuevo archivo y elige tu plantilla .env.',
+      },
+      {
+        title: 'Edita los valores en tu editor',
+        body: 'Haz doble clic en el nuevo archivo .env para abrirlo en tu editor predeterminado y completa los valores reales. El archivo se crea en su sitio, así que no hay nada que mover ni renombrar.',
+      },
+    ],
+    checklist: [
+      'FinderX debe estar activado en Ajustes del Sistema → Privacidad y seguridad → Extensiones → Finder.',
+      'macOS oculta los archivos que empiezan por punto: pulsa Comando + Mayús + . en el Finder para mostrar tu nuevo archivo .env.',
+      'No subas secretos reales al control de versiones: el archivo .env pertenece a tu carpeta de proyecto local, no a una captura de pantalla ni a un commit público.',
+    ],
+    faqs: [
+      {
+        q: '¿Por qué no puedo crear un archivo .env directamente en el Finder?',
+        a: 'El Finder no tiene ningún comando de Nuevo archivo y macOS oculta los archivos que empiezan por un punto. Una plantilla personalizada de FinderX añade la opción de crear .env al menú de clic derecho.',
+      },
+      {
+        q: '¿Puedo crear otros archivos ocultos como .env.local o .editorconfig?',
+        a: 'Sí. Las plantillas personalizadas aceptan cualquier extensión, así que .env.local, .editorconfig y otros archivos ocultos funcionan igual.',
+      },
+      {
+        q: 'Creé el archivo .env pero no lo veo en el Finder. ¿Dónde está?',
+        a: 'Está en tu carpeta de proyecto; macOS solo oculta los archivos que empiezan por punto. Pulsa Comando + Mayús + . en el Finder para mostrar los archivos ocultos, o abre la carpeta en tu editor.',
       },
     ],
   },
@@ -2917,6 +3167,56 @@ const DE_GUIDES: GuideItem[] = [
       },
     ],
   },
+  {
+    slug: 'create-env-file-mac-finder',
+    category: 'files',
+    badge: 'Vorlagen • Kostenlos',
+    shortTitle: '.env-Datei erstellen',
+    title: '.env-Datei im Mac Finder erstellen: Rechtsklick, kein Terminal',
+    excerpt:
+      'Lege einmal eine benutzerdefinierte .env-Vorlage in den FinderX-Einstellungen an und erstelle danach per Rechtsklick in einem beliebigen Finder-Ordner eine .env-Datei genau dort, wo dein Projekt sie braucht — ohne Terminal und ohne den Umweg über eine .txt-Datei in TextEdit.',
+    readTime: '3 Min. Lesezeit',
+    specPill: '.env-Vorlage',
+    specs: [
+      { label: 'Funktion', value: 'Benutzerdefinierte Vorlagen' },
+      { label: 'Dateityp', value: '.env und jede Dotfile' },
+      { label: 'Einrichtung', value: 'Einmalige Vorlage' },
+      { label: 'Tarif', value: 'Kostenlos' },
+    ],
+    steps: [
+      {
+        title: '.env-Vorlage in den FinderX-Einstellungen anlegen',
+        body: 'Öffne FinderX-Einstellungen → Benutzerdefinierte Vorlagen und lege eine neue Vorlage mit der Erweiterung „env“ an. Lege als Startinhalt Platzhalter wie API_KEY= an, damit jede neue Datei gleich sinnvoll vorbefüllt ist.',
+      },
+      {
+        title: 'Rechtsklick im Projektordner',
+        body: 'Öffne im Finder den Projektordner, in den die .env-Datei gehört, und klicke mit der rechten Maustaste auf eine leere Stelle. Öffne das Untermenü „Neue Datei“ und wähle deine .env-Vorlage.',
+      },
+      {
+        title: 'Werte im Editor eintragen',
+        body: 'Doppelklicke die neue .env-Datei, um sie im Standardeditor zu öffnen, und trage die echten Werte ein. Die Datei entsteht direkt am richtigen Ort — Verschieben oder Umbenennen ist nicht nötig.',
+      },
+    ],
+    checklist: [
+      'FinderX muss unter Systemeinstellungen → Datenschutz & Sicherheit → Erweiterungen → Finder aktiviert sein.',
+      'macOS blendet Dotfiles standardmäßig aus — drücke Befehlstaste + Umschalt + . im Finder, um deine neue .env-Datei einzublenden.',
+      'Echte Geheimnisse gehören nicht in die Versionsverwaltung: Die .env-Datei bleibt im lokalen Projektordner und gehört weder in Screenshots noch in öffentliche Commits.',
+    ],
+    faqs: [
+      {
+        q: 'Warum kann ich im Finder keine .env-Datei direkt erstellen?',
+        a: 'Der Finder hat keinen Befehl „Neue Datei“, und macOS blendet Dateien aus, die mit einem Punkt beginnen. Eine benutzerdefinierte FinderX-Vorlage legt einen .env-Eintrag direkt ins Rechtsklickmenü.',
+      },
+      {
+        q: 'Kann ich auch andere Dotfiles wie .env.local oder .editorconfig erstellen?',
+        a: 'Ja. Benutzerdefinierte Vorlagen akzeptieren jede Dateiendung, also funktionieren auch .env.local, .editorconfig und andere Dotfiles auf dieselbe Weise.',
+      },
+      {
+        q: 'Ich habe die .env-Datei erstellt, sehe sie aber nicht im Finder. Wo ist sie?',
+        a: 'Sie liegt in deinem Projektordner — macOS blendet Dotfiles nur aus. Drücke Befehlstaste + Umschalt + . im Finder, um versteckte Dateien einzublenden, oder öffne den Ordner in deinem Editor.',
+      },
+    ],
+  },
 ];
 
 
@@ -3396,6 +3696,56 @@ const FR_GUIDES: GuideItem[] = [
       {
         q: 'Puis-je essayer les fonctions Pro avant d’acheter ?',
         a: 'Oui, chaque nouvelle installation inclut un essai gratuit complet de 7 jours de toutes les fonctions Pro de FinderX.',
+      },
+    ],
+  },
+  {
+    slug: 'create-env-file-mac-finder',
+    category: 'files',
+    badge: 'Modèles • Gratuit',
+    shortTitle: 'Créer un fichier .env',
+    title: 'Créer un fichier .env dans le Finder Mac : clic droit, sans Terminal',
+    excerpt:
+      'Ajoutez une fois un modèle personnalisé .env dans les réglages de FinderX, puis créez un fichier .env par clic droit dans n’importe quel dossier du Finder, exactement là où votre projet en a besoin — sans Terminal et sans l’astuce du fichier .txt enregistré dans TextEdit puis renommé.',
+    readTime: '3 min de lecture',
+    specPill: 'Modèle .env',
+    specs: [
+      { label: 'Fonction', value: 'Modèles personnalisés' },
+      { label: 'Type de fichier', value: '.env et tout fichier caché' },
+      { label: 'Configuration', value: 'Modèle unique' },
+      { label: 'Formule', value: 'Gratuit' },
+    ],
+    steps: [
+      {
+        title: 'Ajouter un modèle .env dans les réglages de FinderX',
+        body: 'Ouvrez Réglages de FinderX → Modèles personnalisés et ajoutez un modèle avec l’extension « env ». Mettez des lignes d’exemple comme API_KEY= dans le contenu initial pour que chaque nouveau fichier parte d’une base propre.',
+      },
+      {
+        title: 'Clic droit dans votre dossier de projet',
+        body: 'Dans le Finder, ouvrez le dossier du projet où le fichier .env doit aller et faites un clic droit sur un espace vide. Ouvrez le sous-menu Nouveau fichier et choisissez votre modèle .env.',
+      },
+      {
+        title: 'Modifier les valeurs dans votre éditeur',
+        body: 'Double-cliquez sur le nouveau fichier .env pour l’ouvrir dans votre éditeur par défaut et renseignez les vraies valeurs. Le fichier est créé sur place, rien à déplacer ni à renommer.',
+      },
+    ],
+    checklist: [
+      'FinderX doit être activé dans Réglages Système → Confidentialité et sécurité → Extensions → Finder.',
+      'macOS masque par défaut les fichiers commençant par un point : appuyez sur Commande + Maj + . dans le Finder pour afficher votre nouveau fichier .env.',
+      'Ne versez pas vos vrais secrets dans le contrôle de version : le fichier .env reste dans votre dossier de projet local, pas dans une capture d’écran ni dans un commit public.',
+    ],
+    faqs: [
+      {
+        q: 'Pourquoi ne puis-je pas créer un fichier .env directement dans le Finder ?',
+        a: 'Le Finder n’a pas de commande Nouveau fichier et macOS masque les fichiers qui commencent par un point. Un modèle personnalisé FinderX ajoute une entrée .env directement dans le menu contextuel.',
+      },
+      {
+        q: 'Puis-je créer d’autres fichiers cachés comme .env.local ou .editorconfig ?',
+        a: 'Oui. Les modèles personnalisés acceptent n’importe quelle extension, donc .env.local, .editorconfig et autres fichiers cachés fonctionnent de la même façon.',
+      },
+      {
+        q: 'J’ai créé le fichier .env mais je ne le vois pas dans le Finder. Où est-il ?',
+        a: 'Il est dans votre dossier de projet — macOS masque simplement les fichiers cachés. Appuyez sur Commande + Maj + . dans le Finder pour afficher les fichiers masqués, ou ouvrez le dossier dans votre éditeur.',
       },
     ],
   },
@@ -3881,6 +4231,56 @@ const PT_BR_GUIDES: GuideItem[] = [
       },
     ],
   },
+  {
+    slug: 'create-env-file-mac-finder',
+    category: 'files',
+    badge: 'Modelos • Grátis',
+    shortTitle: 'Criar um arquivo .env',
+    title: 'Criar um arquivo .env no Finder do Mac: clique direito, sem Terminal',
+    excerpt:
+      'Adicione um modelo personalizado .env uma vez nos ajustes do FinderX e depois crie um arquivo .env com um clique direito em qualquer pasta do Finder, exatamente onde o seu projeto precisa — sem Terminal e sem o truque de salvar um .txt no TextEdit e renomear.',
+    readTime: '3 min de leitura',
+    specPill: 'Modelo .env',
+    specs: [
+      { label: 'Recurso', value: 'Modelos personalizados' },
+      { label: 'Tipo de arquivo', value: '.env e qualquer dotfile' },
+      { label: 'Configuração', value: 'Modelo único' },
+      { label: 'Plano', value: 'Grátis' },
+    ],
+    steps: [
+      {
+        title: 'Adicione um modelo .env nos ajustes do FinderX',
+        body: 'Abra Ajustes do FinderX → Modelos personalizados e adicione um modelo com a extensão "env". Inclua linhas de exemplo como API_KEY= no conteúdo inicial para que cada arquivo novo já nasça com uma forma sensata.',
+      },
+      {
+        title: 'Clique com o botão direito dentro da pasta do projeto',
+        body: 'No Finder, abra a pasta do projeto onde o arquivo .env deve ficar e clique com o botão direito em um espaço vazio. Abra o submenu Novo arquivo e escolha o seu modelo .env.',
+      },
+      {
+        title: 'Edite os valores no seu editor',
+        body: 'Clique duas vezes no novo arquivo .env para abri-lo no editor padrão e preencha os valores reais. O arquivo é criado no lugar certo, então não há nada para mover ou renomear.',
+      },
+    ],
+    checklist: [
+      'O FinderX precisa estar ativado em Ajustes do Sistema → Privacidade e Segurança → Extensões → Finder.',
+      'O macOS oculta dotfiles por padrão — pressione Command + Shift + . no Finder para mostrar o seu novo arquivo .env.',
+      'Não envie segredos reais para o controle de versão: o arquivo .env fica na pasta local do projeto, não em capturas de tela nem em commits públicos.',
+    ],
+    faqs: [
+      {
+        q: 'Por que não consigo criar um arquivo .env direto no Finder?',
+        a: 'O Finder não tem um comando Novo arquivo, e o macOS oculta arquivos que começam com ponto. Um modelo personalizado do FinderX adiciona a opção de criar .env direto no menu de clique direito.',
+      },
+      {
+        q: 'Posso criar outros dotfiles como .env.local ou .editorconfig?',
+        a: 'Sim. Os modelos personalizados aceitam qualquer extensão, então .env.local, .editorconfig e outros dotfiles funcionam da mesma forma.',
+      },
+      {
+        q: 'Criei o arquivo .env, mas não o vejo no Finder. Onde ele está?',
+        a: 'Ele está na sua pasta de projeto — o macOS apenas oculta os dotfiles. Pressione Command + Shift + . no Finder para revelar os arquivos ocultos, ou abra a pasta no seu editor.',
+      },
+    ],
+  },
 ];
 
 
@@ -4358,6 +4758,56 @@ const ZH_TW_GUIDES: GuideItem[] = [
       {
         q: '購買前可以先體驗 Pro 功能嗎？',
         a: '可以，下載後即可直接享有 7 天全功能 Pro 免費試用。',
+      },
+    ],
+  },
+  {
+    slug: 'create-env-file-mac-finder',
+    category: 'files',
+    badge: '範本 • 免費',
+    shortTitle: '新增 .env 檔案',
+    title: '在 Mac Finder 右鍵新增 .env 檔案：不用開終端機',
+    excerpt:
+      '在 FinderX 設定裡加入一次 .env 自訂範本，之後在任何 Finder 資料夾按右鍵，就能在專案目錄裡直接產生 .env 檔案——不用終端機，也不用先用 TextEdit 存成 .txt 再改名。',
+    readTime: '3 分鐘閱讀',
+    specPill: '.env 範本',
+    specs: [
+      { label: '功能', value: '自訂範本' },
+      { label: '檔案類型', value: '.env 及任意點號檔案' },
+      { label: '設定', value: '一次加入' },
+      { label: '版本權益', value: '免費' },
+    ],
+    steps: [
+      {
+        title: '在 FinderX 設定中加入 .env 範本',
+        body: '開啟「FinderX 設定 → 自訂範本」，新增一個範本，副檔名填 env，並預先填入佔位內容（例如 API_KEY=），之後每次新增都有統一的初始內容。',
+      },
+      {
+        title: '在專案資料夾中按右鍵',
+        body: '在 Finder 中開啟 .env 檔案所屬的專案資料夾，在空白處按右鍵，開啟「新增檔案」子選單，選擇你的 .env 範本。',
+      },
+      {
+        title: '用編輯器填寫真實設定值',
+        body: '雙擊新增的 .env 檔案，用預設編輯器開啟並填入真實值。檔案直接產生在專案目錄中，不需要移動或改名。',
+      },
+    ],
+    checklist: [
+      '需先在「系統設定 → 隱私與安全性 → 擴充功能 → Finder」中啟用 FinderX。',
+      'macOS 預設會隱藏點號檔案——在 Finder 中按 Command + Shift + . 即可顯示新增的 .env 檔案。',
+      '真實金鑰不要提交進版本控制：.env 檔案只放在本機專案目錄，不要放進截圖或公開提交。',
+    ],
+    faqs: [
+      {
+        q: '為什麼不能直接在 Finder 裡新增 .env 檔案？',
+        a: 'Finder 本身沒有「新增檔案」指令，且 macOS 會隱藏以點號開頭的檔案。用 FinderX 自訂範本，右鍵選單裡就有一鍵新增 .env 的入口。',
+      },
+      {
+        q: '可以新增 .env.local、.editorconfig 這類點號檔案嗎？',
+        a: '可以。自訂範本支援任意副檔名，.env.local、.editorconfig 等點號檔案用法相同。',
+      },
+      {
+        q: '建好了 .env 檔案，為什麼在 Finder 裡看不到？',
+        a: '檔案就在專案資料夾裡，只是 macOS 預設隱藏點號檔案。在 Finder 中按 Command + Shift + . 顯示隱藏檔案，或在編輯器裡開啟該目錄即可看到。',
       },
     ],
   },
