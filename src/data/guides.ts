@@ -516,9 +516,9 @@ const EN_GUIDES: GuideItem[] = [
     category: 'files',
     badge: 'Templates • Free',
     shortTitle: 'Create a .env File',
-    title: 'Create a .env File on Mac Finder: Right-Click, No Terminal',
+    title: 'Create a .env File in Mac Finder, No Terminal',
     excerpt:
-      'Add a .env custom template once in FinderX Settings, then right-click in any Finder folder to create a .env file exactly where your project needs it — no Terminal, no TextEdit .txt workaround.',
+      'Add a .env template once in FinderX, then right-click in any Finder folder to create the file where your project needs it — no Terminal needed.',
     readTime: '3 min read',
     specPill: '.env Template',
     specs: [
@@ -2640,9 +2640,9 @@ const ES_GUIDES: GuideItem[] = [
     category: 'files',
     badge: 'Plantillas • Gratis',
     shortTitle: 'Crear un archivo .env',
-    title: 'Crear un archivo .env en el Finder de Mac: clic derecho, sin Terminal',
+    title: 'Crea un archivo .env en Finder sin Terminal',
     excerpt:
-      'Añade una plantilla personalizada .env una vez en los ajustes de FinderX y luego crea un archivo .env con un clic derecho en cualquier carpeta del Finder, justo donde lo necesita tu proyecto: sin Terminal y sin el truco de guardar un .txt en TextEdit y renombrarlo.',
+      'Añade una plantilla .env en FinderX y crea el archivo con clic derecho en la carpeta de tu proyecto en Finder, sin Terminal ni trucos con TextEdit.',
     readTime: '3 min de lectura',
     specPill: 'Plantilla .env',
     specs: [
@@ -3172,9 +3172,9 @@ const DE_GUIDES: GuideItem[] = [
     category: 'files',
     badge: 'Vorlagen • Kostenlos',
     shortTitle: '.env-Datei erstellen',
-    title: '.env-Datei im Mac Finder erstellen: Rechtsklick, kein Terminal',
+    title: '.env-Datei im Mac Finder ohne Terminal erstellen',
     excerpt:
-      'Lege einmal eine benutzerdefinierte .env-Vorlage in den FinderX-Einstellungen an und erstelle danach per Rechtsklick in einem beliebigen Finder-Ordner eine .env-Datei genau dort, wo dein Projekt sie braucht — ohne Terminal und ohne den Umweg über eine .txt-Datei in TextEdit.',
+      'Lege einmal eine .env-Vorlage in FinderX an und erstelle die Datei dann per Rechtsklick im Finder-Ordner deines Projekts — ganz ohne Terminal.',
     readTime: '3 Min. Lesezeit',
     specPill: '.env-Vorlage',
     specs: [
@@ -3704,9 +3704,9 @@ const FR_GUIDES: GuideItem[] = [
     category: 'files',
     badge: 'Modèles • Gratuit',
     shortTitle: 'Créer un fichier .env',
-    title: 'Créer un fichier .env dans le Finder Mac : clic droit, sans Terminal',
+    title: 'Créer un fichier .env dans Finder sans Terminal',
     excerpt:
-      'Ajoutez une fois un modèle personnalisé .env dans les réglages de FinderX, puis créez un fichier .env par clic droit dans n’importe quel dossier du Finder, exactement là où votre projet en a besoin — sans Terminal et sans l’astuce du fichier .txt enregistré dans TextEdit puis renommé.',
+      'Ajoutez un modèle .env dans FinderX, puis créez le fichier par clic droit dans le dossier de votre projet — sans Terminal ni astuce TextEdit.',
     readTime: '3 min de lecture',
     specPill: 'Modèle .env',
     specs: [
@@ -4236,9 +4236,9 @@ const PT_BR_GUIDES: GuideItem[] = [
     category: 'files',
     badge: 'Modelos • Grátis',
     shortTitle: 'Criar um arquivo .env',
-    title: 'Criar um arquivo .env no Finder do Mac: clique direito, sem Terminal',
+    title: 'Crie um arquivo .env no Finder sem Terminal',
     excerpt:
-      'Adicione um modelo personalizado .env uma vez nos ajustes do FinderX e depois crie um arquivo .env com um clique direito em qualquer pasta do Finder, exatamente onde o seu projeto precisa — sem Terminal e sem o truque de salvar um .txt no TextEdit e renomear.',
+      'Adicione um modelo .env no FinderX e crie o arquivo com clique direito na pasta do seu projeto no Finder, sem Terminal nem truque com o TextEdit.',
     readTime: '3 min de leitura',
     specPill: 'Modelo .env',
     specs: [
