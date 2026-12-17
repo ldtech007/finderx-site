@@ -561,6 +561,60 @@ const EN_GUIDES: GuideItem[] = [
       },
     ],
   },
+  {
+    slug: 'transfer-files-mac-to-android',
+    category: 'share',
+    badge: 'Pro • Local Wi-Fi',
+    shortTitle: 'Mac to Android Transfer',
+    title: 'Transfer Files from Mac to Android Without a Cable',
+    excerpt:
+      'AirDrop only works between Apple devices, so sending a file from a Mac to an Android phone usually means emailing it to yourself. With FinderX, right-click the file, scan the QR code with your Android camera, and download it over your local Wi-Fi — no cable, no cloud upload, no app to install on the phone.',
+    readTime: '3 min read',
+    specPill: 'QR Code Download',
+    specs: [
+      { label: 'Tier', value: 'FinderX Pro (7-Day Trial)' },
+      { label: 'Transport', value: 'Local Wi-Fi HTTP Server' },
+      { label: 'Android App Needed', value: 'None — camera + browser' },
+      { label: 'Cloud Upload', value: 'None (100% Local)' },
+    ],
+    steps: [
+      {
+        title: 'Put the Mac and the Android phone on the same Wi-Fi',
+        body: 'Connect both devices to the same local Wi-Fi network. The file travels directly between them on that network, so they need to be able to reach each other.',
+      },
+      {
+        title: 'Right-click the file and choose Share as QR Code',
+        body: 'In Finder, right-click the file you want to send and select the FinderX QR share action. FinderX starts a local HTTP server and shows a QR code window.',
+      },
+      {
+        title: 'Scan the QR code with your Android camera',
+        body: 'Point the Android camera at the QR code and tap the link that appears. The download page opens in the phone browser — tap to download the file.',
+      },
+      {
+        title: 'Close the QR window when the download finishes',
+        body: 'Closing the QR window stops the local server immediately, so the file is no longer reachable on your network.',
+      },
+    ],
+    checklist: [
+      'No Android app, account, or pairing step is needed — just the camera and a browser.',
+      'Nothing is uploaded to a cloud service; the transfer stays on your local Wi-Fi.',
+      'If the download page does not load, double-check that both devices are on the same network — guest and office Wi-Fi sometimes keep devices from seeing each other.',
+    ],
+    faqs: [
+      {
+        q: 'Why can’t I just use AirDrop to send files to Android?',
+        a: 'AirDrop only works between Apple devices. For a Mac-to-Android transfer you need another route, such as the FinderX QR code download over local Wi-Fi.',
+      },
+      {
+        q: 'Do I need to install anything on the Android phone?',
+        a: 'No. Any Android phone with a camera and a web browser can scan the QR code and download the file.',
+      },
+      {
+        q: 'Is my file uploaded to the internet during the transfer?',
+        a: 'No. FinderX serves the file from a local HTTP server on your own Wi-Fi network, and the server stops as soon as you close the QR window.',
+      },
+    ],
+  },
 ];
 
 const ZH_CN_GUIDES: GuideItem[] = [
@@ -1087,6 +1141,60 @@ const ZH_CN_GUIDES: GuideItem[] = [
       {
         q: '建好了 .env 文件，为什么在访达里看不到？',
         a: '文件就在项目文件夹里，只是 macOS 默认隐藏点号文件。在访达中按 Command + Shift + . 显示隐藏文件，或在编辑器里打开该目录即可看到。',
+      },
+    ],
+  },
+  {
+    slug: 'transfer-files-mac-to-android',
+    category: 'share',
+    badge: 'Pro • 局域网 Wi-Fi',
+    shortTitle: 'Mac 传文件到安卓',
+    title: 'Mac 传文件到安卓手机：不用数据线，扫码下载',
+    excerpt:
+      '隔空投送只能在苹果设备之间用，Mac 给安卓手机传文件往往只能靠微信文件传输助手或发邮件。用 FinderX 在访达里右键文件，安卓手机扫一下二维码，就能通过局域网 Wi-Fi 直接下载——不用数据线、不上传云端、手机不用装任何 App。',
+    readTime: '3 分钟阅读',
+    specPill: '二维码下载',
+    specs: [
+      { label: '版本权益', value: 'FinderX Pro（7 天试用）' },
+      { label: '传输方式', value: '局域网 HTTP 服务' },
+      { label: '安卓端需装 App', value: '不需要——相机+浏览器' },
+      { label: '云端上传', value: '无（全程本地）' },
+    ],
+    steps: [
+      {
+        title: 'Mac 和安卓手机连同一个 Wi-Fi',
+        body: '让两台设备连到同一个局域网 Wi-Fi。文件是在这个网络里直传的，两台设备需要能互相访问。',
+      },
+      {
+        title: '右键文件，选择二维码分享',
+        body: '在访达中右键要发送的文件，选择 FinderX 的二维码分享。FinderX 会启动一个本地 HTTP 服务并弹出二维码窗口。',
+      },
+      {
+        title: '用安卓手机相机扫码',
+        body: '打开安卓手机相机对准二维码，点出现的链接，浏览器会打开下载页面，点击即可下载文件。',
+      },
+      {
+        title: '下载完成后关闭二维码窗口',
+        body: '关闭二维码窗口会立即停止本地服务，文件在局域网里就不再可访问。',
+      },
+    ],
+    checklist: [
+      '安卓端不用装 App、不用注册账号、不用配对——相机加浏览器就够了。',
+      '文件不会上传到任何云服务，传输全程留在你的局域网里。',
+      '如果下载页面打不开，先确认两台设备连的是同一个网络——访客 Wi-Fi 和公司网络有时会隔离设备、互相看不见。',
+    ],
+    faqs: [
+      {
+        q: '为什么不能用隔空投送给安卓手机传文件？',
+        a: '隔空投送只能在苹果设备之间使用。Mac 传安卓需要别的办法，比如 FinderX 的局域网二维码下载。',
+      },
+      {
+        q: '安卓手机上需要安装什么吗？',
+        a: '不需要。任何带相机和浏览器的安卓手机都能扫码下载文件。',
+      },
+      {
+        q: '传输过程中文件会上传到互联网吗？',
+        a: '不会。FinderX 是在你自己的 Wi-Fi 网络里用本地 HTTP 服务提供文件，关闭二维码窗口后服务立即停止。',
       },
     ],
   },
@@ -1618,6 +1726,60 @@ const JA_GUIDES: GuideItem[] = [
       {
         q: '.envファイルを作ったのにFinderに表示されません。どこにありますか？',
         a: 'プロジェクトフォルダの中にあります。macOSがドットファイルを隠しているだけです。FinderでCommand + Shift + .を押して隠しファイルを表示するか、エディタでフォルダを開いて確認してください。',
+      },
+    ],
+  },
+  {
+    slug: 'transfer-files-mac-to-android',
+    category: 'share',
+    badge: 'Pro • ローカルWi-Fi',
+    shortTitle: 'MacからAndroidへ転送',
+    title: 'MacからAndroidへファイル転送：ケーブル不要、QRコードでダウンロード',
+    excerpt:
+      'AirDropはAppleデバイス同士でしか使えないため、MacからAndroidスマホへファイルを送るには自分宛てにメールするのが定番でした。FinderXなら、ファイルを右クリックしてAndroidのカメラでQRコードを読み取るだけ。ローカルWi-Fi経由でダウンロードでき、ケーブルもクラウドへのアップロードも、スマホへのアプリインストールも不要です。',
+    readTime: '約3分',
+    specPill: 'QRコードダウンロード',
+    specs: [
+      { label: '料金プラン', value: 'FinderX Pro（7日間トライアル）' },
+      { label: '転送方式', value: 'ローカルWi-FiのHTTPサーバー' },
+      { label: 'Android側のアプリ', value: '不要 — カメラとブラウザだけ' },
+      { label: 'クラウドへのアップロード', value: 'なし（完全ローカル）' },
+    ],
+    steps: [
+      {
+        title: 'MacとAndroidスマホを同じWi-Fiにつなぐ',
+        body: '両方のデバイスを同じローカルWi-Fiネットワークに接続します。ファイルはそのネットワーク内で直接転送されるため、互いに到達できる必要があります。',
+      },
+      {
+        title: 'ファイルを右クリックしてQRコード共有を選ぶ',
+        body: 'Finderで送りたいファイルを右クリックし、FinderXのQRコード共有を選びます。FinderXがローカルHTTPサーバーを起動し、QRコードのウィンドウを表示します。',
+      },
+      {
+        title: 'AndroidのカメラでQRコードを読み取る',
+        body: 'AndroidのカメラをQRコードに向けて、表示されたリンクをタップします。スマホのブラウザでダウンロードページが開くので、タップしてファイルをダウンロードします。',
+      },
+      {
+        title: 'ダウンロードが終わったらQRウィンドウを閉じる',
+        body: 'QRウィンドウを閉じるとローカルサーバーはすぐに停止し、ファイルはネットワークから到達できなくなります。',
+      },
+    ],
+    checklist: [
+      'Android側にアプリもアカウントもペアリングも不要です。カメラとブラウザだけで済みます。',
+      'クラウドサービスへのアップロードは一切ありません。転送はローカルWi-Fiの中で完結します。',
+      'ダウンロードページが開かない場合は、両方のデバイスが同じネットワークにつながっているか確認してください。ゲスト用やオフィスのWi-Fiではデバイス同士が見えないことがあります。',
+    ],
+    faqs: [
+      {
+        q: 'Androidへの送信にAirDropが使えないのはなぜですか？',
+        a: 'AirDropはAppleデバイス同士専用です。MacからAndroidへ送るには、FinderXのローカルWi-Fi経由QRコードダウンロードのような別の方法が必要です。',
+      },
+      {
+        q: 'Androidスマホに何かインストールする必要がありますか？',
+        a: 'いいえ。カメラとWebブラウザがあるAndroidスマホなら、QRコードを読み取ってファイルをダウンロードできます。',
+      },
+      {
+        q: '転送中にファイルがインターネットへアップロードされますか？',
+        a: 'されません。FinderXは自宅のWi-Fiネットワーク内のローカルHTTPサーバーからファイルを提供し、QRウィンドウを閉じるとすぐにサーバーが停止します。',
       },
     ],
   },
@@ -2153,6 +2315,60 @@ const KO_GUIDES: GuideItem[] = [
       },
     ],
   },
+  {
+    slug: 'transfer-files-mac-to-android',
+    category: 'share',
+    badge: 'Pro • 로컬 Wi-Fi',
+    shortTitle: 'Mac에서 Android로 전송',
+    title: 'Mac에서 Android로 파일 전송: 케이블 없이 QR 코드 다운로드',
+    excerpt:
+      'AirDrop은 Apple 기기끼리만 되기 때문에 Mac에서 Android 휴대폰으로 파일을 보내려면 보통 자기 자신에게 메일을 보내야 합니다. FinderX에서는 파일을 우클릭하고 Android 카메라로 QR 코드를 스캔하면 로컬 Wi-Fi로 바로 다운로드됩니다. 케이블도, 클라우드 업로드도, 휴대폰에 설치할 앱도 필요 없습니다.',
+    readTime: '3분 읽기',
+    specPill: 'QR 코드 다운로드',
+    specs: [
+      { label: '요금제', value: 'FinderX Pro (7일 체험)' },
+      { label: '전송 방식', value: '로컬 Wi-Fi HTTP 서버' },
+      { label: 'Android 앱 필요 여부', value: '불필요 — 카메라 + 브라우저' },
+      { label: '클라우드 업로드', value: '없음 (100% 로컬)' },
+    ],
+    steps: [
+      {
+        title: 'Mac과 Android 휴대폰을 같은 Wi-Fi에 연결',
+        body: '두 기기를 같은 로컬 Wi-Fi 네트워크에 연결하세요. 파일이 그 네트워크 안에서 직접 전송되므로 서로 접근할 수 있어야 합니다.',
+      },
+      {
+        title: '파일을 우클릭하고 QR 코드 공유 선택',
+        body: 'Finder에서 보낼 파일을 우클릭하고 FinderX QR 코드 공유를 선택하세요. FinderX가 로컬 HTTP 서버를 시작하고 QR 코드 창을 표시합니다.',
+      },
+      {
+        title: 'Android 카메라로 QR 코드 스캔',
+        body: 'Android 카메라를 QR 코드에 대고 나타나는 링크를 탭하세요. 휴대폰 브라우저에 다운로드 페이지가 열리면 탭해서 파일을 다운로드합니다.',
+      },
+      {
+        title: '다운로드가 끝나면 QR 창 닫기',
+        body: 'QR 창을 닫으면 로컬 서버가 즉시 중지되어 네트워크에서 파일에 더 이상 접근할 수 없습니다.',
+      },
+    ],
+    checklist: [
+      'Android 쪽에 앱, 계정, 페어링이 전혀 필요 없습니다. 카메라와 브라우저면 충분합니다.',
+      '클라우드 서비스로 업로드되는 것은 없습니다. 전송은 로컬 Wi-Fi 안에서 끝납니다.',
+      '다운로드 페이지가 열리지 않으면 두 기기가 같은 네트워크에 있는지 확인하세요. 게스트나 사무실 Wi-Fi는 기기끼리 서로 보이지 않게 막는 경우가 있습니다.',
+    ],
+    faqs: [
+      {
+        q: 'Android로 파일을 보낼 때 AirDrop을 쓸 수 없는 이유는 무엇인가요?',
+        a: 'AirDrop은 Apple 기기끼리만 작동합니다. Mac에서 Android로 보내려면 FinderX의 로컬 Wi-Fi QR 코드 다운로드 같은 다른 방법이 필요합니다.',
+      },
+      {
+        q: 'Android 휴대폰에 무언가를 설치해야 하나요?',
+        a: '아니요. 카메라와 웹 브라우저가 있는 Android 휴대폰이면 QR 코드를 스캔해 파일을 다운로드할 수 있습니다.',
+      },
+      {
+        q: '전송 중에 파일이 인터넷으로 업로드되나요?',
+        a: '아니요. FinderX는 집 Wi-Fi 네트워크 안의 로컬 HTTP 서버로 파일을 제공하며, QR 창을 닫으면 서버가 즉시 중지됩니다.',
+      },
+    ],
+  },
 ];
 
 
@@ -2682,6 +2898,60 @@ const ES_GUIDES: GuideItem[] = [
       {
         q: 'Creé el archivo .env pero no lo veo en el Finder. ¿Dónde está?',
         a: 'Está en tu carpeta de proyecto; macOS solo oculta los archivos que empiezan por punto. Pulsa Comando + Mayús + . en el Finder para mostrar los archivos ocultos, o abre la carpeta en tu editor.',
+      },
+    ],
+  },
+  {
+    slug: 'transfer-files-mac-to-android',
+    category: 'share',
+    badge: 'Pro • Wi-Fi local',
+    shortTitle: 'De Mac a Android',
+    title: 'Pasar archivos de Mac a Android sin cable',
+    excerpt:
+      'AirDrop solo funciona entre dispositivos Apple, así que enviar un archivo de un Mac a un Android suele acabar en un correo a ti mismo. Con FinderX, haz clic derecho en el archivo, escanea el código QR con la cámara del Android y descárgalo por tu Wi-Fi local: sin cable, sin subir nada a la nube y sin instalar ninguna app en el teléfono.',
+    readTime: '3 min de lectura',
+    specPill: 'Descarga con QR',
+    specs: [
+      { label: 'Plan', value: 'FinderX Pro (prueba de 7 días)' },
+      { label: 'Transporte', value: 'Servidor HTTP en Wi-Fi local' },
+      { label: 'App en Android', value: 'Ninguna: cámara + navegador' },
+      { label: 'Subida a la nube', value: 'Ninguna (100 % local)' },
+    ],
+    steps: [
+      {
+        title: 'Conecta el Mac y el Android a la misma Wi-Fi',
+        body: 'Conecta ambos dispositivos a la misma red Wi-Fi local. El archivo viaja directamente entre ellos por esa red, así que deben poder verse.',
+      },
+      {
+        title: 'Clic derecho en el archivo y elige compartir con QR',
+        body: 'En Finder, haz clic derecho en el archivo que quieres enviar y elige la acción de compartir con código QR de FinderX. FinderX inicia un servidor HTTP local y muestra la ventana con el QR.',
+      },
+      {
+        title: 'Escanea el código QR con la cámara del Android',
+        body: 'Apunta la cámara del Android al código QR y toca el enlace que aparece. La página de descarga se abre en el navegador del teléfono; toca para descargar el archivo.',
+      },
+      {
+        title: 'Cierra la ventana del QR al terminar la descarga',
+        body: 'Al cerrar la ventana del QR, el servidor local se detiene al instante y el archivo deja de estar accesible en tu red.',
+      },
+    ],
+    checklist: [
+      'En Android no hace falta app, cuenta ni emparejamiento: solo la cámara y un navegador.',
+      'No se sube nada a ningún servicio en la nube; la transferencia se queda en tu Wi-Fi local.',
+      'Si la página de descarga no carga, comprueba que ambos dispositivos estén en la misma red: las Wi-Fi de invitados o de oficina a veces impiden que los dispositivos se vean entre sí.',
+    ],
+    faqs: [
+      {
+        q: '¿Por qué no puedo usar AirDrop para enviar archivos a Android?',
+        a: 'AirDrop solo funciona entre dispositivos Apple. Para pasar archivos de Mac a Android necesitas otra vía, como la descarga con código QR por Wi-Fi local de FinderX.',
+      },
+      {
+        q: '¿Tengo que instalar algo en el teléfono Android?',
+        a: 'No. Cualquier Android con cámara y navegador web puede escanear el código QR y descargar el archivo.',
+      },
+      {
+        q: '¿Mi archivo se sube a internet durante la transferencia?',
+        a: 'No. FinderX sirve el archivo desde un servidor HTTP local en tu propia red Wi-Fi, y el servidor se detiene en cuanto cierras la ventana del QR.',
       },
     ],
   },
@@ -3217,6 +3487,60 @@ const DE_GUIDES: GuideItem[] = [
       },
     ],
   },
+  {
+    slug: 'transfer-files-mac-to-android',
+    category: 'share',
+    badge: 'Pro • Lokales WLAN',
+    shortTitle: 'Mac zu Android',
+    title: 'Dateien vom Mac aufs Android-Handy übertragen – ohne Kabel',
+    excerpt:
+      'AirDrop funktioniert nur zwischen Apple-Geräten, also landet eine Datei vom Mac aufs Android-Handy meist als E-Mail an sich selbst. Mit FinderX klicken Sie die Datei mit der rechten Maustaste an, scannen den QR-Code mit der Android-Kamera und laden sie über Ihr lokales WLAN herunter – ohne Kabel, ohne Cloud-Upload und ohne App auf dem Handy.',
+    readTime: '3 Min. Lesezeit',
+    specPill: 'QR-Code-Download',
+    specs: [
+      { label: 'Tarif', value: 'FinderX Pro (7 Tage Testphase)' },
+      { label: 'Übertragung', value: 'Lokaler HTTP-Server im WLAN' },
+      { label: 'App auf Android nötig', value: 'Nein – Kamera + Browser' },
+      { label: 'Cloud-Upload', value: 'Keiner (100 % lokal)' },
+    ],
+    steps: [
+      {
+        title: 'Mac und Android-Handy ins selbe WLAN bringen',
+        body: 'Verbinden Sie beide Geräte mit demselben lokalen WLAN. Die Datei wandert direkt zwischen ihnen durch dieses Netz, sie müssen sich also gegenseitig erreichen können.',
+      },
+      {
+        title: 'Datei rechts anklicken und QR-Code-Teilen wählen',
+        body: 'Klicken Sie im Finder mit der rechten Maustaste auf die Datei und wählen Sie die QR-Code-Freigabe von FinderX. FinderX startet einen lokalen HTTP-Server und zeigt das QR-Code-Fenster.',
+      },
+      {
+        title: 'QR-Code mit der Android-Kamera scannen',
+        body: 'Richten Sie die Android-Kamera auf den QR-Code und tippen Sie auf den erscheinenden Link. Die Download-Seite öffnet sich im Handy-Browser – antippen und die Datei wird heruntergeladen.',
+      },
+      {
+        title: 'QR-Fenster nach dem Download schließen',
+        body: 'Beim Schließen des QR-Fensters stoppt der lokale Server sofort, und die Datei ist in Ihrem Netz nicht mehr erreichbar.',
+      },
+    ],
+    checklist: [
+      'Auf dem Android-Handy sind weder App noch Konto noch Kopplung nötig – Kamera und Browser genügen.',
+      'Es wird nichts in eine Cloud hochgeladen; die Übertragung bleibt in Ihrem lokalen WLAN.',
+      'Lädt die Download-Seite nicht, prüfen Sie, ob beide Geräte im selben Netz sind – Gäste- und Büro-WLANs lassen Geräte einander oft nicht sehen.',
+    ],
+    faqs: [
+      {
+        q: 'Warum kann ich Dateien nicht per AirDrop ans Android-Handy schicken?',
+        a: 'AirDrop funktioniert nur zwischen Apple-Geräten. Für den Weg vom Mac zu Android braucht es eine andere Lösung, etwa den QR-Code-Download von FinderX über das lokale WLAN.',
+      },
+      {
+        q: 'Muss ich auf dem Android-Handy etwas installieren?',
+        a: 'Nein. Jedes Android-Handy mit Kamera und Webbrowser kann den QR-Code scannen und die Datei herunterladen.',
+      },
+      {
+        q: 'Wird meine Datei bei der Übertragung ins Internet hochgeladen?',
+        a: 'Nein. FinderX stellt die Datei über einen lokalen HTTP-Server in Ihrem eigenen WLAN bereit, und der Server stoppt, sobald Sie das QR-Fenster schließen.',
+      },
+    ],
+  },
 ];
 
 
@@ -3746,6 +4070,60 @@ const FR_GUIDES: GuideItem[] = [
       {
         q: 'J’ai créé le fichier .env mais je ne le vois pas dans le Finder. Où est-il ?',
         a: 'Il est dans votre dossier de projet — macOS masque simplement les fichiers cachés. Appuyez sur Commande + Maj + . dans le Finder pour afficher les fichiers masqués, ou ouvrez le dossier dans votre éditeur.',
+      },
+    ],
+  },
+  {
+    slug: 'transfer-files-mac-to-android',
+    category: 'share',
+    badge: 'Pro • Wi-Fi local',
+    shortTitle: 'Mac vers Android',
+    title: 'Transférer des fichiers d’un Mac vers Android sans câble',
+    excerpt:
+      'AirDrop ne fonctionne qu’entre appareils Apple, donc envoyer un fichier d’un Mac vers un téléphone Android finit souvent en e-mail à soi-même. Avec FinderX, faites un clic droit sur le fichier, scannez le code QR avec l’appareil photo Android et téléchargez-le via votre Wi-Fi local : sans câble, sans envoi vers le cloud et sans application à installer sur le téléphone.',
+    readTime: '3 min de lecture',
+    specPill: 'Téléchargement par QR',
+    specs: [
+      { label: 'Formule', value: 'FinderX Pro (essai de 7 jours)' },
+      { label: 'Transport', value: 'Serveur HTTP en Wi-Fi local' },
+      { label: 'Application Android requise', value: 'Aucune : appareil photo + navigateur' },
+      { label: 'Envoi vers le cloud', value: 'Aucun (100 % local)' },
+    ],
+    steps: [
+      {
+        title: 'Mettez le Mac et le téléphone Android sur le même Wi-Fi',
+        body: 'Connectez les deux appareils au même réseau Wi-Fi local. Le fichier circule directement entre eux sur ce réseau, ils doivent donc pouvoir se joindre.',
+      },
+      {
+        title: 'Clic droit sur le fichier, puis partage par code QR',
+        body: 'Dans le Finder, faites un clic droit sur le fichier à envoyer et choisissez l’action de partage par code QR de FinderX. FinderX démarre un serveur HTTP local et affiche la fenêtre du code QR.',
+      },
+      {
+        title: 'Scannez le code QR avec l’appareil photo Android',
+        body: 'Pointez l’appareil photo Android vers le code QR et touchez le lien qui apparaît. La page de téléchargement s’ouvre dans le navigateur du téléphone : touchez pour télécharger le fichier.',
+      },
+      {
+        title: 'Fermez la fenêtre du QR une fois le téléchargement terminé',
+        body: 'Fermer la fenêtre du QR arrête immédiatement le serveur local : le fichier n’est plus accessible sur votre réseau.',
+      },
+    ],
+    checklist: [
+      'Côté Android, ni application, ni compte, ni appairage : l’appareil photo et un navigateur suffisent.',
+      'Rien n’est envoyé vers un service cloud ; le transfert reste sur votre Wi-Fi local.',
+      'Si la page de téléchargement ne se charge pas, vérifiez que les deux appareils sont sur le même réseau : les Wi-Fi invités ou de bureau empêchent parfois les appareils de se voir.',
+    ],
+    faqs: [
+      {
+        q: 'Pourquoi AirDrop ne peut-il pas envoyer de fichiers vers Android ?',
+        a: 'AirDrop ne fonctionne qu’entre appareils Apple. Pour passer d’un Mac à Android, il faut une autre méthode, comme le téléchargement par code QR en Wi-Fi local de FinderX.',
+      },
+      {
+        q: 'Faut-il installer quelque chose sur le téléphone Android ?',
+        a: 'Non. Tout téléphone Android doté d’un appareil photo et d’un navigateur web peut scanner le code QR et télécharger le fichier.',
+      },
+      {
+        q: 'Mon fichier est-il envoyé sur Internet pendant le transfert ?',
+        a: 'Non. FinderX sert le fichier depuis un serveur HTTP local sur votre propre réseau Wi-Fi, et le serveur s’arrête dès que vous fermez la fenêtre du QR.',
       },
     ],
   },
@@ -4281,6 +4659,60 @@ const PT_BR_GUIDES: GuideItem[] = [
       },
     ],
   },
+  {
+    slug: 'transfer-files-mac-to-android',
+    category: 'share',
+    badge: 'Pro • Wi-Fi local',
+    shortTitle: 'Mac para Android',
+    title: 'Transferir arquivos do Mac para o Android sem cabo',
+    excerpt:
+      'O AirDrop só funciona entre aparelhos Apple, então enviar um arquivo do Mac para um celular Android geralmente vira um e-mail para si mesmo. Com o FinderX, clique com o botão direito no arquivo, escaneie o código QR com a câmera do Android e baixe pelo seu Wi-Fi local: sem cabo, sem upload para a nuvem e sem instalar nenhum app no celular.',
+    readTime: '3 min de leitura',
+    specPill: 'Download por QR Code',
+    specs: [
+      { label: 'Plano', value: 'FinderX Pro (teste de 7 dias)' },
+      { label: 'Transporte', value: 'Servidor HTTP em Wi-Fi local' },
+      { label: 'App no Android', value: 'Nenhum: câmera + navegador' },
+      { label: 'Upload para a nuvem', value: 'Nenhum (100% local)' },
+    ],
+    steps: [
+      {
+        title: 'Coloque o Mac e o Android no mesmo Wi-Fi',
+        body: 'Conecte os dois aparelhos à mesma rede Wi-Fi local. O arquivo viaja diretamente entre eles nessa rede, então eles precisam conseguir se enxergar.',
+      },
+      {
+        title: 'Clique com o botão direito no arquivo e escolha compartilhar por QR Code',
+        body: 'No Finder, clique com o botão direito no arquivo que você quer enviar e escolha a ação de compartilhar por código QR do FinderX. O FinderX inicia um servidor HTTP local e mostra a janela com o QR Code.',
+      },
+      {
+        title: 'Escaneie o código QR com a câmera do Android',
+        body: 'Aponte a câmera do Android para o código QR e toque no link que aparece. A página de download abre no navegador do celular; toque para baixar o arquivo.',
+      },
+      {
+        title: 'Feche a janela do QR quando o download terminar',
+        body: 'Fechar a janela do QR para o servidor local na hora, e o arquivo deixa de ficar acessível na sua rede.',
+      },
+    ],
+    checklist: [
+      'No Android, nada de app, conta ou pareamento: só a câmera e um navegador.',
+      'Nada é enviado para nenhum serviço de nuvem; a transferência fica no seu Wi-Fi local.',
+      'Se a página de download não carregar, confira se os dois aparelhos estão na mesma rede: Wi-Fi de visitante ou de escritório às vezes impede que os aparelhos se vejam.',
+    ],
+    faqs: [
+      {
+        q: 'Por que não dá para usar o AirDrop para enviar arquivos ao Android?',
+        a: 'O AirDrop só funciona entre aparelhos Apple. Para passar arquivos do Mac para o Android, é preciso outro caminho, como o download por código QR em Wi-Fi local do FinderX.',
+      },
+      {
+        q: 'Preciso instalar alguma coisa no celular Android?',
+        a: 'Não. Qualquer Android com câmera e navegador pode escanear o código QR e baixar o arquivo.',
+      },
+      {
+        q: 'Meu arquivo é enviado para a internet durante a transferência?',
+        a: 'Não. O FinderX serve o arquivo a partir de um servidor HTTP local na sua própria rede Wi-Fi, e o servidor para assim que você fecha a janela do QR.',
+      },
+    ],
+  },
 ];
 
 
@@ -4808,6 +5240,60 @@ const ZH_TW_GUIDES: GuideItem[] = [
       {
         q: '建好了 .env 檔案，為什麼在 Finder 裡看不到？',
         a: '檔案就在專案資料夾裡，只是 macOS 預設隱藏點號檔案。在 Finder 中按 Command + Shift + . 顯示隱藏檔案，或在編輯器裡開啟該目錄即可看到。',
+      },
+    ],
+  },
+  {
+    slug: 'transfer-files-mac-to-android',
+    category: 'share',
+    badge: 'Pro • 區域網路 Wi-Fi',
+    shortTitle: 'Mac 傳檔案到 Android',
+    title: 'Mac 傳檔案到 Android 手機：不用傳輸線，掃碼下載',
+    excerpt:
+      'AirDrop 只能在 Apple 裝置之間使用，Mac 要傳檔案給 Android 手機，往往只能寄信給自己。用 FinderX 在 Finder 裡右鍵檔案，Android 手機掃一下 QR Code，就能透過區域網路 Wi-Fi 直接下載——不用傳輸線、不上傳雲端、手機不用安裝任何 App。',
+    readTime: '3 分鐘閱讀',
+    specPill: 'QR Code 下載',
+    specs: [
+      { label: '版本權益', value: 'FinderX Pro（7 天試用）' },
+      { label: '傳輸方式', value: '區域網路 HTTP 服務' },
+      { label: 'Android 端需裝 App', value: '不需要——相機＋瀏覽器' },
+      { label: '雲端上傳', value: '無（全程本地）' },
+    ],
+    steps: [
+      {
+        title: 'Mac 和 Android 手機連同一個 Wi-Fi',
+        body: '讓兩台裝置連到同一個區域網路 Wi-Fi。檔案是在這個網路裡直傳的，兩台裝置需要能互相存取。',
+      },
+      {
+        title: '右鍵檔案，選擇 QR Code 分享',
+        body: '在 Finder 中右鍵要傳送的檔案，選擇 FinderX 的 QR Code 分享。FinderX 會啟動本地 HTTP 服務並跳出 QR Code 視窗。',
+      },
+      {
+        title: '用 Android 手機相機掃碼',
+        body: '打開 Android 手機相機對準 QR Code，點出現的連結，瀏覽器會開啟下載頁面，點擊即可下載檔案。',
+      },
+      {
+        title: '下載完成後關閉 QR Code 視窗',
+        body: '關閉 QR Code 視窗會立即停止本地服務，檔案在區域網路裡就不再能被存取。',
+      },
+    ],
+    checklist: [
+      'Android 端不用裝 App、不用註冊帳號、不用配對——相機加瀏覽器就夠了。',
+      '檔案不會上傳到任何雲端服務，傳輸全程留在你的區域網路裡。',
+      '如果下載頁面打不開，先確認兩台裝置連的是同一個網路——訪客 Wi-Fi 和公司網路有時會隔離裝置、互相看不見。',
+    ],
+    faqs: [
+      {
+        q: '為什麼不能用 AirDrop 傳檔案給 Android 手機？',
+        a: 'AirDrop 只能在 Apple 裝置之間使用。Mac 傳 Android 需要別的方法，例如 FinderX 的區域網路 QR Code 下載。',
+      },
+      {
+        q: 'Android 手機上需要安裝什麼嗎？',
+        a: '不需要。任何有相機和瀏覽器的 Android 手機都能掃碼下載檔案。',
+      },
+      {
+        q: '傳輸過程中檔案會上傳到網路上嗎？',
+        a: '不會。FinderX 是在你自己的 Wi-Fi 網路裡用本地 HTTP 服務提供檔案，關閉 QR Code 視窗後服務立即停止。',
       },
     ],
   },
